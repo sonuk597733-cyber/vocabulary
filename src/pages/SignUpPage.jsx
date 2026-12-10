@@ -4,6 +4,7 @@ import { ArrowLeft, KeyRound, Sparkles } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { clerkAppearance } from '../utils/clerkConfig';
 import ShabdSetuLogo from '../components/ShabdSetuLogo';
+import SetuMascot from '../components/learning/SetuMascot';
 
 export default function SignUpPage() {
   const { isLoaded, isAuthenticated, clerkConfigured } = useAuth();
@@ -42,7 +43,8 @@ export default function SignUpPage() {
       </header>
 
       <main className="relative z-10 mx-auto my-8 flex w-full max-w-md flex-col items-center">
-        <div className="mb-5 text-center">
+        <div className="mb-5 flex flex-col items-center text-center">
+          <SetuMascot mood="celebrate" className="mb-2 h-20 w-20" />
           <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-emerald-300">
             <Sparkles className="h-3.5 w-3.5" />
             Get Started
