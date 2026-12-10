@@ -1,91 +1,124 @@
-import { BookOpen, Check, Crown, Lock, Play, Sparkles } from 'lucide-react';
+import {
+  BookOpen,
+  Check,
+  Crown,
+  Dumbbell,
+  Headphones,
+  Lock,
+  Star,
+  Trophy,
+} from 'lucide-react';
 
-const LESSON_LABELS = [
-  'Core Foundations',
-  'Everyday Usage',
-  'Context & Fluency',
-  'Practical Mastery',
-  'Challenge & Review',
-];
+const LESSON_ICONS = [Star, BookOpen, Dumbbell, Headphones, Trophy];
 
-export default function LessonNode({ lesson, index = 0, onSelect }) {
+export default function LessonNode({
+  lesson,
+  index = 0,
+  offsetPx = 0,
+  isCurrent = false,
+  onSelect,
+}) {
   const { lessonNumber, rangeLabel, total, learned, pct, status } = lesson;
   const isCompleted = status === 'completed';
-  const isInProgress = status === 'in_progress';
-  const isLocked = status === 'locked';
   const isPerfect = status === 'perfect';
+  const isLocked = status === 'locked';
 
-  // Curved path horizontal offset for mobile/desktop
-  const offsets = ['', 'translate-x-5', 'translate-x-8', 'translate-x-5', ''];
-  const offsetClass = offsets[index % offsets.length] || '';
+  const Icon = isPerfect
+    ? Crown
+    : isCompleted
+    ? Check
+    : isLocked
+    ? Lock
+    : LESSON_ICONS[index % LESSON_ICONS.length];
+
+  const radius = 44;
+  const circumference = 2 * Math.PI * radius;
+  const dashOffset = circumference - (pct / 100) * circumference;
 
   return (
-    <div className={`relative flex items-center gap-3.5 ${offsetClass}`}>
-      <button
-        type="button"
-        disabled={isLocked}
-        onClick={() => onSelect(lessonNumber)}
-        className={`btn-tactile relative flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl border-b-4 transition disabled:cursor-not-allowed disabled:opacity-50 ${
-          isPerfect
-            ? 'border-amber-600 bg-amber-400 text-slate-950 shadow-md shadow-amber-500/20'
-            : isCompleted
-            ? 'border-emerald-700 bg-emerald-500 text-white shadow-sm'
-            : isInProgress
-            ? 'border-emerald-700 bg-emerald-600 text-white ring-4 ring-emerald-500/20'
-            : isLocked
-            ? 'border-slate-300 bg-slate-200 text-slate-500 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-500'
-            : 'border-emerald-700 bg-emerald-500 text-white hover:bg-emerald-400'
-        }`}
-        aria-label={`Lesson ${lessonNumber}: ${rangeLabel}, ${learned} of ${total} words`}
+    <div
+      style={{ transform: `translateX(${offsetPx}px)` }}
+      className="relative flex flex-col items-center transition-transform duration-300"
+    >
+      <div
+        style={{ animationDelay: `${index * 65}ms` }}
+        className="animate-pop-in flex flex-col items-center"
       >
-        {isPerfect ? (
-          <Crown className="h-6 w-6" />
-        ) : isCompleted ? (
-          <Check className="h-6 w-6 stroke-[3]" />
-        ) : isLocked ? (
-          <Lock className="h-5 w-5" />
-        ) : isInProgress ? (
-          <Sparkles className="h-5 w-5" />
-        ) : (
-          <BookOpen className="h-5 w-5" />
-        )}
-      </button>
-
-      <button
-        type="button"
-        disabled={isLocked}
-        onClick={() => onSelect(lessonNumber)}
-        className="flex min-w-0 flex-1 items-center justify-between gap-3 rounded-2xl border border-slate-200/90 bg-white px-4 py-3 text-left shadow-2xs transition hover:border-emerald-300 disabled:cursor-not-allowed disabled:opacity-60 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-emerald-500/40"
-      >
-        <div className="min-w-0">
-          <div className="flex items-center gap-2">
-            <span className="text-[11px] font-extrabold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
-              Lesson {lessonNumber}
-            </span>
-            <span className="text-[11px] font-semibold text-slate-400">
-              • {rangeLabel}
-            </span>
-          </div>
-          <p className="truncate text-sm font-extrabold text-slate-900 dark:text-white">
-            {LESSON_LABELS[lessonNumber - 1] || `Lesson ${lessonNumber}`}
-          </p>
-        </div>
-
-        <div className="flex shrink-0 items-center gap-2.5">
-          <span className="tabular-nums text-xs font-extrabold text-slate-600 dark:text-slate-300">
-            {learned}/{total}
+      {isCurrent && !isCompleted && (
+        <div className="animate-bounce mb-2">
+          <span className="relative inline-block rounded-xl border border-emerald-200 bg-white px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-emerald-600 shadow-md dark:border-emerald-500/40 dark:bg-slate-900 dark:text-emerald-300">
+            {learned > 0 ? 'Continue' : 'Start'}
+            <span
+              aria-hidden="true"
+              className="absolute -bottom-1.5 left-1/2 h-3 w-3 -translate-x-1/2 rotate-45 border-b border-r border-emerald-200 bg-white dark:border-emerald-500/40 dark:bg-slate-900"
+            />
           </span>
-          <span
-            className={`flex h-8 w-8 items-center justify-center rounded-xl text-xs font-bold ${
-              isCompleted
-                ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300'
-                : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200'
-            }`}
+        </div>
+      )}
+
+      <div className="relative flex h-[96px] w-[96px] items-center justify-center">
+        {!isLocked && (
+          <svg
+            className="pointer-events-none absolute inset-0 h-[96px] w-[96px] -rotate-90"
+            viewBox="0 0 96 96"
           >
-            {isCompleted ? `${pct}%` : <Play className="h-3.5 w-3.5 fill-current" />}
-          </span>
-        </div>
-      </button>
+            <circle
+              cx="48"
+              cy="48"
+              r={radius}
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="5"
+              className="text-slate-200/80 dark:text-slate-800"
+            />
+            {pct > 0 && (
+              <circle
+                cx="48"
+                cy="48"
+                r={radius}
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="5"
+                strokeLinecap="round"
+                strokeDasharray={circumference}
+                strokeDashoffset={dashOffset}
+                className={`${
+                  isPerfect ? 'text-amber-400' : 'text-emerald-500'
+                } transition-all duration-500`}
+              />
+            )}
+          </svg>
+        )}
+
+        <button
+          type="button"
+          disabled={isLocked}
+          onClick={() => onSelect(lessonNumber)}
+          aria-label={`Lesson ${lessonNumber}: ${rangeLabel}, ${learned} of ${total} words`}
+          className={`relative flex h-[74px] w-[74px] items-center justify-center rounded-full border-b-[6px] transition-all duration-150 focus:outline-none focus-visible:ring-4 focus-visible:ring-emerald-400 ${
+            isPerfect
+              ? 'cursor-pointer border-amber-600 bg-amber-400 text-slate-950 shadow-lg hover:brightness-105 active:translate-y-[4px] active:border-b-[2px]'
+              : isCompleted
+              ? 'cursor-pointer border-emerald-700 bg-emerald-500 text-white shadow-md hover:bg-emerald-400 active:translate-y-[4px] active:border-b-[2px]'
+              : isLocked
+              ? 'cursor-not-allowed border-slate-300 bg-slate-200 text-slate-400 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-500'
+              : 'cursor-pointer border-[#15803D] bg-[#22C55E] text-white shadow-lg shadow-emerald-500/25 hover:bg-[#28d167] active:translate-y-[4px] active:border-b-[2px]'
+          }`}
+        >
+          {!isLocked && (
+            <span
+              aria-hidden="true"
+              className="pointer-events-none absolute left-3 right-3 top-1.5 h-3 rounded-full bg-white/25"
+            />
+          )}
+          <Icon className={`h-8 w-8 ${isCompleted ? 'stroke-[3]' : 'stroke-[2.4]'}`} />
+        </button>
+      </div>
+
+      <span className="mt-1 text-[11px] font-extrabold text-slate-700 dark:text-slate-200">
+        L{lessonNumber} • {learned}/{total}
+      </span>
+      </div>
     </div>
   );
 }

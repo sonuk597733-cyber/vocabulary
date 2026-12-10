@@ -1,44 +1,42 @@
 import { useNavigate } from 'react-router-dom';
 import {
-  Briefcase,
+  BookOpen,
   Check,
   Compass,
+  Crown,
+  Dumbbell,
+  Headphones,
   Lock,
-  MessageCircle,
-  Smile,
-  Sparkles,
-  Sun,
+  Mic,
+  Star,
 } from 'lucide-react';
 
-const THEME_ICONS = {
-  1: Sun,
-  2: MessageCircle,
-  3: Briefcase,
-  4: Smile,
-  5: Compass,
-};
+const NODE_ICONS = [Star, BookOpen, Mic, Dumbbell, Headphones, Compass];
 
-export default function DayNode({ dayInfo, index = 0, align = 'center', nodeRef }) {
+export default function DayNode({
+  dayInfo,
+  index = 0,
+  offsetPx = 0,
+  nodeRef,
+}) {
   const navigate = useNavigate();
   const { day, title, total, learned, pct, status } = dayInfo;
   const isLocked = status === 'locked';
   const isPerfect = status === 'perfect';
   const isCompleted = status === 'completed' || isPerfect;
-  const isCurrent = status === 'current';
+  const isCurrent = status === 'current' || status === 'in_progress';
 
-  const iconIndex = ((day - 1) % 5) + 1;
-  const ThemeIcon = THEME_ICONS[iconIndex] || Sparkles;
+  const Icon = isPerfect
+    ? Crown
+    : isCompleted
+    ? Check
+    : isLocked
+    ? Lock
+    : NODE_ICONS[index % NODE_ICONS.length];
 
-  const radius = 42;
+  const radius = 44;
   const circumference = 2 * Math.PI * radius;
   const dashOffset = circumference - (pct / 100) * circumference;
-
-  const alignClass =
-    align === 'left'
-      ? '-translate-x-10 sm:-translate-x-14'
-      : align === 'right'
-      ? 'translate-x-10 sm:translate-x-14'
-      : '';
 
   const handleOpen = () => {
     if (isLocked) return;
@@ -48,111 +46,106 @@ export default function DayNode({ dayInfo, index = 0, align = 'center', nodeRef 
   return (
     <div
       ref={nodeRef}
-      style={{ animationDelay: `${index * 70}ms` }}
-      className={`animate-pop-in relative flex flex-col items-center ${alignClass}`}
+      style={{ transform: `translateX(${offsetPx}px)` }}
+      className="relative flex flex-col items-center transition-transform duration-300"
     >
-      {/* Floating action tag on current node */}
-      {isCurrent && (
-        <span className="mb-2 rounded-full bg-[#0B1324] px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-emerald-300 shadow-sm dark:bg-emerald-500 dark:text-slate-950">
-          {learned > 0 ? 'Continue' : 'Start'}
-        </span>
+      <div
+        style={{ animationDelay: `${Math.min(index, 9) * 55}ms` }}
+        className="animate-pop-in flex flex-col items-center"
+      >
+      {/* Floating START / CONTINUE pill */}
+      {status === 'current' && (
+        <div className="animate-bounce mb-2.5">
+          <span className="relative inline-block rounded-xl border border-emerald-200 bg-white px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-wider text-emerald-600 shadow-md dark:border-emerald-500/40 dark:bg-slate-900 dark:text-emerald-300">
+            {learned > 0 ? 'Continue' : 'Start'}
+            <span
+              aria-hidden="true"
+              className="absolute -bottom-1.5 left-1/2 h-3 w-3 -translate-x-1/2 rotate-45 border-b border-r border-emerald-200 bg-white dark:border-emerald-500/40 dark:bg-slate-900"
+            />
+          </span>
+        </div>
       )}
 
-      {/* Pure Circular Lesson Node */}
-      <button
-        type="button"
-        onClick={handleOpen}
-        disabled={isLocked}
-        aria-label={
-          isLocked
-            ? `Day ${day}: ${title} (Locked)`
-            : `Day ${day}: ${title}, ${learned} of ${total} words`
-        }
-        className={`group relative flex h-24 w-24 items-center justify-center rounded-full focus:outline-none focus-visible:ring-4 focus-visible:ring-emerald-400 ${
-          isLocked ? 'cursor-not-allowed' : 'btn-tactile cursor-pointer'
-        }`}
-      >
-        {/* Progress Ring */}
-        <svg
-          className="pointer-events-none absolute inset-0 h-24 w-24 -rotate-90"
-          viewBox="0 0 96 96"
-        >
-          <circle
-            cx="48"
-            cy="48"
-            r={radius}
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="6"
-            className="text-slate-200 dark:text-slate-800"
-          />
-          {!isLocked && (
+      {/* 3D Tactile Circular Disc */}
+      <div className="relative flex h-[96px] w-[96px] items-center justify-center">
+        {/* Progress Ring for active or partial nodes */}
+        {(isCurrent || isCompleted) && (
+          <svg
+            className="pointer-events-none absolute inset-0 h-[96px] w-[96px] -rotate-90"
+            viewBox="0 0 96 96"
+          >
             <circle
               cx="48"
               cy="48"
               r={radius}
               fill="none"
               stroke="currentColor"
-              strokeWidth="6"
-              strokeLinecap="round"
-              strokeDasharray={circumference}
-              strokeDashoffset={dashOffset}
-              className={`transition-all duration-500 ${
-                isCompleted ? 'text-amber-400' : 'text-teal-500'
-              }`}
+              strokeWidth="5"
+              className="text-slate-200/80 dark:text-slate-800"
+            />
+            {pct > 0 && (
+              <circle
+                cx="48"
+                cy="48"
+                r={radius}
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="5"
+                strokeLinecap="round"
+                strokeDasharray={circumference}
+                strokeDashoffset={dashOffset}
+                className={`${
+                  isPerfect ? 'text-amber-400' : 'text-emerald-500'
+                } transition-all duration-500`}
+              />
+            )}
+          </svg>
+        )}
+
+        <button
+          type="button"
+          onClick={handleOpen}
+          disabled={isLocked}
+          aria-label={
+            isLocked
+              ? `Day ${day}: ${title} (Locked)`
+              : `Day ${day}: ${title}, ${learned} of ${total} words`
+          }
+          className={`relative flex h-[74px] w-[74px] items-center justify-center rounded-full border-b-[6px] transition-all duration-150 focus:outline-none focus-visible:ring-4 focus-visible:ring-emerald-400 ${
+            isPerfect
+              ? 'cursor-pointer border-amber-600 bg-amber-400 text-slate-950 shadow-lg shadow-amber-500/25 hover:brightness-105 active:translate-y-[4px] active:border-b-[2px]'
+              : isCompleted
+              ? 'cursor-pointer border-emerald-700 bg-emerald-500 text-white shadow-md shadow-emerald-600/20 hover:bg-emerald-400 active:translate-y-[4px] active:border-b-[2px]'
+              : isCurrent
+              ? 'cursor-pointer border-[#15803D] bg-[#22C55E] text-white shadow-lg shadow-emerald-500/30 hover:bg-[#28d167] active:translate-y-[4px] active:border-b-[2px]'
+              : isLocked
+              ? 'cursor-not-allowed border-slate-300 bg-slate-200 text-slate-400 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-500'
+              : 'cursor-pointer border-emerald-700 bg-emerald-500 text-white shadow-md hover:bg-emerald-400 active:translate-y-[4px] active:border-b-[2px]'
+          }`}
+        >
+          {/* Gloss highlight */}
+          {!isLocked && (
+            <span
+              aria-hidden="true"
+              className="pointer-events-none absolute left-3 right-3 top-1.5 h-3 rounded-full bg-white/25"
             />
           )}
-        </svg>
+          <Icon className={`h-8 w-8 ${isCompleted ? 'stroke-[3]' : 'stroke-[2.4]'}`} />
+        </button>
+      </div>
 
-        {/* Inner Tactile Circle */}
-        <div
-          className={`flex h-[72px] w-[72px] items-center justify-center rounded-full border-b-4 shadow-md transition ${
-            isCompleted
-              ? 'border-emerald-700 bg-emerald-500 text-white'
-              : isCurrent
-              ? 'animate-pulse-ring border-teal-700 bg-emerald-500 text-white group-hover:bg-emerald-400'
-              : isLocked
-              ? 'border-slate-300 bg-slate-200 text-slate-400 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-500'
-              : 'border-slate-950 bg-[#0B1324] text-white group-hover:bg-slate-800'
-          }`}
-        >
-          {isLocked ? (
-            <Lock className="h-6 w-6" />
-          ) : isCompleted ? (
-            <Check className="h-8 w-8 stroke-[3]" />
-          ) : (
-            <ThemeIcon className="h-7 w-7" />
-          )}
-        </div>
-
-        {/* Small reward / progress badge */}
-        <span
-          className={`tabular-nums absolute -bottom-1 right-0 rounded-full px-2 py-0.5 text-[10px] font-extrabold shadow-xs ${
-            isCompleted
-              ? 'bg-amber-400 text-slate-950'
-              : isLocked
-              ? 'bg-slate-200 text-slate-500 dark:bg-slate-800 dark:text-slate-500'
-              : 'bg-white text-slate-800 ring-1 ring-slate-200 dark:bg-slate-900 dark:text-slate-100 dark:ring-slate-700'
-          }`}
-        >
-          {isCompleted ? '★' : `${learned}/${total}`}
-        </span>
-      </button>
-
-      {/* Minimal Label */}
-      <div className="mt-2.5 text-center">
-        <p className="text-xs font-extrabold uppercase tracking-wider text-slate-400">
-          Day {day}
-        </p>
-        <p
-          className={`text-sm font-bold ${
-            isLocked
-              ? 'text-slate-400 dark:text-slate-500'
-              : 'text-slate-900 dark:text-white'
-          }`}
-        >
-          {title}
-        </p>
+      {/* Compact Day Pill */}
+      <span
+        className={`mt-1 text-[11px] font-extrabold tracking-wide ${
+          isLocked
+            ? 'text-slate-400 dark:text-slate-600'
+            : isPerfect
+            ? 'text-amber-600 dark:text-amber-400'
+            : 'text-slate-700 dark:text-slate-200'
+        }`}
+      >
+        Day {day}
+      </span>
       </div>
     </div>
   );

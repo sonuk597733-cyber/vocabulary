@@ -1,41 +1,25 @@
 import { Link } from 'react-router-dom';
-import { ArrowLeft, BookOpen, Mic, Play, Sparkles } from 'lucide-react';
+import { ArrowLeft, BookOpenText, Mic, Star } from 'lucide-react';
 import SetuMascot from './SetuMascot';
 import CircularGoalRing from './CircularGoalRing';
 import LessonNode from './LessonNode';
+import TreasureChest from './TreasureChest';
 
-function MiniRing({ pct, colorClass = 'text-emerald-500' }) {
-  const r = 20;
-  const c = 2 * Math.PI * r;
-  const offset = c - (pct / 100) * c;
+const LESSON_OFFSETS = [0, 48, -48, 48, 0];
+
+function ThreeStars({ filled = 0 }) {
   return (
-    <div className="relative flex h-12 w-12 shrink-0 items-center justify-center">
-      <svg className="h-12 w-12 -rotate-90" viewBox="0 0 48 48">
-        <circle
-          cx="24"
-          cy="24"
-          r={r}
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="4.5"
-          className="text-slate-100 dark:text-slate-800"
+    <div className="mt-1 flex items-center justify-center gap-1" aria-hidden="true">
+      {[1, 2, 3].map((i) => (
+        <Star
+          key={i}
+          className={`h-4 w-4 ${
+            i <= filled
+              ? 'fill-amber-400 text-amber-400'
+              : 'fill-slate-200 text-slate-200 dark:fill-slate-800 dark:text-slate-800'
+          }`}
         />
-        <circle
-          cx="24"
-          cy="24"
-          r={r}
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="4.5"
-          strokeLinecap="round"
-          strokeDasharray={c}
-          strokeDashoffset={offset}
-          className={`${colorClass} transition-all duration-500`}
-        />
-      </svg>
-      <span className="tabular-nums absolute text-[11px] font-extrabold text-slate-900 dark:text-white">
-        {pct}%
-      </span>
+      ))}
     </div>
   );
 }
@@ -57,7 +41,6 @@ export default function DayOverview({
     pronChallengeCompleted = 0,
     lessons = [],
     speakingAvg,
-    pct,
   } = dayMeta;
 
   const pronPct =
@@ -65,13 +48,23 @@ export default function DayOverview({
       ? Math.round((pronChallengeCompleted / pronChallengeTotal) * 100)
       : 0;
 
+  const pronRadius = 44;
+  const pronCircumference = 2 * Math.PI * pronRadius;
+  const pronOffset = pronCircumference - (pronPct / 100) * pronCircumference;
+
+  const firstActiveLesson =
+    lessons.find((l) => l.status !== 'completed')?.lessonNumber || 1;
+  const completedLessonsCount = lessons.filter((l) => l.status === 'completed').length;
+  const stars =
+    completedLessonsCount >= 5 ? 3 : completedLessonsCount >= 3 ? 2 : completedLessonsCount >= 1 ? 1 : 0;
+
   return (
-    <div className="mx-auto max-w-2xl space-y-6">
-      {/* Top Bar */}
+    <div className="mx-auto max-w-xl space-y-5 pb-10">
+      {/* Compact Back + Daily Goal Ring */}
       <div className="flex items-center justify-between gap-3">
         <Link
           to="/daily"
-          className="inline-flex min-h-[42px] items-center gap-2 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-bold text-slate-700 transition hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200"
+          className="inline-flex min-h-[40px] items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-bold text-slate-700 transition hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200"
         >
           <ArrowLeft className="h-4 w-4" />
           <span>Journey</span>
@@ -80,118 +73,137 @@ export default function DayOverview({
         <CircularGoalRing current={todayLearned} target={dailyTarget} />
       </div>
 
-      {/* Day Hero Header */}
-      <section className="animate-pop-in flex items-center justify-between gap-4 rounded-3xl bg-[#0B1324] p-6 text-white shadow-md">
-        <div>
-          <span className="inline-block rounded-full bg-emerald-500/20 px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-emerald-300">
-            Day {String(day).padStart(2, '0')}
-          </span>
-          <h1 className="mt-2.5 text-2xl font-extrabold tracking-tight sm:text-3xl">
+      {/* Vibrant Emerald Day Banner */}
+      <div className="flex items-stretch justify-between overflow-hidden rounded-2xl border-b-4 border-[#15803D] bg-[#22C55E] text-white shadow-sm">
+        <div className="min-w-0 flex-1 px-4 py-3.5 sm:px-5">
+          <p className="text-[11px] font-extrabold uppercase tracking-wider opacity-90">
+            Day {String(day).padStart(2, '0')} • {learned}/{total} Words
+          </p>
+          <h1 className="mt-0.5 truncate text-lg font-extrabold tracking-tight sm:text-xl">
             {title}
           </h1>
-          <p className="tabular-nums mt-1 text-xs font-semibold text-slate-300">
-            {total} words • {pct}% Meaning Complete
-          </p>
         </div>
 
-        <SetuMascot mood="happy" className="h-20 w-20 shrink-0 sm:h-24 sm:w-24" />
-      </section>
-
-      {/* Two Large Visual Learning Modes */}
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-        {/* MODE A — MEANING PRACTICE */}
-        <div className="card-elevated card-hover-lift flex flex-col justify-between rounded-3xl border border-emerald-200/80 bg-white p-6 dark:border-emerald-500/25 dark:bg-slate-900">
-          <div>
-            <div className="flex items-start justify-between gap-3">
-              <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300">
-                <BookOpen className="h-6 w-6" />
-              </div>
-              <MiniRing pct={pct} colorClass="text-emerald-500" />
-            </div>
-
-            <p className="mt-4 text-[11px] font-extrabold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
-              Mode A
-            </p>
-            <h2 className="mt-0.5 text-xl font-extrabold text-slate-900 dark:text-white">
-              Meaning Practice
-            </h2>
-            <p className="tabular-nums mt-1.5 text-xs font-semibold text-slate-500 dark:text-slate-400">
-              {learned} / {total} words completed
-            </p>
-          </div>
-
-          <button
-            type="button"
-            onClick={onStartMeaning}
-            className="btn-tactile mt-6 flex min-h-[48px] w-full items-center justify-center gap-2 rounded-2xl border-b-4 border-emerald-700 bg-emerald-500 px-4 py-3 text-sm font-extrabold text-white hover:bg-emerald-400"
-          >
-            <Play className="h-4 w-4 fill-current" />
-            <span>{learned > 0 ? 'Continue' : 'Start'}</span>
-          </button>
-        </div>
-
-        {/* MODE B — 30-WORD PRONUNCIATION CHALLENGE */}
-        <div className="card-elevated card-hover-lift flex flex-col justify-between rounded-3xl border border-teal-200/80 bg-white p-6 dark:border-teal-500/25 dark:bg-slate-900">
-          <div>
-            <div className="flex items-start justify-between gap-3">
-              <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-teal-100 text-teal-700 dark:bg-teal-500/20 dark:text-teal-300">
-                <Mic className="h-6 w-6" />
-              </div>
-              <MiniRing pct={pronPct} colorClass="text-teal-500" />
-            </div>
-
-            <p className="mt-4 text-[11px] font-extrabold uppercase tracking-wider text-teal-600 dark:text-teal-400">
-              Mode B • 30 Difficult Words
-            </p>
-            <h2 className="mt-0.5 text-xl font-extrabold text-slate-900 dark:text-white">
-              Pronunciation Challenge
-            </h2>
-            <p className="tabular-nums mt-1.5 text-xs font-semibold text-slate-500 dark:text-slate-400">
-              {pronChallengeCompleted} / {pronChallengeTotal} words •{' '}
-              {speakingAvg !== null ? `${speakingAvg}% match avg` : 'Not attempted'}
-            </p>
-          </div>
-
-          <button
-            type="button"
-            onClick={onStartPronunciation}
-            className="btn-tactile mt-6 flex min-h-[48px] w-full items-center justify-center gap-2 rounded-2xl border-b-4 border-teal-700 bg-teal-600 px-4 py-3 text-sm font-extrabold text-white hover:bg-teal-500"
-          >
-            <Mic className="h-4 w-4" />
-            <span>{pronChallengeCompleted > 0 ? 'Continue' : 'Start Challenge'}</span>
-          </button>
-        </div>
+        <button
+          type="button"
+          onClick={onStartMeaning}
+          aria-label="Practice all 100 words"
+          title="Practice all 100 words"
+          className="flex shrink-0 items-center justify-center border-l border-black/10 px-4 transition hover:bg-black/10"
+        >
+          <BookOpenText className="h-5 w-5" />
+        </button>
       </div>
 
-      {/* 5-Lesson Curved Daily Path (20 words per lesson) */}
-      {lessons.length > 0 && (
-        <section className="rounded-3xl border border-slate-200/80 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900 sm:p-6">
-          <div className="mb-4 flex items-center justify-between gap-2">
-            <div className="flex items-center gap-2">
-              <Sparkles className="h-4 w-4 text-emerald-500" />
-              <h2 className="text-sm font-extrabold uppercase tracking-wider text-slate-800 dark:text-slate-100">
-                5 Daily Lessons • 20 Words Each
-              </h2>
-            </div>
-            <span className="tabular-nums text-xs font-bold text-emerald-600 dark:text-emerald-400">
-              {lessons.filter((l) => l.status === 'completed').length}/5 Done
-            </span>
-          </div>
+      {/* Winding S-Curve of 5 Lessons + Chest + 30-Word Pronunciation Challenge */}
+      <div className="relative flex flex-col items-center gap-5 overflow-hidden py-4">
+        {/* Left floating SetuMascot */}
+        <div className="pointer-events-none absolute left-2 top-20 flex flex-col items-center sm:left-8">
+          <SetuMascot mood="happy" className="h-20 w-20 sm:h-24 sm:w-24" />
+          <ThreeStars filled={stars} />
+        </div>
 
-          <div className="relative space-y-3 overflow-hidden pr-8 sm:pr-10">
-            {lessons.map((lesson, idx) => (
-              <LessonNode
-                key={lesson.lessonNumber}
-                lesson={lesson}
-                index={idx}
-                onSelect={(lessonNum) =>
-                  onStartLesson ? onStartLesson(lessonNum) : onStartMeaning()
-                }
+        {/* Right floating SetuMascot */}
+        <div className="pointer-events-none absolute bottom-20 right-2 flex flex-col items-center sm:right-8">
+          <SetuMascot mood="celebrate" className="h-20 w-20 sm:h-24 sm:w-24" />
+          <ThreeStars filled={stars} />
+        </div>
+
+        {lessons.slice(0, 2).map((lesson, idx) => (
+          <LessonNode
+            key={lesson.lessonNumber}
+            lesson={lesson}
+            index={idx}
+            offsetPx={LESSON_OFFSETS[idx]}
+            isCurrent={lesson.lessonNumber === firstActiveLesson}
+            onSelect={(num) => (onStartLesson ? onStartLesson(num) : onStartMeaning())}
+          />
+        ))}
+
+        {/* Golden Milestone Chest */}
+        <div className="py-1">
+          <TreasureChest unlocked={completedLessonsCount >= 2} className="h-16 w-16" />
+        </div>
+
+        {/* Lesson 3 */}
+        {lessons[2] && (
+          <LessonNode
+            lesson={lessons[2]}
+            index={2}
+            offsetPx={LESSON_OFFSETS[2]}
+            isCurrent={lessons[2].lessonNumber === firstActiveLesson}
+            onSelect={(num) => (onStartLesson ? onStartLesson(num) : onStartMeaning())}
+          />
+        )}
+
+        {/* Special 30-Word Daily Pronunciation Challenge Node */}
+        <div
+          style={{ transform: 'translateX(48px)' }}
+          className="relative flex flex-col items-center"
+        >
+          <div className="animate-pop-in flex flex-col items-center">
+          <div className="relative flex h-[96px] w-[96px] items-center justify-center">
+            <svg
+              className="pointer-events-none absolute inset-0 h-[96px] w-[96px] -rotate-90"
+              viewBox="0 0 96 96"
+            >
+              <circle
+                cx="48"
+                cy="48"
+                r={pronRadius}
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="5"
+                className="text-slate-200/80 dark:text-slate-800"
               />
-            ))}
+              {pronPct > 0 && (
+                <circle
+                  cx="48"
+                  cy="48"
+                  r={pronRadius}
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="5"
+                  strokeLinecap="round"
+                  strokeDasharray={pronCircumference}
+                  strokeDashoffset={pronOffset}
+                  className="text-teal-500 transition-all duration-500"
+                />
+              )}
+            </svg>
+
+            <button
+              type="button"
+              onClick={onStartPronunciation}
+              aria-label={`30-Word Pronunciation Challenge: ${pronChallengeCompleted} of ${pronChallengeTotal}`}
+              className="relative flex h-[74px] w-[74px] cursor-pointer items-center justify-center rounded-full border-b-[6px] border-teal-700 bg-teal-500 text-white shadow-lg shadow-teal-500/25 transition-all duration-150 hover:bg-teal-400 active:translate-y-[4px] active:border-b-[2px] focus:outline-none focus-visible:ring-4 focus-visible:ring-teal-400"
+            >
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute left-3 right-3 top-1.5 h-3 rounded-full bg-white/25"
+              />
+              <Mic className="h-8 w-8 stroke-[2.4]" />
+            </button>
           </div>
-        </section>
-      )}
+          <span className="mt-1 text-[11px] font-extrabold text-teal-700 dark:text-teal-300">
+            Speak • {pronChallengeCompleted}/{pronChallengeTotal}
+            {speakingAvg !== null ? ` (${speakingAvg}%)` : ''}
+          </span>
+          </div>
+        </div>
+
+        {/* Lessons 4 & 5 */}
+        {lessons.slice(3, 5).map((lesson, idx) => (
+          <LessonNode
+            key={lesson.lessonNumber}
+            lesson={lesson}
+            index={idx + 3}
+            offsetPx={LESSON_OFFSETS[idx + 3]}
+            isCurrent={lesson.lessonNumber === firstActiveLesson}
+            onSelect={(num) => (onStartLesson ? onStartLesson(num) : onStartMeaning())}
+          />
+        ))}
+      </div>
     </div>
   );
 }
