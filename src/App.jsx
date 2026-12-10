@@ -1,5 +1,4 @@
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
-import { AuthProvider } from './context/AuthContext';
 import { VocabProvider } from './context/VocabContext';
 import Layout from './components/Layout';
 import DashboardPage from './pages/DashboardPage';
@@ -17,13 +16,12 @@ import SignUpPage from './pages/SignUpPage';
 
 export default function App() {
   return (
-    <AuthProvider>
-      <VocabProvider>
-        <BrowserRouter basename={import.meta.env.BASE_URL}>
-          <Routes>
-            <Route path="/sign-in/*" element={<SignInPage />} />
-            <Route path="/sign-up/*" element={<SignUpPage />} />
-            <Route path="/" element={<Layout />}>
+    <VocabProvider>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
+        <Routes>
+          <Route path="/sign-in/*" element={<SignInPage />} />
+          <Route path="/sign-up/*" element={<SignUpPage />} />
+          <Route path="/" element={<Layout />}>
             <Route index element={<DashboardPage />} />
             <Route path="daily" element={<DailyVocabularyPage />} />
             <Route path="daily/:dayNumber" element={<DayLearningPage />} />
@@ -41,6 +39,5 @@ export default function App() {
         </Routes>
       </BrowserRouter>
     </VocabProvider>
-    </AuthProvider>
   );
 }

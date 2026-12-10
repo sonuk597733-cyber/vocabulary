@@ -1,6 +1,8 @@
 export const CLERK_PUBLISHABLE_KEY =
   import.meta.env.VITE_CLERK_PUBLISHABLE_KEY?.trim() || '';
 
+export const CLERK_BASE_PATH = import.meta.env.BASE_URL.replace(/\/$/, '');
+
 export const isClerkConfigured = Boolean(
   CLERK_PUBLISHABLE_KEY &&
     !CLERK_PUBLISHABLE_KEY.includes('your_clerk_publishable_key') &&

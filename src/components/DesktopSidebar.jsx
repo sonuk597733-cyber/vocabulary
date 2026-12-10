@@ -133,7 +133,7 @@ export default function DesktopSidebar() {
         ) : isAuthenticated && clerkConfigured ? (
           <div className="flex items-center gap-3 rounded-2xl bg-slate-800/60 px-3 py-2.5">
             <UserButton
-              afterSignOutUrl="/"
+              afterSignOutUrl={import.meta.env.BASE_URL}
               appearance={{
                 elements: {
                   avatarBox: 'h-9 w-9 rounded-xl ring-2 ring-emerald-500/30',

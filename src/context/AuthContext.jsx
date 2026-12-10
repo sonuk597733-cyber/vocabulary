@@ -1,10 +1,5 @@
 import { createContext, useCallback, useContext, useMemo } from 'react';
-import { ClerkProvider, useClerk, useUser } from '@clerk/react';
-import {
-  CLERK_PUBLISHABLE_KEY,
-  clerkAppearance,
-  isClerkConfigured,
-} from '../utils/clerkConfig';
+import { useClerk, useUser } from '@clerk/react';
 
 const AuthContext = createContext(null);
 
@@ -32,7 +27,7 @@ function ClerkAuthBridge({ children }) {
   }, [isSignedIn, user]);
 
   const logout = useCallback(async () => {
-    await signOut({ redirectUrl: '/' });
+    await signOut({ redirectUrl: import.meta.env.BASE_URL });
   }, [signOut]);
 
   const value = useMemo(
@@ -79,8 +74,8 @@ const GUEST_FALLBACK_VALUE = {
   updateCloudProfile: async () => null,
 };
 
-export function AuthProvider({ children }) {
-  if (!isClerkConfigured) {
+export function AuthProvider({ children, clerkEnabled = false }) {
+  if (!clerkEnabled) {
     return (
       <AuthContext.Provider value={GUEST_FALLBACK_VALUE}>
         {children}
@@ -88,19 +83,7 @@ export function AuthProvider({ children }) {
     );
   }
 
-  const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
-
-  return (
-    <ClerkProvider
-      publishableKey={CLERK_PUBLISHABLE_KEY}
-      afterSignOutUrl={import.meta.env.BASE_URL}
-      signInUrl={`${basePath}/sign-in`}
-      signUpUrl={`${basePath}/sign-up`}
-      appearance={clerkAppearance}
-    >
-      <ClerkAuthBridge>{children}</ClerkAuthBridge>
-    </ClerkProvider>
-  );
+  return <ClerkAuthBridge>{children}</ClerkAuthBridge>;
 }
 
 export function useAuth() {

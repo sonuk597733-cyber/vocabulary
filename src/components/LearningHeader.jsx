@@ -131,7 +131,7 @@ export default function LearningHeader() {
         ) : isAuthenticated && clerkConfigured ? (
           <div className="flex items-center">
             <UserButton
-              afterSignOutUrl="/"
+              afterSignOutUrl={import.meta.env.BASE_URL}
               appearance={{
                 elements: {
                   avatarBox: 'h-9 w-9 rounded-xl ring-2 ring-emerald-500/30',
