@@ -1,0 +1,49 @@
+/* Navigation-specific entrance, spring glide & theme morph animations */
+@keyframes nav-header-enter {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes nav-capsule-enter {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes theme-icon-morph {
+  0% {
+    opacity: 0.4;
+    transform: rotate(-45deg) scale(0.75);
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+  }
+}
+
+.nav-header-enter {
+  animation: nav-header-enter 260ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.nav-capsule-enter {
+  animation: nav-capsule-enter 340ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.nav-spring-glide {
+  transition: transform 340ms cubic-bezier(0.34, 1.35, 0.64, 1), opacity 200ms ease;
+}
+
+.theme-icon-morph {
+  animation: theme-icon-morph 260ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}

@@ -1,0 +1,14 @@
+/* Responsive safe-area & mobile-first helpers */
+.mobile-safe-bottom {
+  padding-bottom: max(0.375rem, env(safe-area-inset-bottom));
+}
+
+.main-content-clearance {
+  padding-bottom: 6.75rem;
+}
+
+@media (min-width: 1024px) {
+  .main-content-clearance {
+    padding-bottom: 2.5rem;
+  }
+}

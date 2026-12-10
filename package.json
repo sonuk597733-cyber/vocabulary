@@ -1,0 +1,27 @@
+{
+  "name": "english-vocab-platform",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Daily English Vocabulary Learning Platform for Hindi speakers (100 words/day, A2-B2 CEFR)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "validate:vocabulary": "node scripts/validate-vocabulary.mjs",
+    "import:vocabulary": "node scripts/import-vocabulary.mjs"
+  },
+  "dependencies": {
+    "@clerk/react": "^6.21.0",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.9",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.9",
+    "vite": "^6.2.0"
+  }
+}
