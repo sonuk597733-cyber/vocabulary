@@ -1,6 +1,11 @@
 import registry from './registry.json';
 
 const dayModules = import.meta.glob('./day-*.json', { eager: true });
+const lazyDayModules = import.meta.glob('./day-*.json');
+
+export const LESSONS_PER_DAY = 5;
+export const WORDS_PER_LESSON = 20;
+export const PRONUNCIATION_WORDS_PER_DAY = 30;
 
 export const VOCABULARY_CATEGORIES = [
   'Daily Conversation',
@@ -79,6 +84,43 @@ export function getStageForDay(dayNumber) {
       (s) => dayNumber >= s.startDay && dayNumber <= s.endDay
     ) || CURRICULUM_STAGES[0]
   );
+}
+
+const LESSON_TITLES = [
+  'Core Foundations',
+  'Everyday Usage',
+  'Context & Fluency',
+  'Practical Mastery',
+  'Challenge & Review',
+];
+
+export function getLessonsForWords(words = []) {
+  return Array.from({ length: LESSONS_PER_DAY }, (_, idx) => {
+    const start = idx * WORDS_PER_LESSON;
+    const end = start + WORDS_PER_LESSON;
+    const slice = words.slice(start, end);
+    return {
+      lessonNumber: idx + 1,
+      title: LESSON_TITLES[idx] || `Lesson ${idx + 1}`,
+      rangeLabel: `Words ${start + 1}–${Math.min(end, words.length || end)}`,
+      words: slice,
+    };
+  });
+}
+
+export function getPronunciationChallengeWords(words = []) {
+  const flagged = words.filter((w) => w.isPronunciationChallenge === true);
+  if (flagged.length > 0) return flagged;
+  return words.slice(0, PRONUNCIATION_WORDS_PER_DAY);
+}
+
+export async function loadDayCollectionAsync(dayNumber) {
+  const padded = String(dayNumber).padStart(3, '0');
+  const key = `./day-${padded}.json`;
+  const loader = lazyDayModules[key];
+  if (!loader) return null;
+  const mod = await loader();
+  return Array.isArray(mod.default) ? mod.default : [];
 }
 
 export { registry };

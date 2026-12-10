@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T21:26:40.250Z",
+  "updatedAt": "2026-12-10T22:50:47.255Z",
   "totalCollections": 10,
   "totalWords": 1000,
   "collections": [
@@ -8,70 +8,110 @@
       "title": "Everyday English",
       "file": "day-001.json",
       "dateAdded": "2026-12-11",
-      "count": 100
+      "count": 100,
+      "stage": 1,
+      "stageTitle": "Everyday English Foundations",
+      "levelsLabel": "A2–B2",
+      "pronunciationCount": 30
     },
     {
       "day": 2,
       "title": "Daily Conversations",
       "file": "day-002.json",
       "dateAdded": "2026-12-11",
-      "count": 100
+      "count": 100,
+      "stage": 1,
+      "stageTitle": "Everyday English Foundations",
+      "levelsLabel": "A2–B2",
+      "pronunciationCount": 30
     },
     {
       "day": 3,
       "title": "Study & Work",
       "file": "day-003.json",
       "dateAdded": "2026-12-11",
-      "count": 100
+      "count": 100,
+      "stage": 1,
+      "stageTitle": "Everyday English Foundations",
+      "levelsLabel": "A2–B2",
+      "pronunciationCount": 30
     },
     {
       "day": 4,
       "title": "Feelings & Expressions",
       "file": "day-004.json",
       "dateAdded": "2026-12-11",
-      "count": 100
+      "count": 100,
+      "stage": 1,
+      "stageTitle": "Everyday English Foundations",
+      "levelsLabel": "A2–B2",
+      "pronunciationCount": 30
     },
     {
       "day": 5,
       "title": "Practical English",
       "file": "day-005.json",
       "dateAdded": "2026-12-11",
-      "count": 100
+      "count": 100,
+      "stage": 1,
+      "stageTitle": "Everyday English Foundations",
+      "levelsLabel": "A2–B2",
+      "pronunciationCount": 30
     },
     {
       "day": 6,
       "title": "Home & Routines",
       "file": "day-006.json",
       "dateAdded": "2026-12-11",
-      "count": 100
+      "count": 100,
+      "stage": 1,
+      "stageTitle": "Everyday English Foundations",
+      "levelsLabel": "A1–B1",
+      "pronunciationCount": 30
     },
     {
       "day": 7,
       "title": "Food & Cooking",
       "file": "day-007.json",
       "dateAdded": "2026-12-11",
-      "count": 100
+      "count": 100,
+      "stage": 1,
+      "stageTitle": "Everyday English Foundations",
+      "levelsLabel": "A1–B2",
+      "pronunciationCount": 30
     },
     {
       "day": 8,
       "title": "Time & Nature",
       "file": "day-008.json",
       "dateAdded": "2026-12-11",
-      "count": 100
+      "count": 100,
+      "stage": 1,
+      "stageTitle": "Everyday English Foundations",
+      "levelsLabel": "A1–B2",
+      "pronunciationCount": 30
     },
     {
       "day": 9,
       "title": "People & Health",
       "file": "day-009.json",
       "dateAdded": "2026-12-11",
-      "count": 100
+      "count": 100,
+      "stage": 1,
+      "stageTitle": "Everyday English Foundations",
+      "levelsLabel": "A1–B2",
+      "pronunciationCount": 30
     },
     {
       "day": 10,
       "title": "City & Objects",
       "file": "day-010.json",
       "dateAdded": "2026-12-11",
-      "count": 100
+      "count": 100,
+      "stage": 1,
+      "stageTitle": "Everyday English Foundations",
+      "levelsLabel": "A1–B1",
+      "pronunciationCount": 30
     }
   ]
 }

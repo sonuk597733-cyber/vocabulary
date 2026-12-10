@@ -10,7 +10,14 @@
     "hindiExample": "स्क्रिप्ट काम के दोहराए जाने वाले कार्यों को स्वचालित कर सकती हैं।",
     "level": "B2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ऑ-ट-मेट",
+    "syllables": "Au-to-mate",
+    "englishDefinition": "Verb (B2, Technology): To perform the action expressed by \"स्वचालित करना\" in real-life communication.",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"AW\" syllable (AW-tuh-mayt) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-002",
@@ -23,7 +30,14 @@
     "hindiExample": "अपने महत्वपूर्ण दस्तावेज़ों का बैकअप हमेशा रखें।",
     "level": "A2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "बैक-अप",
+    "syllables": "Backup",
+    "englishDefinition": "Noun (A2, Technology): A common English term meaning \"बैकअप\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"BAK\" syllable (BAK-up) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-003",
@@ -36,7 +50,14 @@
     "hindiExample": "यह चार्जर अधिकांश एंड्रॉइड फ़ोन के साथ अनुकूल है।",
     "level": "B2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कम-पैट-इ-बल",
+    "syllables": "Com-pa-tib-le",
+    "englishDefinition": "Adjective (B2, Technology): Used to describe a quality or state corresponding to \"अनुकूल\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"PAT\" syllable (kum-PAT-ih-bul) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-004",
@@ -49,7 +70,14 @@
     "hindiExample": "मुझे सॉफ़्टवेयर अपडेट के बारे में एक सूचना मिली।",
     "level": "A2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "नो-टि-फ़ि-के-शन",
+    "syllables": "No-ti-fi-ca-tion",
+    "englishDefinition": "Noun (A2, Technology): A common English term meaning \"सूचना\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"KAY\" syllable (noh-tih-fih-KAY-shun) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-005",
@@ -62,7 +90,14 @@
     "hindiExample": "ऑनलाइन फ़ोटो साझा करने से पहले अपनी गोपनीयता सेटिंग जांच लें।",
     "level": "B1",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "प्रिव-अ-सी",
+    "syllables": "Pri-vacy",
+    "englishDefinition": "Noun (B1, Technology): A common English term meaning \"गोपनीयता\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-006",
@@ -75,7 +110,14 @@
     "hindiExample": "आइए वाई-फ़ाई की समस्या का चरण-दर-चरण निवारण करें।",
     "level": "B2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ट्रब-अल-शूट",
+    "syllables": "Troub-leshoot",
+    "englishDefinition": "Verb (B2, Technology): To perform the action expressed by \"समस्या का निवारण करना\" in real-life communication.",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"TRUB\" syllable (TRUB-ul-shoot) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-007",
@@ -88,7 +130,14 @@
     "hindiExample": "आपके नोट्स सभी डिवाइस पर अपने आप सिंक हो जाते हैं।",
     "level": "B2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सिंग-क्र-नाइज़",
+    "syllables": "Syn-chro-nize",
+    "englishDefinition": "Verb (B2, Technology): To perform the action expressed by \"तालमेल बिठाना\" in real-life communication.",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"SING\" syllable (SING-kruh-nyz) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-008",
@@ -101,7 +150,14 @@
     "hindiExample": "यदि पेज धीरे लोड हो रहा है तो अपना ब्राउज़र कैश साफ़ करें।",
     "level": "A2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ब्राउ-ज़र",
+    "syllables": "Brow-ser",
+    "englishDefinition": "Noun (A2, Technology): A common English term meaning \"वेब ब्राउज़र\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"BROW\" syllable (BROW-zer) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-009",
@@ -114,7 +170,14 @@
     "hindiExample": "स्टार्टअप ने एक नया और रचनात्मक सोलर वाटर प्यूरीफायर बनाया।",
     "level": "B2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "इन-अ-व-टिव",
+    "syllables": "In-no-va-tive",
+    "englishDefinition": "Adjective (B2, Technology): Used to describe a quality or state corresponding to \"नवोन्मेषी\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-010",
@@ -127,7 +190,14 @@
     "hindiExample": "मज़बूत पासवर्ड आपके ऑनलाइन खाते की सुरक्षा बढ़ाते हैं।",
     "level": "B1",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सि-क्युअर-रि-टी",
+    "syllables": "Se-cu-rity",
+    "englishDefinition": "Noun (B1, Technology): A common English term meaning \"सुरक्षा\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"KYOOR\" syllable (sih-KYOOR-ih-tee) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-011",
@@ -140,7 +210,14 @@
     "hindiExample": "एक विश्वसनीय दोस्त कभी आपके राज़ किसी को नहीं बताता।",
     "level": "B2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ट्रस्ट-वर-दी",
+    "syllables": "Trust-wor-thy",
+    "englishDefinition": "Adjective (B2, Relationships): Used to describe a quality or state corresponding to \"विश्वसनीय\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Place your tongue lightly between your teeth for the \"th\" sound instead of pronouncing a hard Hindi त/थ/द stop.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-012",
@@ -153,7 +230,14 @@
     "hindiExample": "मेरे माता-पिता हमेशा मुझे नए कौशल सीखने के लिए प्रोत्साहित करते हैं।",
     "level": "B1",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "इन-कर-इज",
+    "syllables": "En-cou-rage",
+    "englishDefinition": "Verb (B1, Relationships): To perform the action expressed by \"प्रोत्साहित करना\" in real-life communication.",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Notice the soft \"zh\" (/ʒ/) sound in the middle of \"Encourage\", softer than a hard \"j\" or \"z\".",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-013",
@@ -166,7 +250,14 @@
     "hindiExample": "जब आप किसी से असहमत हों तब भी आदरपूर्ण रहें।",
     "level": "B1",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "रि-स्पेक्ट-फ़ल",
+    "syllables": "Res-pect-ful",
+    "englishDefinition": "Adjective (B1, Relationships): Used to describe a quality or state corresponding to \"सम्मानजनक\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"SPEKT\" syllable (rih-SPEKT-ful) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-014",
@@ -179,7 +270,14 @@
     "hindiExample": "वह मेरा करीबी दोस्त नहीं है, बस कॉलेज का एक परिचित है।",
     "level": "B2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "अ-क्वेन-टन्स",
+    "syllables": "Acqu-ain-tance",
+    "englishDefinition": "Noun (B2, Relationships): A common English term meaning \"जान-पहचान वाला व्यक्ति\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"KWAYN\" syllable (uh-KWAYN-tuns) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-015",
@@ -192,7 +290,14 @@
     "hindiExample": "किसी को माफ़ करके आगे बढ़ने में हिम्मत लगती है।",
     "level": "A2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "फ़र-गिव",
+    "syllables": "For-give",
+    "englishDefinition": "Verb (A2, Relationships): To perform the action expressed by \"माफ़ करना\" in real-life communication.",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-016",
@@ -205,7 +310,14 @@
     "hindiExample": "साथ देने वाला परिवार होने से कठिन समय आसान हो जाता है।",
     "level": "B1",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स-पॉर-टिव",
+    "syllables": "Sup-por-tive",
+    "englishDefinition": "Adjective (B1, Relationships): Used to describe a quality or state corresponding to \"सहायक\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-017",
@@ -218,7 +330,14 @@
     "hindiExample": "स्वस्थ रिश्तों में आपसी सम्मान और समझौते की ज़रूरत होती है।",
     "level": "B2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कॉम-प्र-माइज़",
+    "syllables": "Com-pro-mise",
+    "englishDefinition": "Noun (B2, Relationships): A common English term meaning \"समझौता\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"KOM\" syllable (KOM-pruh-myz) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-018",
@@ -231,7 +350,14 @@
     "hindiExample": "साथ बैठकर खाना खाने से परिवार का रिश्ता मज़बूत होता है।",
     "level": "B1",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "बॉन्ड",
+    "syllables": "Bond",
+    "englishDefinition": "Noun (B1, Relationships): A common English term meaning \"बंधन\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"BOND\" syllable (BOND) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-019",
@@ -244,7 +370,14 @@
     "hindiExample": "मैं प्रशंसा करता हूँ कि वह कठिन परिस्थितियों को कितनी शांति से संभालती है।",
     "level": "B1",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "अड-माइअर",
+    "syllables": "Ad-mire",
+    "englishDefinition": "Verb (B1, Relationships): To perform the action expressed by \"प्रशंसा करना\" in real-life communication.",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"MY\" syllable (ad-MY-er) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-020",
@@ -257,7 +390,14 @@
     "hindiExample": "जब हम बाहर थे तो हमारे पड़ोसी ने हमारे पौधों को पानी दिया।",
     "level": "A2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ने-बर",
+    "syllables": "Neig-hbor",
+    "englishDefinition": "Noun (A2, Relationships): A common English term meaning \"पड़ोसी\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"NAY\" syllable (NAY-ber) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-021",
@@ -270,7 +410,14 @@
     "hindiExample": "आप किसी भी डिवाइस से अपने अध्ययन नोट्स देख सकते हैं।",
     "level": "B1",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ऐक-सेस",
+    "syllables": "Ac-cess",
+    "englishDefinition": "Verb (B1, Technology): To perform the action expressed by \"पहुँच प्राप्त करना\" in real-life communication.",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"AK\" syllable (AK-ses) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-022",
@@ -283,7 +430,14 @@
     "hindiExample": "अपना बैंक खाता पासवर्ड कभी किसी के साथ साझा न करें।",
     "level": "A2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "अ-काउन्ट",
+    "syllables": "Ac-count",
+    "englishDefinition": "Noun (A2, Technology): A common English term meaning \"खाता\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"KOWNT\" syllable (uh-KOWNT) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-023",
@@ -296,7 +450,14 @@
     "hindiExample": "सर्च एल्गोरिदम प्रासंगिक लेखों को पहले दिखाता है।",
     "level": "B2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ऐल-ग-रि-दम",
+    "syllables": "Al-go-rithm",
+    "englishDefinition": "Noun (B2, Technology): A common English term meaning \"एल्गोरिदम\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Place your tongue lightly between your teeth for the \"th\" sound instead of pronouncing a hard Hindi त/थ/द stop.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-024",
@@ -309,7 +470,14 @@
     "hindiExample": "यह मोबाइल एप्लिकेशन ऑफलाइन भी सुचारू रूप से चलता है।",
     "level": "B1",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ऐप-लि-के-शन",
+    "syllables": "Ap-pli-ca-tion",
+    "englishDefinition": "Noun (B1, Technology): A common English term meaning \"ऐप\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"KAY\" syllable (ap-lih-KAY-shun) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-025",
@@ -322,7 +490,14 @@
     "hindiExample": "ईमेल भेजने से पहले PDF संलग्न करना याद रखें।",
     "level": "B1",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "अ-टैच",
+    "syllables": "At-tach",
+    "englishDefinition": "Verb (B1, Technology): To perform the action expressed by \"संलग्न करना\" in real-life communication.",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"TACH\" syllable (uh-TACH) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-026",
@@ -335,7 +510,14 @@
     "hindiExample": "टेक्स्ट चैट की तुलना में वीडियो कॉल के लिए अधिक बैंडविड्थ की आवश्यकता होती है।",
     "level": "B2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "बैन्ड-विड्थ",
+    "syllables": "Band-width",
+    "englishDefinition": "Noun (B2, Technology): A common English term meaning \"इंटरनेट गति क्षमता\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Place your tongue lightly between your teeth for the \"th\" sound instead of pronouncing a hard Hindi त/थ/द stop.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-027",
@@ -348,7 +530,14 @@
     "hindiExample": "फ़ोन की बैटरी बचाने के लिए स्क्रीन की चमक कम करें।",
     "level": "A2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "बैट-अर-ई",
+    "syllables": "Bat-tery",
+    "englishDefinition": "Noun (A2, Technology): A common English term meaning \"बैटरी\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"BAT\" syllable (BAT-uh-ree) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-028",
@@ -361,7 +550,14 @@
     "hindiExample": "दैनिक अभ्यास के लिए इस शब्दावली साइट को बुकमार्क करें।",
     "level": "B1",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "बुक-माक",
+    "syllables": "Book-mark",
+    "englishDefinition": "Verb (B1, Technology): To perform the action expressed by \"बुकमार्क करना\" in real-life communication.",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"BUK\" syllable (BUK-mark) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-029",
@@ -374,7 +570,14 @@
     "hindiExample": "ऑनलाइन परीक्षा से पहले अपना लैपटॉप पूरा चार्ज कर लें।",
     "level": "A2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "चाज",
+    "syllables": "Charge",
+    "englishDefinition": "Verb (A2, Technology): To perform the action expressed by \"चार्ज करना\" in real-life communication.",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Notice the soft \"zh\" (/ʒ/) sound in the middle of \"Charge\", softer than a hard \"j\" or \"z\".",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-030",
@@ -387,7 +590,14 @@
     "hindiExample": "उच्चारण सुनने के लिए स्पीकर आइकन पर क्लिक करें।",
     "level": "A2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "क्लिक",
+    "syllables": "Click",
+    "englishDefinition": "Verb (A2, Technology): To perform the action expressed by \"क्लिक करना\" in real-life communication.",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"KLIK\" syllable (KLIK) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-031",
@@ -400,7 +610,14 @@
     "hindiExample": "महत्वपूर्ण फ़ोटो को सुरक्षित रूप से क्लाउड पर बैकअप करें।",
     "level": "B1",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "क्लाउड",
+    "syllables": "Cloud",
+    "englishDefinition": "Noun (B1, Technology): A common English term meaning \"क्लाउड स्टोरेज\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"KLOWD\" syllable (KLOWD) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-032",
@@ -413,7 +630,14 @@
     "hindiExample": "बेहतर ऑडियो के लिए अपने हेडफ़ोन कनेक्ट करें।",
     "level": "A2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "क-नेक्ट",
+    "syllables": "Con-nect",
+    "englishDefinition": "Verb (A2, Technology): To perform the action expressed by \"जोड़ना\" in real-life communication.",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"NEKT\" syllable (kuh-NEKT) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-033",
@@ -426,7 +650,14 @@
     "hindiExample": "आपका लर्निंग डैशबोर्ड दैनिक प्रगति को ट्रैक करता है।",
     "level": "B1",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डैश-बॉड",
+    "syllables": "Dash-board",
+    "englishDefinition": "Noun (B1, Technology): A common English term meaning \"डैशबोर्ड\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"DASH\" syllable (DASH-bord) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-034",
@@ -439,7 +670,14 @@
     "hindiExample": "शब्दकोश डेटाबेस में पाँच सौ शब्द हैं।",
     "level": "B1",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डे-ट-बेस",
+    "syllables": "Da-ta-base",
+    "englishDefinition": "Noun (B1, Technology): A common English term meaning \"डेटाबेस\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"DAY\" syllable (DAY-tuh-bays) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-035",
@@ -452,7 +690,14 @@
     "hindiExample": "स्टोरेज खाली करने के लिए डुप्लिकेट फ़ाइलें हटाएं।",
     "level": "A2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डि-लीट",
+    "syllables": "De-lete",
+    "englishDefinition": "Verb (A2, Technology): To perform the action expressed by \"हटाना\" in real-life communication.",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"LEET\" syllable (dih-LEET) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-036",
@@ -465,7 +710,14 @@
     "hindiExample": "अपने अध्ययन डिवाइस को शोर वाले अलर्ट से मुक्त रखें।",
     "level": "A2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डि-वाइस",
+    "syllables": "De-vice",
+    "englishDefinition": "Noun (A2, Technology): A common English term meaning \"उपकरण\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-037",
@@ -478,7 +730,14 @@
     "hindiExample": "डिजिटल फ्लैशकार्ड दोहराने को तेज़ और आसान बनाते हैं।",
     "level": "B1",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डिज-इ-टल",
+    "syllables": "Di-gi-tal",
+    "englishDefinition": "Adjective (B1, Technology): Used to describe a quality or state corresponding to \"डिजिटल\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Notice the soft \"zh\" (/ʒ/) sound in the middle of \"Digital\", softer than a hard \"j\" or \"z\".",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-038",
@@ -491,7 +750,14 @@
     "hindiExample": "अपनी प्रगति का बैकअप JSON फ़ाइल के रूप में डाउनलोड करें।",
     "level": "A2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डाउन-लोड",
+    "syllables": "Down-load",
+    "englishDefinition": "Verb (A2, Technology): To perform the action expressed by \"डाउनलोड करना\" in real-life communication.",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"DOWN\" syllable (DOWN-lohd) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-039",
@@ -504,7 +770,14 @@
     "hindiExample": "आप प्रोफ़ाइल में कभी भी अपना नाम संपादित कर सकते हैं।",
     "level": "A2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "एड-इट",
+    "syllables": "Edit",
+    "englishDefinition": "Verb (A2, Technology): To perform the action expressed by \"संपादित करना\" in real-life communication.",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"ED\" syllable (ED-it) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-040",
@@ -517,7 +790,14 @@
     "hindiExample": "मैसेजिंग ऐप चैट की सुरक्षा के लिए एन्क्रिप्शन का उपयोग करते हैं।",
     "level": "B2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "इन-क्रिप-शन",
+    "syllables": "En-cryp-tion",
+    "englishDefinition": "Noun (B2, Technology): A common English term meaning \"एन्क्रिप्शन\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"KRIP\" syllable (en-KRIP-shun) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-041",
@@ -530,7 +810,14 @@
     "hindiExample": "इस ऐप में वॉइस प्लेबैक मेरा पसंदीदा फ़ीचर है।",
     "level": "B1",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "फ़ी-चर",
+    "syllables": "Fea-ture",
+    "englishDefinition": "Noun (B1, Technology): A common English term meaning \"विशेषता\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"FEE\" syllable (FEE-cher) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-042",
@@ -543,7 +830,14 @@
     "hindiExample": "CEFR स्तर B1 के अनुसार शब्द सूची फ़िल्टर करें।",
     "level": "B1",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "फ़िल-टर",
+    "syllables": "Fil-ter",
+    "englishDefinition": "Verb (B1, Technology): To perform the action expressed by \"छानना\" in real-life communication.",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"FIL\" syllable (FIL-ter) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-043",
@@ -556,7 +850,14 @@
     "hindiExample": "सभी PDF को एक अध्ययन फ़ोल्डर में रखें।",
     "level": "A2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "फ़ोल-डर",
+    "syllables": "Fol-der",
+    "englishDefinition": "Noun (A2, Technology): A common English term meaning \"फ़ोल्डर\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"FOHL\" syllable (FOHL-der) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-044",
@@ -569,7 +870,14 @@
     "hindiExample": "यदि रिकॉर्डिंग विफल हो तो माइक्रोफ़ोन हार्डवेयर जांचें।",
     "level": "B1",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "हाड-वेअर",
+    "syllables": "Hard-ware",
+    "englishDefinition": "Noun (B1, Technology): A common English term meaning \"हार्डवेयर\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"HARD\" syllable (HARD-wair) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-045",
@@ -582,7 +890,14 @@
     "hindiExample": "सुचारू ऑडियो के लिए नवीनतम ब्राउज़र अपडेट इंस्टॉल करें।",
     "level": "A2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "इन-स्टॉल",
+    "syllables": "In-stall",
+    "englishDefinition": "Verb (A2, Technology): To perform the action expressed by \"इंस्टॉल करना\" in real-life communication.",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"STAWL\" syllable (in-STAWL) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-046",
@@ -595,7 +910,14 @@
     "hindiExample": "एक साफ़ इंटरफ़ेस शिक्षार्थियों को बेहतर ध्यान लगाने में मदद करता है।",
     "level": "B2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "इन-टर-फ़ेस",
+    "syllables": "In-ter-face",
+    "englishDefinition": "Noun (B2, Technology): A common English term meaning \"इंटरफ़ेस\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"IN\" syllable (IN-ter-fays) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-047",
@@ -608,7 +930,14 @@
     "hindiExample": "तेज़ी से नेविगेट करने के लिए कीबोर्ड शॉर्टकट का उपयोग करें।",
     "level": "A2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "की-बॉड",
+    "syllables": "Key-board",
+    "englishDefinition": "Noun (A2, Technology): A common English term meaning \"कीबोर्ड\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"KEE\" syllable (KEE-bord) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-048",
@@ -621,7 +950,14 @@
     "hindiExample": "अपने भाई-बहन के साथ अध्ययन लिंक साझा करें।",
     "level": "A2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "लिंक",
+    "syllables": "Link",
+    "englishDefinition": "Noun (A2, Technology): A common English term meaning \"लिंक\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"LINK\" syllable (LINK) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-049",
@@ -634,7 +970,14 @@
     "hindiExample": "उच्चारण अभ्यास के लिए माइक्रोफ़ोन की अनुमति दें।",
     "level": "B1",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "माइ-क्र-फ़ोन",
+    "syllables": "Mic-rophone",
+    "englishDefinition": "Noun (B1, Technology): A common English term meaning \"माइक्रोफ़ोन\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"MY\" syllable (MY-kruh-fohn) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-050",
@@ -647,7 +990,14 @@
     "hindiExample": "वीडियो पाठों के लिए एक स्थिर वाई-फ़ाई नेटवर्क पर स्विच करें।",
     "level": "B1",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "नेट-वक",
+    "syllables": "Net-work",
+    "englishDefinition": "Noun (B1, Technology): A common English term meaning \"नेटवर्क\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"NET\" syllable (NET-wurk) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-051",
@@ -660,7 +1010,14 @@
     "hindiExample": "सहेजी गई प्रगति आपके ब्राउज़र के अंदर ऑफलाइन भी काम करती है।",
     "level": "B1",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ऑफ़-लाइन",
+    "syllables": "Of-fline",
+    "englishDefinition": "Adjective (B1, Technology): Used to describe a quality or state corresponding to \"ऑफलाइन\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"OF\" syllable (OF-lyn) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-052",
@@ -673,7 +1030,14 @@
     "hindiExample": "हर महत्वपूर्ण खाते के लिए एक अलग पासवर्ड का उपयोग करें।",
     "level": "A2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "पास-वड",
+    "syllables": "Pass-word",
+    "englishDefinition": "Noun (A2, Technology): A common English term meaning \"पासवर्ड\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"PAS\" syllable (PAS-wurd) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-053",
@@ -686,7 +1050,14 @@
     "hindiExample": "शब्दसेतु एक दैनिक अंग्रेज़ी सीखने का प्लेटफॉर्म है।",
     "level": "B1",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "प्लैट-फ़ॉम",
+    "syllables": "Plat-form",
+    "englishDefinition": "Noun (B1, Technology): A common English term meaning \"मंच\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"PLAT\" syllable (PLAT-form) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-054",
@@ -699,7 +1070,14 @@
     "hindiExample": "लंबी ट्रेन यात्राओं के दौरान पोर्टेबल चार्जर काम आता है।",
     "level": "B2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "पॉर-ट-बल",
+    "syllables": "Por-tab-le",
+    "englishDefinition": "Adjective (B2, Technology): Used to describe a quality or state corresponding to \"पोर्टेबल\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"POR\" syllable (POR-tuh-bul) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-055",
@@ -712,7 +1090,14 @@
     "hindiExample": "अपनी सहेजी गई प्रगति सत्यापित करने के लिए पेज रीफ्रेश करें।",
     "level": "A2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "रि-फ़्रेश",
+    "syllables": "Ref-resh",
+    "englishDefinition": "Verb (A2, Technology): To perform the action expressed by \"रीफ्रेश करना\" in real-life communication.",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"FRESH\" syllable (rih-FRESH) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-056",
@@ -725,7 +1110,14 @@
     "hindiExample": "हर घंटे स्क्रीन से दूर अपनी आँखों को आराम दें।",
     "level": "A2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्क्रीन",
+    "syllables": "Screen",
+    "englishDefinition": "Noun (A2, Technology): A common English term meaning \"स्क्रीन\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"sc\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-057",
@@ -738,7 +1130,14 @@
     "hindiExample": "किसी भी अंग्रेज़ी या हिंदी शब्द को तुरंत खोजें।",
     "level": "A2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सच",
+    "syllables": "Search",
+    "englishDefinition": "Verb (A2, Technology): To perform the action expressed by \"खोजना\" in real-life communication.",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SURCH\" syllable (SURCH) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-058",
@@ -751,7 +1150,14 @@
     "hindiExample": "अभ्यास के बिना धाराप्रवाह बोलने का कोई शॉर्टकट नहीं है।",
     "level": "B1",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "शॉट-कट",
+    "syllables": "Shor-tcut",
+    "englishDefinition": "Noun (B1, Technology): A common English term meaning \"शॉर्टकट\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"SHORT\" syllable (SHORT-kut) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-059",
@@ -764,7 +1170,14 @@
     "hindiExample": "अपने एंटीवायरस सॉफ़्टवेयर को अपडेट रखें।",
     "level": "A2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सॉफ़्ट-वेअर",
+    "syllables": "Soft-ware",
+    "englishDefinition": "Noun (A2, Technology): A common English term meaning \"सॉफ़्टवेयर\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SOFT\" syllable (SOFT-wair) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-060",
@@ -777,7 +1190,14 @@
     "hindiExample": "नए शब्द जोड़ने के लिए एक मान्य JSON फ़ाइल अपलोड करें।",
     "level": "A2",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "अप-लोड",
+    "syllables": "Up-load",
+    "englishDefinition": "Verb (A2, Technology): To perform the action expressed by \"अपलोड करना\" in real-life communication.",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"UP\" syllable (UP-lohd) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-061",
@@ -790,7 +1210,14 @@
     "hindiExample": "दादा-दादी छोटे-छोटे हाव-भाव से गहरा स्नेह दिखाते हैं।",
     "level": "B2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "अ-फ़ेक-शन",
+    "syllables": "Af-fec-tion",
+    "englishDefinition": "Noun (B2, Relationships): A common English term meaning \"स्नेह\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"FEK\" syllable (uh-FEK-shun) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-062",
@@ -803,7 +1230,14 @@
     "hindiExample": "छोटे प्रयासों की कदर करने से दोस्ती मज़बूत रहती है।",
     "level": "B1",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "अ-प्री-शी-एट",
+    "syllables": "Appreciate-bond",
+    "englishDefinition": "Noun (B1, Relationships): A common English term meaning \"कदर करना\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"PREE\" syllable (uh-PREE-shee-ay-ting) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-063",
@@ -816,7 +1250,14 @@
     "hindiExample": "मददगार समुदाय नए लोगों को अपनेपन का एहसास कराते हैं।",
     "level": "B1",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "बि-लॉंग",
+    "syllables": "Be-long",
+    "englishDefinition": "Verb (B1, Relationships): To perform the action expressed by \"जुड़ा होना\" in real-life communication.",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"LONG\" syllable (bih-LONG) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-064",
@@ -829,7 +1270,14 @@
     "hindiExample": "अंग्रेज़ी संवादों का अभ्यास करने के लिए एक स्टडी साथी ढूँढें।",
     "level": "A2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "बड-ई",
+    "syllables": "Buddy",
+    "englishDefinition": "Noun (A2, Relationships): A common English term meaning \"दोस्त\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"BUD\" syllable (BUD-ee) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-065",
@@ -842,7 +1290,14 @@
     "hindiExample": "सच्चे दोस्त आपकी भलाई की परवाह करते हैं।",
     "level": "A2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "केअर",
+    "syllables": "Care",
+    "englishDefinition": "Verb (A2, Relationships): To perform the action expressed by \"परवाह करना\" in real-life communication.",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"KAIR\" syllable (KAIR) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-066",
@@ -855,7 +1310,14 @@
     "hindiExample": "त्योहार साथ मनाने से पड़ोसी करीब आते हैं।",
     "level": "B1",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सेल-इ-ब्रेट",
+    "syllables": "Celebrate-together",
+    "englishDefinition": "Noun (B1, Relationships): A common English term meaning \"साथ उत्सव मनाना\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"SEL\" syllable (SEL-uh-bray-ting) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-067",
@@ -868,7 +1330,14 @@
     "hindiExample": "एक अच्छी किताब एक अद्भुत यात्रा साथी होती है।",
     "level": "B2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कम-पैन-यन",
+    "syllables": "Com-pa-nion",
+    "englishDefinition": "Noun (B2, Relationships): A common English term meaning \"साथी\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"PAN\" syllable (kum-PAN-yun) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-068",
@@ -881,7 +1350,14 @@
     "hindiExample": "शांति से सुनने से अधिकांश पारिवारिक विवाद सुलझ जाते हैं।",
     "level": "B2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कॉन-फ़्लिक्ट",
+    "syllables": "Con-flict",
+    "englishDefinition": "Noun (B2, Relationships): A common English term meaning \"विवाद\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"KON\" syllable (KON-flikt) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-069",
@@ -894,7 +1370,14 @@
     "hindiExample": "ईमानदार बातचीत एक स्थायी मानवीय जुड़ाव बनाती है।",
     "level": "B1",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "क-नेक-शन",
+    "syllables": "Con-nec-tion",
+    "englishDefinition": "Noun (B1, Relationships): A common English term meaning \"संबंध\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"NEK\" syllable (kuh-NEK-shun) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-070",
@@ -907,7 +1390,14 @@
     "hindiExample": "युवा जोड़े ने अपने मोहल्ले में पेड़ लगाए।",
     "level": "A2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कप-अल",
+    "syllables": "Coup-le",
+    "englishDefinition": "Noun (A2, Relationships): A common English term meaning \"जोड़ा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"KUP\" syllable (KUP-ul) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-071",
@@ -920,7 +1410,14 @@
     "hindiExample": "मेरा चचेरा भाई अगले हफ्ते पुणे से हमसे मिलने आ रहा है।",
     "level": "A2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कज़-अन",
+    "syllables": "Cou-sin",
+    "englishDefinition": "Noun (A2, Relationships): A common English term meaning \"चचेरा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"KUZ\" syllable (KUZ-un) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-072",
@@ -933,7 +1430,14 @@
     "hindiExample": "जब भी आपको सलाह की ज़रूरत हो, आप उस पर निर्भर हो सकते हैं।",
     "level": "B1",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डि-पेन्ड",
+    "syllables": "De-pend",
+    "englishDefinition": "Verb (B1, Relationships): To perform the action expressed by \"निर्भर होना\" in real-life communication.",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"PEND\" syllable (dih-PEND) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-073",
@@ -946,7 +1450,14 @@
     "hindiExample": "समानुभूति हमें दूसरे व्यक्ति की भावनाओं को समझने में मदद करती है।",
     "level": "B2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "एम-प-थी",
+    "syllables": "Em-pathy",
+    "englishDefinition": "Noun (B2, Relationships): A common English term meaning \"समानुभूति\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Place your tongue lightly between your teeth for the \"th\" sound instead of pronouncing a hard Hindi त/थ/द stop.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-074",
@@ -959,7 +1470,14 @@
     "hindiExample": "रविवार का डिनर एक प्रिय पारिवारिक परंपरा है।",
     "level": "A2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "फ़ैम-अल-ई",
+    "syllables": "Fa-mily",
+    "englishDefinition": "Noun (A2, Relationships): A common English term meaning \"परिवार\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"FAM\" syllable (FAM-uh-lee) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-075",
@@ -972,7 +1490,14 @@
     "hindiExample": "कॉलेज की दोस्ती अक्सर जीवन भर चलती है।",
     "level": "A2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "फ़्रेन्ड-शिप",
+    "syllables": "Frien-dship",
+    "englishDefinition": "Noun (A2, Relationships): A common English term meaning \"दोस्ती\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"FREND\" syllable (FREND-ship) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-076",
@@ -985,7 +1510,14 @@
     "hindiExample": "भारतीय घरों में हर मेहमान का गर्मजोशी से स्वागत किया जाता है।",
     "level": "A2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "गेस्ट",
+    "syllables": "Guest",
+    "englishDefinition": "Noun (A2, Relationships): A common English term meaning \"मेहमान\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"GEST\" syllable (GEST) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-077",
@@ -998,7 +1530,14 @@
     "hindiExample": "पड़ोसी दशकों तक शांति और सद्भाव के साथ रहे।",
     "level": "B2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "हार-म-नी",
+    "syllables": "Har-mony",
+    "englishDefinition": "Noun (B2, Relationships): A common English term meaning \"सद्भाव\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"HAR\" syllable (HAR-muh-nee) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-078",
@@ -1011,7 +1550,14 @@
     "hindiExample": "उसकी मदद करने की भावना ने सबका स्नेह जीत लिया।",
     "level": "B1",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "हेल्प-फ़ल-नस",
+    "syllables": "Help-ful-ness",
+    "englishDefinition": "Noun (B1, Relationships): A common English term meaning \"मदद करने की भावना\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"HELP\" syllable (HELP-ful-nus) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-079",
@@ -1024,7 +1570,14 @@
     "hindiExample": "मेज़बान ने सुनिश्चित किया कि हर मेहमान सहज महसूस करे।",
     "level": "B1",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "होस्ट",
+    "syllables": "Host",
+    "englishDefinition": "Noun (B1, Relationships): A common English term meaning \"मेज़बान\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"HOHST\" syllable (HOHST) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-080",
@@ -1037,7 +1590,14 @@
     "hindiExample": "दयालुता के छोटे कार्य समुदायों को मज़बूत करते हैं।",
     "level": "B1",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "काइन्ड-नस",
+    "syllables": "Kind-ness",
+    "englishDefinition": "Noun (B1, Relationships): A common English term meaning \"दयालुता\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"KYND\" syllable (KYND-nus) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-081",
@@ -1050,7 +1610,14 @@
     "hindiExample": "वफ़ादारी और ईमानदारी विश्वास के स्तंभ हैं।",
     "level": "B2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "लॉय-अल-टी",
+    "syllables": "Loy-alty",
+    "englishDefinition": "Noun (B2, Relationships): A common English term meaning \"वफ़ादारी\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"LOY\" syllable (LOY-ul-tee) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-082",
@@ -1063,7 +1630,14 @@
     "hindiExample": "एक अच्छा मार्गदर्शक कठिन निर्णयों में आपका मार्गदर्शन करता है।",
     "level": "B1",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "मेन-टॉर",
+    "syllables": "Men-tor",
+    "englishDefinition": "Noun (B1, Relationships): A common English term meaning \"मार्गदर्शक\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"MEN\" syllable (MEN-tor) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-083",
@@ -1076,7 +1650,14 @@
     "hindiExample": "सप्ताह में दो बार भाषा साथी के साथ बोलने का अभ्यास करें।",
     "level": "A2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "पाट-नर",
+    "syllables": "Par-tner",
+    "englishDefinition": "Noun (A2, Relationships): A common English term meaning \"साझेदार\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"PART\" syllable (PART-ner) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-084",
@@ -1089,7 +1670,14 @@
     "hindiExample": "छोटे भाई-बहनों को सिखाने के लिए धैर्य और देखभाल की ज़रूरत होती है।",
     "level": "B1",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "पे-शन्स",
+    "syllables": "Pa-tience",
+    "englishDefinition": "Noun (B1, Relationships): A common English term meaning \"धैर्य\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"PAY\" syllable (PAY-shuns) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-085",
@@ -1102,7 +1690,14 @@
     "hindiExample": "एक करीबी रिश्तेदार रेलवे स्टेशन के पास रहते हैं।",
     "level": "A2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "रेल-अ-टिव",
+    "syllables": "Re-la-tive",
+    "englishDefinition": "Noun (A2, Relationships): A common English term meaning \"रिश्तेदार\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-086",
@@ -1115,7 +1710,14 @@
     "hindiExample": "हर कर्मचारी के साथ गरिमा और सम्मान से पेश आएं।",
     "level": "A2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "रि-स्पेक्ट",
+    "syllables": "Res-pect",
+    "englishDefinition": "Noun (A2, Relationships): A common English term meaning \"सम्मान\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SPEKT\" syllable (rih-SPEKT) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-087",
@@ -1128,7 +1730,14 @@
     "hindiExample": "हमारा स्कूल बैच सर्दियों में पुनर्मिलन की योजना बना रहा है।",
     "level": "B2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "री-यू-न्यन",
+    "syllables": "Re-union",
+    "englishDefinition": "Noun (B2, Relationships): A common English term meaning \"पुनर्मिलन\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"YOO\" syllable (ree-YOO-nyun) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-088",
@@ -1141,7 +1750,14 @@
     "hindiExample": "मेरा छोटा भाई अंग्रेज़ी कॉमिक्स पढ़ना पसंद करता है।",
     "level": "B1",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सिब-लिंग",
+    "syllables": "Sib-ling",
+    "englishDefinition": "Noun (B1, Relationships): A common English term meaning \"भाई या बहन\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"SIB\" syllable (SIB-ling) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-089",
@@ -1154,7 +1770,14 @@
     "hindiExample": "एक दयालु अजनबी ने मेरा गिरा हुआ बटुआ लौटा दिया।",
     "level": "A2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्ट्रेन-जर",
+    "syllables": "St-ranger",
+    "englishDefinition": "Noun (A2, Relationships): A common English term meaning \"अजनबी\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Notice the soft \"zh\" (/ʒ/) sound in the middle of \"Stranger\", softer than a hard \"j\" or \"z\".",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-090",
@@ -1167,7 +1790,14 @@
     "hindiExample": "हमने उनके कठिन सप्ताह में अपनी हार्दिक सहानुभूति व्यक्त की।",
     "level": "B2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सिम-प-थी",
+    "syllables": "Sym-pathy",
+    "englishDefinition": "Noun (B2, Relationships): A common English term meaning \"सहानुभूति\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Place your tongue lightly between your teeth for the \"th\" sound instead of pronouncing a hard Hindi त/थ/द stop.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-091",
@@ -1180,7 +1810,14 @@
     "hindiExample": "हमारी क्रिकेट टीम हर शनिवार सुबह अभ्यास करती है।",
     "level": "A2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "टीम",
+    "syllables": "Team",
+    "englishDefinition": "Noun (A2, Relationships): A common English term meaning \"टीम\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"TEEM\" syllable (TEEM) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-092",
@@ -1193,7 +1830,14 @@
     "hindiExample": "रविवार शाम को हमने साथ में डिनर बनाया।",
     "level": "A2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ट-गेद-अर",
+    "syllables": "To-gether",
+    "englishDefinition": "Adverb (A2, Relationships): Modifies a verb or adjective to express \"साथ में\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Place your tongue lightly between your teeth for the \"th\" sound instead of pronouncing a hard Hindi त/थ/द stop.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-093",
@@ -1206,7 +1850,14 @@
     "hindiExample": "शाम को दीये जलाना एक प्यारी परंपरा है।",
     "level": "B1",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ट्र-डिश-अन",
+    "syllables": "Tra-di-tion",
+    "englishDefinition": "Noun (B1, Relationships): A common English term meaning \"परंपरा\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"DISH\" syllable (truh-DISH-un) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-094",
@@ -1219,7 +1870,14 @@
     "hindiExample": "भरोसा बनने में समय लगता है और टूटने में कुछ सेकंड।",
     "level": "A2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ट्रस्ट",
+    "syllables": "Trust",
+    "englishDefinition": "Noun (A2, Relationships): A common English term meaning \"भरोसा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"TRUST\" syllable (TRUST) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-095",
@@ -1232,7 +1890,14 @@
     "hindiExample": "अच्छा संवाद गहरी समझ पैदा करता है।",
     "level": "B1",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "अन-डर-स्टैन-डिंग",
+    "syllables": "Un-der-stan-ding",
+    "englishDefinition": "Noun (B1, Relationships): A common English term meaning \"समझ\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"STAN\" syllable (un-der-STAN-ding) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-096",
@@ -1245,7 +1910,14 @@
     "hindiExample": "मोहल्ले की एकता से पार्क जल्दी साफ़ हो गया।",
     "level": "B2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "यू-न-टी",
+    "syllables": "Unity",
+    "englishDefinition": "Noun (B2, Relationships): A common English term meaning \"एकता\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"YOO\" syllable (YOO-nih-tee) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-097",
@@ -1258,7 +1930,14 @@
     "hindiExample": "हम हर गर्मी की छुट्टी में अपने दादा-दादी से मिलने जाते हैं।",
     "level": "A2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "विज़-इट",
+    "syllables": "Vi-sit",
+    "englishDefinition": "Verb (A2, Relationships): To perform the action expressed by \"मिलने जाना\" in real-life communication.",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day005-098",
@@ -1271,7 +1950,14 @@
     "hindiExample": "उसने सच्ची आत्मीयता के साथ हमारा स्वागत किया।",
     "level": "B2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "वॉम्थ",
+    "syllables": "Warmth",
+    "englishDefinition": "Noun (B2, Relationships): A common English term meaning \"आत्मीयता\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Place your tongue lightly between your teeth for the \"th\" sound instead of pronouncing a hard Hindi त/थ/द stop.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-099",
@@ -1284,7 +1970,14 @@
     "hindiExample": "हमेशा सच्चे शुभचिंतकों की सलाह को महत्व दें।",
     "level": "B2",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "वेल-विश-अर",
+    "syllables": "Well-wisher",
+    "englishDefinition": "Noun (B2, Relationships): A common English term meaning \"शुभचिंतक\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day005-100",
@@ -1297,6 +1990,13 @@
     "hindiExample": "शाम की सैर पारिवारिक जुड़ाव के लिए बहुत अच्छी है।",
     "level": "B1",
     "category": "Relationships",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "बॉन-डिंग",
+    "syllables": "Bon-ding",
+    "englishDefinition": "Noun (B1, Relationships): A common English term meaning \"आपसी जुड़ाव\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"BON\" syllable (BON-ding) and keep unstressed syllables light.",
+    "usageContext": "Social bonding, family conversations, and interpersonal trust",
+    "isPronunciationChallenge": false
   }
 ]

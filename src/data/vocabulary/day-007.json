@@ -10,7 +10,14 @@
     "hindiExample": "भीगे हुए बादाम सुबह का स्वस्थ नाश्ता हैं।",
     "level": "A2",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "आ-मन्ड",
+    "syllables": "Al-mond",
+    "englishDefinition": "Noun (A2, Health & Lifestyle): A common English term meaning \"बादाम\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep the \"l\" silent in \"Almond\" — pronounce it smoothly like \"AH-mund\", not with a hard \"l\".",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-002",
@@ -23,7 +30,14 @@
     "hindiExample": "बाहर टहलने से अच्छी भूख लगती है।",
     "level": "B1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ऐप-इ-टाइट",
+    "syllables": "Ap-pe-tite",
+    "englishDefinition": "Noun (B1, Health & Lifestyle): A common English term meaning \"भूख\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"AP\" syllable (AP-uh-tyt) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-003",
@@ -36,7 +50,14 @@
     "hindiExample": "ताज़ी इलायची चाय में बढ़िया खुशबू लाती है।",
     "level": "B2",
     "category": "Useful Adjectives",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "अ-रो-म",
+    "syllables": "Aroma",
+    "englishDefinition": "Noun (B2, Useful Adjectives): A common English term meaning \"सुगंध\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"ROH\" syllable (uh-ROH-muh) and keep unstressed syllables light.",
+    "usageContext": "Adding precision and detail when describing things or situations",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-004",
@@ -49,7 +70,14 @@
     "hindiExample": "आइए इस रविवार केले का केक बेक करें।",
     "level": "A2",
     "category": "Actions & Activities",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "बेक",
+    "syllables": "Bake",
+    "englishDefinition": "Verb (A2, Actions & Activities): To perform the action expressed by \"बेक करना\" in real-life communication.",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"BAYK\" syllable (BAYK) and keep unstressed syllables light.",
+    "usageContext": "Describing daily tasks, routines, and purposeful actions",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-005",
@@ -62,7 +90,14 @@
     "hindiExample": "दाल, हरी सब्ज़ियों और अनाज के साथ संतुलित आहार लें।",
     "level": "B1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "बैल-अन्स्ट",
+    "syllables": "Balanced-diet",
+    "englishDefinition": "Noun (B1, Health & Lifestyle): A common English term meaning \"संतुलित आहार\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"BAL\" syllable (BAL-unst) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-006",
@@ -75,7 +110,14 @@
     "hindiExample": "सुबह के व्यायाम से पहले एक पका केला खाएं।",
     "level": "A1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ब-ना-न",
+    "syllables": "Ba-nana",
+    "englishDefinition": "Noun (A1, Health & Lifestyle): A common English term meaning \"केला\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"NAH\" syllable (buh-NAH-nuh) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-007",
@@ -88,7 +130,14 @@
     "hindiExample": "डोसा का घोल रात भर खमीर उठने के लिए रखें।",
     "level": "B1",
     "category": "Actions & Activities",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "बैट-अर",
+    "syllables": "Bat-ter",
+    "englishDefinition": "Noun (B1, Actions & Activities): A common English term meaning \"घोल (डोसा\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"BAT\" syllable (BAT-er) and keep unstressed syllables light.",
+    "usageContext": "Describing daily tasks, routines, and purposeful actions",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-008",
@@ -101,7 +150,14 @@
     "hindiExample": "छाछ गर्मियों का एक ठंडक देने वाला पेय है।",
     "level": "B2",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "बेव-अर-इज",
+    "syllables": "Be-ve-rage",
+    "englishDefinition": "Noun (B2, Health & Lifestyle): A common English term meaning \"पेय पदार्थ\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Notice the soft \"zh\" (/ʒ/) sound in the middle of \"Beverage\", softer than a hard \"j\" or \"z\".",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-009",
@@ -114,7 +170,14 @@
     "hindiExample": "तेज़ स्वाद के बावजूद करेला स्वास्थ्यवर्धक है।",
     "level": "A2",
     "category": "Useful Adjectives",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "बिट-अर",
+    "syllables": "Bit-ter",
+    "englishDefinition": "Adjective (A2, Useful Adjectives): Used to describe a quality or state corresponding to \"कड़वा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"BIT\" syllable (BIT-er) and keep unstressed syllables light.",
+    "usageContext": "Adding precision and detail when describing things or situations",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-010",
@@ -127,7 +190,14 @@
     "hindiExample": "डॉक्टर ने दो दिनों के लिए सादा फीका खाना सुझाया।",
     "level": "B2",
     "category": "Useful Adjectives",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ब्लैन्ड",
+    "syllables": "Bland",
+    "englishDefinition": "Adjective (B2, Useful Adjectives): Used to describe a quality or state corresponding to \"फीका\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"BLAND\" syllable (BLAND) and keep unstressed syllables light.",
+    "usageContext": "Adding precision and detail when describing things or situations",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-011",
@@ -140,7 +210,14 @@
     "hindiExample": "नाश्ते के लिए ब्राउन ब्रेड के दो स्लाइस सेकें।",
     "level": "A1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ब्रेड",
+    "syllables": "Bread",
+    "englishDefinition": "Noun (A1, Health & Lifestyle): A common English term meaning \"ब्रेड\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"BRED\" syllable (BRED) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-012",
@@ -153,7 +230,14 @@
     "hindiExample": "व्यस्त कॉलेज के दिनों में सुबह का नाश्ता कभी न छोड़ें।",
     "level": "A1",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ब्रेक-फ़स्ट",
+    "syllables": "Break-fast",
+    "englishDefinition": "Noun (A1, Daily Conversation): A common English term meaning \"सुबह का नाश्ता\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"BREK\" syllable (BREK-fust) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-013",
@@ -166,7 +250,14 @@
     "hindiExample": "गर्म सब्ज़ी का शोरबा गले की खराश में आराम देता है।",
     "level": "B2",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ब्रॉथ",
+    "syllables": "Broth",
+    "englishDefinition": "Noun (B2, Health & Lifestyle): A common English term meaning \"शोरबा\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Place your tongue lightly between your teeth for the \"th\" sound instead of pronouncing a hard Hindi त/थ/द stop.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-014",
@@ -179,7 +270,14 @@
     "hindiExample": "टोस्ट पर मक्खन की हल्की परत लगाएं।",
     "level": "A1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "बट-अर",
+    "syllables": "But-ter",
+    "englishDefinition": "Noun (A1, Health & Lifestyle): A common English term meaning \"मक्खन\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"BUT\" syllable (BUT-er) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-015",
@@ -192,7 +290,14 @@
     "hindiExample": "सब्ज़ी के लिए ताज़ी पत्तागोभी काटें।",
     "level": "A2",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कैब-इज",
+    "syllables": "Cab-bage",
+    "englishDefinition": "Noun (A2, Health & Lifestyle): A common English term meaning \"पत्तागोभी\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Notice the soft \"zh\" (/ʒ/) sound in the middle of \"Cabbage\", softer than a hard \"j\" or \"z\".",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-016",
@@ -205,7 +310,14 @@
     "hindiExample": "दूध में दो हरी इलायची कूटकर डालें।",
     "level": "B1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कार-ड-मम",
+    "syllables": "Car-da-mom",
+    "englishDefinition": "Noun (B1, Health & Lifestyle): A common English term meaning \"इलायची\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"KAR\" syllable (KAR-duh-mum) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-017",
@@ -218,7 +330,14 @@
     "hindiExample": "सर्दियों की गाजर हलवे में मीठी लगती है।",
     "level": "A1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कैर-अट",
+    "syllables": "Car-rot",
+    "englishDefinition": "Noun (A1, Health & Lifestyle): A common English term meaning \"गाजर\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"KAIR\" syllable (KAIR-ut) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-018",
@@ -231,7 +350,14 @@
     "hindiExample": "खीर को भुने हुए काजू से सजाएं।",
     "level": "B1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कैश-ऊ",
+    "syllables": "Cashew",
+    "englishDefinition": "Noun (B1, Health & Lifestyle): A common English term meaning \"काजू\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"KASH\" syllable (KASH-oo) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-019",
@@ -244,7 +370,14 @@
     "hindiExample": "ओट्स और बाजरा पौष्टिक नाश्ता अनाज हैं।",
     "level": "B1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सिअर-री-अल",
+    "syllables": "Ce-real",
+    "englishDefinition": "Noun (B1, Health & Lifestyle): A common English term meaning \"अनाज\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"SEER\" syllable (SEER-ee-ul) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-020",
@@ -257,7 +390,14 @@
     "hindiExample": "पास्ता के ऊपर थोड़ा चीज़ कद्दूकस करें।",
     "level": "A1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "चीज़",
+    "syllables": "Cheese",
+    "englishDefinition": "Noun (A1, Health & Lifestyle): A common English term meaning \"पनीर\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"CHEEZ\" syllable (CHEEZ) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-021",
@@ -270,7 +410,14 @@
     "hindiExample": "यदि आप हल्का तीखा पसंद करते हैं तो केवल एक हरी मिर्च डालें।",
     "level": "A2",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "चिल-ई",
+    "syllables": "Chili",
+    "englishDefinition": "Noun (A2, Health & Lifestyle): A common English term meaning \"मिर्च\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"CHIL\" syllable (CHIL-ee) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-022",
@@ -283,7 +430,14 @@
     "hindiExample": "दालचीनी की छड़ें मसाला चाय में गर्माहट देती हैं।",
     "level": "B1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सिन-अ-मन",
+    "syllables": "Cin-na-mon",
+    "englishDefinition": "Noun (B1, Health & Lifestyle): A common English term meaning \"दालचीनी\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"SIN\" syllable (SIN-uh-mun) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-023",
@@ -296,7 +450,14 @@
     "hindiExample": "खट्टे फल विटामिन C से भरपूर होते हैं।",
     "level": "B2",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सिट-रस",
+    "syllables": "Cit-rus",
+    "englishDefinition": "Adjective (B2, Health & Lifestyle): Used to describe a quality or state corresponding to \"खट्टे फल (नींबू\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"SIT\" syllable (SIT-rus) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-024",
@@ -309,7 +470,14 @@
     "hindiExample": "सुगंध के लिए चावल उबालते समय एक लौंग डालें।",
     "level": "B1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "क्लोव",
+    "syllables": "Clove",
+    "englishDefinition": "Noun (B1, Health & Lifestyle): A common English term meaning \"लौंग\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-025",
@@ -322,7 +490,14 @@
     "hindiExample": "ताज़ी नारियल चटनी इडली के साथ बहुत अच्छी लगती है।",
     "level": "A2",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "को-क-नट",
+    "syllables": "Co-co-nut",
+    "englishDefinition": "Noun (A2, Health & Lifestyle): A common English term meaning \"नारियल\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"KOH\" syllable (KOH-kuh-nut) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-026",
@@ -335,7 +510,14 @@
     "hindiExample": "फ़िल्टर कॉफ़ी पूरे दक्षिण भारत में लोकप्रिय है।",
     "level": "A1",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कॉफ़-ई",
+    "syllables": "Cof-fee",
+    "englishDefinition": "Noun (A1, Daily Conversation): A common English term meaning \"कॉफ़ी\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"KOF\" syllable (KOF-ee) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-027",
@@ -348,7 +530,14 @@
     "hindiExample": "दाल के ऊपर कटा हुआ हरा धनिया छिड़कें।",
     "level": "B1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कॉर-ई-ऐन-डर",
+    "syllables": "Co-ri-an-der",
+    "englishDefinition": "Noun (B1, Health & Lifestyle): A common English term meaning \"धनिया\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"AN\" syllable (kor-ee-AN-der) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-028",
@@ -361,7 +550,14 @@
     "hindiExample": "फ्रूट सलाद के ऊपर ताज़ी मलाई डालें।",
     "level": "A2",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "क्रीम",
+    "syllables": "Cream",
+    "englishDefinition": "Noun (A2, Health & Lifestyle): A common English term meaning \"मलाई\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"KREEM\" syllable (KREEM) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-029",
@@ -374,7 +570,14 @@
     "hindiExample": "समोसे गर्म और कुरकुरे रहते ही परोसें।",
     "level": "B1",
     "category": "Useful Adjectives",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "क्रिस-पी",
+    "syllables": "Crispy",
+    "englishDefinition": "Adjective (B1, Useful Adjectives): Used to describe a quality or state corresponding to \"कुरकुरा\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"KRIS\" syllable (KRIS-pee) and keep unstressed syllables light.",
+    "usageContext": "Adding precision and detail when describing things or situations",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-030",
@@ -387,7 +590,14 @@
     "hindiExample": "खीरे के टुकड़े गर्मियों में शरीर को तरोताज़ा रखते हैं।",
     "level": "A2",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "क्यू-कम-बर",
+    "syllables": "Cu-cum-ber",
+    "englishDefinition": "Noun (A2, Health & Lifestyle): A common English term meaning \"खीरा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"KYOO\" syllable (KYOO-kum-ber) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-031",
@@ -400,7 +610,14 @@
     "hindiExample": "दाल में जीरे का तड़का लगाएं।",
     "level": "B1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "क्यू-मिन",
+    "syllables": "Cu-min",
+    "englishDefinition": "Noun (B1, Health & Lifestyle): A common English term meaning \"जीरा\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"KYOO\" syllable (KYOO-min) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-032",
@@ -413,7 +630,14 @@
     "hindiExample": "दही और पनीर रोज़मर्रा के डेयरी खाद्य पदार्थ हैं।",
     "level": "B1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डेअर-री",
+    "syllables": "Dairy",
+    "englishDefinition": "Noun (B1, Health & Lifestyle): A common English term meaning \"डेयरी\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"DAIR\" syllable (DAIR-ee) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-033",
@@ -426,7 +650,14 @@
     "hindiExample": "आपकी माँ ने आज रात बहुत स्वादिष्ट खाना बनाया।",
     "level": "A2",
     "category": "Useful Adjectives",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डि-लिश-अस",
+    "syllables": "De-lici-ous",
+    "englishDefinition": "Adjective (A2, Useful Adjectives): Used to describe a quality or state corresponding to \"स्वादिष्ट\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"LISH\" syllable (dih-LISH-us) and keep unstressed syllables light.",
+    "usageContext": "Adding precision and detail when describing things or situations",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-034",
@@ -439,7 +670,14 @@
     "hindiExample": "गुलाब जामुन एक पारंपरिक भारतीय मिठाई है।",
     "level": "A2",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डि-ज़ट",
+    "syllables": "Des-sert",
+    "englishDefinition": "Noun (A2, Daily Conversation): A common English term meaning \"मीठा व्यंजन\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"ZURT\" syllable (dih-ZURT) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-035",
@@ -452,7 +690,14 @@
     "hindiExample": "खाना पचाने के लिए रात के खाने के बाद धीरे टहलें।",
     "level": "B1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डाइ-जेस्ट",
+    "syllables": "Di-gest",
+    "englishDefinition": "Verb (B1, Health & Lifestyle): To perform the action expressed by \"पचाना\" in real-life communication.",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Notice the soft \"zh\" (/ʒ/) sound in the middle of \"Digest\", softer than a hard \"j\" or \"z\".",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-036",
@@ -465,7 +710,14 @@
     "hindiExample": "हमारा परिवार रात आठ बजे साथ में खाना खाता है।",
     "level": "A1",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डिन-अर",
+    "syllables": "Din-ner",
+    "englishDefinition": "Noun (A1, Daily Conversation): A common English term meaning \"रात का खाना\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"DIN\" syllable (DIN-er) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-037",
@@ -478,7 +730,14 @@
     "hindiExample": "खिचड़ी एक आरामदायक और स्वादिष्ट व्यंजन है।",
     "level": "A2",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डिश",
+    "syllables": "Dish",
+    "englishDefinition": "Noun (A2, Daily Conversation): A common English term meaning \"व्यंजन\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"DISH\" syllable (DISH) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-038",
@@ -491,7 +750,14 @@
     "hindiExample": "आटे को बीस मिनट के लिए ढककर रखें।",
     "level": "B1",
     "category": "Actions & Activities",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डो",
+    "syllables": "Dough",
+    "englishDefinition": "Noun (B1, Actions & Activities): A common English term meaning \"गूंथा हुआ आटा\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"DOH\" syllable (DOH) and keep unstressed syllables light.",
+    "usageContext": "Describing daily tasks, routines, and purposeful actions",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-039",
@@ -504,7 +770,14 @@
     "hindiExample": "उबले अंडे सुबह तुरंत प्रोटीन देते हैं।",
     "level": "A1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "एग",
+    "syllables": "Egg",
+    "englishDefinition": "Noun (A1, Health & Lifestyle): A common English term meaning \"अंडा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"EG\" syllable (EG) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-040",
@@ -517,7 +790,14 @@
     "hindiExample": "नींबू का रस किसी भी सूप का स्वाद बढ़ा देता है।",
     "level": "B1",
     "category": "Useful Adjectives",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "फ़्ले-वर",
+    "syllables": "Fla-vor",
+    "englishDefinition": "Noun (B1, Useful Adjectives): A common English term meaning \"स्वाद\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Adding precision and detail when describing things or situations",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-041",
@@ -530,7 +810,14 @@
     "hindiExample": "गेहूँ के आटे को एयरटाइट डिब्बे में रखें।",
     "level": "A2",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "फ़्लाउ-अर",
+    "syllables": "Flour",
+    "englishDefinition": "Noun (A2, Health & Lifestyle): A common English term meaning \"आटा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"FLOW\" syllable (FLOW-er) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-042",
@@ -543,7 +830,14 @@
     "hindiExample": "सुबह जल्दी ताज़ी हरी सब्ज़ियाँ खरीदें।",
     "level": "A1",
     "category": "Useful Adjectives",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "फ़्रेश",
+    "syllables": "Fresh",
+    "englishDefinition": "Adjective (A1, Useful Adjectives): Used to describe a quality or state corresponding to \"ताज़ा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"FRESH\" syllable (FRESH) and keep unstressed syllables light.",
+    "usageContext": "Adding precision and detail when describing things or situations",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-043",
@@ -556,7 +850,14 @@
     "hindiExample": "मौसमी फल ज़्यादा स्वादिष्ट होते हैं और सस्ते भी।",
     "level": "A1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "फ़्रूट",
+    "syllables": "Fruit",
+    "englishDefinition": "Noun (A1, Health & Lifestyle): A common English term meaning \"फल\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"FROOT\" syllable (FROOT) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-044",
@@ -569,7 +870,14 @@
     "hindiExample": "कटलेट को सुनहरा भूरा होने तक हल्का तलें।",
     "level": "A2",
     "category": "Actions & Activities",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "फ़्राइ",
+    "syllables": "Fry",
+    "englishDefinition": "Verb (A2, Actions & Activities): To perform the action expressed by \"तलना\" in real-life communication.",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"FRY\" syllable (FRY) and keep unstressed syllables light.",
+    "usageContext": "Describing daily tasks, routines, and purposeful actions",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-045",
@@ -582,7 +890,14 @@
     "hindiExample": "कुटा हुआ लहसुन टमाटर की चटनी में स्वाद बढ़ाता है।",
     "level": "A2",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "गार-लिक",
+    "syllables": "Gar-lic",
+    "englishDefinition": "Noun (A2, Health & Lifestyle): A common English term meaning \"लहसुन\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"GAR\" syllable (GAR-lik) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-046",
@@ -595,7 +910,14 @@
     "hindiExample": "उबलती चाय में ताज़ा अदरक कद्दूकस करें।",
     "level": "A2",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "जिन-जर",
+    "syllables": "Ginger",
+    "englishDefinition": "Noun (A2, Health & Lifestyle): A common English term meaning \"अदरक\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Notice the soft \"zh\" (/ʒ/) sound in the middle of \"Ginger\", softer than a hard \"j\" or \"z\".",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-047",
@@ -608,7 +930,14 @@
     "hindiExample": "चावल और गेहूँ भारत के मुख्य अनाज हैं।",
     "level": "B1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ग्रेन",
+    "syllables": "Grain",
+    "englishDefinition": "Noun (B1, Health & Lifestyle): A common English term meaning \"अनाज\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"GRAYN\" syllable (GRAYN) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-048",
@@ -621,7 +950,14 @@
     "hindiExample": "शिमला मिर्च के साथ पनीर के टुकड़े ग्रिल करें।",
     "level": "B1",
     "category": "Actions & Activities",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ग्रिल",
+    "syllables": "Grill",
+    "englishDefinition": "Verb (B1, Actions & Activities): To perform the action expressed by \"सेंकना\" in real-life communication.",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"GRIL\" syllable (GRIL) and keep unstressed syllables light.",
+    "usageContext": "Describing daily tasks, routines, and purposeful actions",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-049",
@@ -634,7 +970,14 @@
     "hindiExample": "गर्म नींबू पानी में थोड़ा शहद मिलाएं।",
     "level": "A2",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "हन-ई",
+    "syllables": "Ho-ney",
+    "englishDefinition": "Noun (A2, Health & Lifestyle): A common English term meaning \"शहद\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"HUN\" syllable (HUN-ee) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-050",
@@ -647,7 +990,14 @@
     "hindiExample": "क्या लंबी क्लास के बाद आपको भूख लगी है?",
     "level": "A1",
     "category": "Feelings & Emotions",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "हंग-ग्री",
+    "syllables": "Hungry",
+    "englishDefinition": "Adjective (A1, Feelings & Emotions): Used to describe a quality or state corresponding to \"भूखा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"HUNG\" syllable (HUNG-gree) and keep unstressed syllables light.",
+    "usageContext": "Expressing emotions, reactions, and empathy clearly",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-051",
@@ -660,7 +1010,14 @@
     "hindiExample": "पैकेट के लेबल पर हर सामग्री जांचें।",
     "level": "B1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "इन-ग्री-डी-अन्ट",
+    "syllables": "Ing-re-dient",
+    "englishDefinition": "Noun (B1, Health & Lifestyle): A common English term meaning \"सामग्री\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"GREE\" syllable (in-GREE-dee-unt) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-052",
@@ -673,7 +1030,14 @@
     "hindiExample": "ताज़ा अनार का जूस ऊर्जा बढ़ाता है।",
     "level": "A1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "जूस",
+    "syllables": "Juice",
+    "englishDefinition": "Noun (A1, Health & Lifestyle): A common English term meaning \"रस\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Notice the soft \"zh\" (/ʒ/) sound in the middle of \"Juice\", softer than a hard \"j\" or \"z\".",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-053",
@@ -686,7 +1050,14 @@
     "hindiExample": "पोहे के ऊपर आधा नींबू निचोड़ें।",
     "level": "A1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "लेम-अन",
+    "syllables": "Le-mon",
+    "englishDefinition": "Noun (A1, Health & Lifestyle): A common English term meaning \"नींबू\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"LEM\" syllable (LEM-un) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-054",
@@ -699,7 +1070,14 @@
     "hindiExample": "मसूर और मूंग की दाल प्रोटीन से भरपूर होती है।",
     "level": "B1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "लेन-टिल",
+    "syllables": "Len-til",
+    "englishDefinition": "Noun (B1, Health & Lifestyle): A common English term meaning \"दाल\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"LEN\" syllable (LEN-til) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-055",
@@ -712,7 +1090,14 @@
     "hindiExample": "हम एक बजे साथ में दोपहर का भोजन करते हैं।",
     "level": "A1",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "लन्च",
+    "syllables": "Lunch",
+    "englishDefinition": "Noun (A1, Daily Conversation): A common English term meaning \"दोपहर का भोजन\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"LUNCH\" syllable (LUNCH) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-056",
@@ -725,7 +1110,14 @@
     "hindiExample": "हर गर्मियों में बाज़ार में हापुस आम आते हैं।",
     "level": "A1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "मैंग-गो",
+    "syllables": "Mango",
+    "englishDefinition": "Noun (A1, Health & Lifestyle): A common English term meaning \"आम\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"MANG\" syllable (MANG-goh) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-057",
@@ -738,7 +1130,14 @@
     "hindiExample": "ऑर्डर देने से पहले कैफ़े का मेनू देखें।",
     "level": "A2",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "मेन-यू",
+    "syllables": "Menu",
+    "englishDefinition": "Noun (A2, Daily Conversation): A common English term meaning \"मेनू\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"MEN\" syllable (MEN-yoo) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-058",
@@ -751,7 +1150,14 @@
     "hindiExample": "कृपया बच्चों के लिए सब्ज़ी कम तीखी रखें।",
     "level": "B1",
     "category": "Useful Adjectives",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "माइल्ड",
+    "syllables": "Mild",
+    "englishDefinition": "Adjective (B1, Useful Adjectives): Used to describe a quality or state corresponding to \"हल्का\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"MYLD\" syllable (MYLD) and keep unstressed syllables light.",
+    "usageContext": "Adding precision and detail when describing things or situations",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-059",
@@ -764,7 +1170,14 @@
     "hindiExample": "सोने से पहले गर्म दूध पिएं।",
     "level": "A1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "मिल्क",
+    "syllables": "Milk",
+    "englishDefinition": "Noun (A1, Health & Lifestyle): A common English term meaning \"दूध\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"MILK\" syllable (MILK) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-060",
@@ -777,7 +1190,14 @@
     "hindiExample": "ताज़ी पुदीने की चटनी तीखे नाश्ते को ठंडक देती है।",
     "level": "A2",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "मिन्ट",
+    "syllables": "Mint",
+    "englishDefinition": "Noun (A2, Health & Lifestyle): A common English term meaning \"पुदीना\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"MINT\" syllable (MINT) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-061",
@@ -790,7 +1210,14 @@
     "hindiExample": "गर्म तेल में राई के दाने चटकने दें।",
     "level": "B1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "मस-टड",
+    "syllables": "Mus-tard",
+    "englishDefinition": "Noun (B1, Health & Lifestyle): A common English term meaning \"सरसों\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"MUS\" syllable (MUS-terd) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-062",
@@ -803,7 +1230,14 @@
     "hindiExample": "नूडल्स को केवल तीन मिनट उबालें।",
     "level": "A2",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "नू-डल",
+    "syllables": "Nood-le",
+    "englishDefinition": "Noun (A2, Health & Lifestyle): A common English term meaning \"नूडल\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"NOO\" syllable (NOO-dul) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-063",
@@ -816,7 +1250,14 @@
     "hindiExample": "घर का बना खाना बेहतर पोषण देता है।",
     "level": "B1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "न्यू-ट्रिश-अन",
+    "syllables": "Nut-ri-tion",
+    "englishDefinition": "Noun (B1, Health & Lifestyle): A common English term meaning \"पोषण\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"TRISH\" syllable (nyoo-TRISH-un) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-064",
@@ -829,7 +1270,14 @@
     "hindiExample": "रोज़ाना के खाने में कम से कम तेल का उपयोग करें।",
     "level": "A1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ऑयल",
+    "syllables": "Oil",
+    "englishDefinition": "Noun (A1, Health & Lifestyle): A common English term meaning \"तेल\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"OYL\" syllable (OYL) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-065",
@@ -842,7 +1290,14 @@
     "hindiExample": "प्याज़ को सूखी, हवादार टोकरी में रखें।",
     "level": "A1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "अन-यन",
+    "syllables": "Onion",
+    "englishDefinition": "Noun (A1, Health & Lifestyle): A common English term meaning \"प्याज़\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"UN\" syllable (UN-yun) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-066",
@@ -855,7 +1310,14 @@
     "hindiExample": "दोपहर के नाश्ते के लिए एक संतरा छीलें।",
     "level": "A1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ऑर-इन्ज",
+    "syllables": "Orange",
+    "englishDefinition": "Noun (A1, Health & Lifestyle): A common English term meaning \"संतरा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Notice the soft \"zh\" (/ʒ/) sound in the middle of \"Orange\", softer than a hard \"j\" or \"z\".",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-067",
@@ -868,7 +1330,14 @@
     "hindiExample": "बारिश की शामों में भुनी मूंगफली बहुत अच्छी लगती है।",
     "level": "A2",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "पी-नट",
+    "syllables": "Pea-nut",
+    "englishDefinition": "Noun (A2, Health & Lifestyle): A common English term meaning \"मूंगफली\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"PEE\" syllable (PEE-nut) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-068",
@@ -881,7 +1350,14 @@
     "hindiExample": "ऑमलेट पर पिसी काली मिर्च छिड़कें।",
     "level": "A2",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "पेप-अर",
+    "syllables": "Pep-per",
+    "englishDefinition": "Noun (A2, Health & Lifestyle): A common English term meaning \"काली मिर्च\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"PEP\" syllable (PEP-er) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-069",
@@ -894,7 +1370,14 @@
     "hindiExample": "घर का बना आम का अचार साल भर चलता है।",
     "level": "B1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "पिक-अल",
+    "syllables": "Pick-le",
+    "englishDefinition": "Noun (B1, Health & Lifestyle): A common English term meaning \"अचार\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"PIK\" syllable (PIK-ul) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-070",
@@ -907,7 +1390,14 @@
     "hindiExample": "उबले आलू कई भारतीय नाश्तों में उपयोग होते हैं।",
     "level": "A1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "प-टे-टो",
+    "syllables": "Po-tato",
+    "englishDefinition": "Noun (A1, Health & Lifestyle): A common English term meaning \"आलू\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"TAY\" syllable (puh-TAY-toh) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-071",
@@ -920,7 +1410,14 @@
     "hindiExample": "दालें और अंकुरित अनाज बेहतरीन वनस्पति प्रोटीन हैं।",
     "level": "B1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "प्रो-टीन",
+    "syllables": "Pro-tein",
+    "englishDefinition": "Noun (B1, Health & Lifestyle): A common English term meaning \"प्रोटीन\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"PROH\" syllable (PROH-teen) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-072",
@@ -933,7 +1430,14 @@
     "hindiExample": "मीठे चावल में सुनहरी किशमिश डालें।",
     "level": "B1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "रे-ज़न",
+    "syllables": "Rai-sin",
+    "englishDefinition": "Noun (B1, Health & Lifestyle): A common English term meaning \"किशमिश\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"RAY\" syllable (RAY-zun) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-073",
@@ -946,7 +1450,14 @@
     "hindiExample": "कच्ची सलाद की सब्ज़ियों को अच्छी तरह धोएं।",
     "level": "A2",
     "category": "Useful Adjectives",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "रॉ",
+    "syllables": "Raw",
+    "englishDefinition": "Adjective (A2, Useful Adjectives): Used to describe a quality or state corresponding to \"कच्चा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"RAW\" syllable (RAW) and keep unstressed syllables light.",
+    "usageContext": "Adding precision and detail when describing things or situations",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-074",
@@ -959,7 +1470,14 @@
     "hindiExample": "इस सरल रेसिपी का चरण-दर-चरण पालन करें।",
     "level": "A2",
     "category": "Actions & Activities",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "रेस-इ-पी",
+    "syllables": "Re-cipe",
+    "englishDefinition": "Noun (A2, Actions & Activities): A common English term meaning \"बनाने की विधि\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"RES\" syllable (RES-ih-pee) and keep unstressed syllables light.",
+    "usageContext": "Describing daily tasks, routines, and purposeful actions",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-075",
@@ -972,7 +1490,14 @@
     "hindiExample": "उबले बासमती चावल की खुशबू बहुत अच्छी होती है।",
     "level": "A1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "राइस",
+    "syllables": "Rice",
+    "englishDefinition": "Noun (A1, Health & Lifestyle): A common English term meaning \"चावल\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"RYS\" syllable (RYS) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-076",
@@ -985,7 +1510,14 @@
     "hindiExample": "धीमी आंच पर मूंगफली को सूखा भूनें।",
     "level": "B1",
     "category": "Actions & Activities",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "रोस्ट",
+    "syllables": "Roast",
+    "englishDefinition": "Verb (B1, Actions & Activities): To perform the action expressed by \"भूनना\" in real-life communication.",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"ROHST\" syllable (ROHST) and keep unstressed syllables light.",
+    "usageContext": "Describing daily tasks, routines, and purposeful actions",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-077",
@@ -998,7 +1530,14 @@
     "hindiExample": "दोपहर के भोजन के साथ एक कटोरी ताज़ा सलाद खाएं।",
     "level": "A1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सैल-अड",
+    "syllables": "Sa-lad",
+    "englishDefinition": "Noun (A1, Health & Lifestyle): A common English term meaning \"सलाद\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SAL\" syllable (SAL-ud) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-078",
@@ -1011,7 +1550,14 @@
     "hindiExample": "अतिरिक्त नमक डालने से पहले सूप चख लें।",
     "level": "A1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सॉल्ट",
+    "syllables": "Salt",
+    "englishDefinition": "Noun (A1, Health & Lifestyle): A common English term meaning \"नमक\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SAWLT\" syllable (SAWLT) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-079",
@@ -1024,7 +1570,14 @@
     "hindiExample": "ज़्यादा नमकीन पैकेट वाले चिप्स से बचें।",
     "level": "A2",
     "category": "Useful Adjectives",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सॉल-टी",
+    "syllables": "Salty",
+    "englishDefinition": "Adjective (A2, Useful Adjectives): Used to describe a quality or state corresponding to \"नमकीन\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SAWL\" syllable (SAWL-tee) and keep unstressed syllables light.",
+    "usageContext": "Adding precision and detail when describing things or situations",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-080",
@@ -1037,7 +1590,14 @@
     "hindiExample": "टोस्टेड ब्रेड के साथ गर्म सूप परोसें।",
     "level": "A2",
     "category": "Actions & Activities",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सव",
+    "syllables": "Serve",
+    "englishDefinition": "Verb (A2, Actions & Activities): To perform the action expressed by \"परोसना\" in real-life communication.",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Describing daily tasks, routines, and purposeful actions",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-081",
@@ -1050,7 +1610,14 @@
     "hindiExample": "सब्ज़ी को दस मिनट तक धीमी आंच पर पकने दें।",
     "level": "B2",
     "category": "Actions & Activities",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सिम-अर",
+    "syllables": "Sim-mer",
+    "englishDefinition": "Verb (B2, Actions & Activities): To perform the action expressed by \"धीमी आंच पर पकाना\" in real-life communication.",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"SIM\" syllable (SIM-er) and keep unstressed syllables light.",
+    "usageContext": "Describing daily tasks, routines, and purposeful actions",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-082",
@@ -1063,7 +1630,14 @@
     "hindiExample": "भुने चने शाम का कुरकुरा नाश्ता हैं।",
     "level": "A2",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्नैक",
+    "syllables": "Snack",
+    "englishDefinition": "Noun (A2, Daily Conversation): A common English term meaning \"हल्का नाश्ता\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"sn\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-083",
@@ -1076,7 +1650,14 @@
     "hindiExample": "इमली एक चटपटा खट्टा स्वाद देती है।",
     "level": "A2",
     "category": "Useful Adjectives",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "साउ-अर",
+    "syllables": "Sour",
+    "englishDefinition": "Adjective (A2, Useful Adjectives): Used to describe a quality or state corresponding to \"खट्टा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SOW\" syllable (SOW-er) and keep unstressed syllables light.",
+    "usageContext": "Adding precision and detail when describing things or situations",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-084",
@@ -1089,7 +1670,14 @@
     "hindiExample": "हल्दी एक सुनहरा रोज़मर्रा का मसाला है।",
     "level": "A2",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्पाइस",
+    "syllables": "Spice",
+    "englishDefinition": "Noun (A2, Health & Lifestyle): A common English term meaning \"मसाला\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"sp\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-085",
@@ -1102,7 +1690,14 @@
     "hindiExample": "भारत का स्ट्रीट फ़ूड अपने मसालेदार स्वाद के लिए प्रसिद्ध है।",
     "level": "A2",
     "category": "Useful Adjectives",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्पाइ-सी",
+    "syllables": "Spicy",
+    "englishDefinition": "Adjective (A2, Useful Adjectives): Used to describe a quality or state corresponding to \"तीखा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"sp\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Adding precision and detail when describing things or situations",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-086",
@@ -1115,7 +1710,14 @@
     "hindiExample": "पालक आयरन और फाइबर से भरपूर होता है।",
     "level": "A2",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्पिन-इच",
+    "syllables": "Spi-nach",
+    "englishDefinition": "Noun (A2, Health & Lifestyle): A common English term meaning \"पालक\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"sp\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-087",
@@ -1128,7 +1730,14 @@
     "hindiExample": "तीखापन कम करने के लिए एक चम्मच दही डालें।",
     "level": "B1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्पून-फ़ुल",
+    "syllables": "Spoon-ful",
+    "englishDefinition": "Noun (B1, Health & Lifestyle): A common English term meaning \"एक चम्मच भर\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"sp\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-088",
@@ -1141,7 +1750,14 @@
     "hindiExample": "इडली को बारह मिनट तक भाप में पकाएं।",
     "level": "B1",
     "category": "Actions & Activities",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्टीम",
+    "syllables": "Steam",
+    "englishDefinition": "Verb (B1, Actions & Activities): To perform the action expressed by \"भाप में पकाना\" in real-life communication.",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"st\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Describing daily tasks, routines, and purposeful actions",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-089",
@@ -1154,7 +1770,14 @@
     "hindiExample": "बेहतर स्वास्थ्य के लिए कम चीनी वाली चाय पिएं।",
     "level": "A1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "शुग-अर",
+    "syllables": "Su-gar",
+    "englishDefinition": "Noun (A1, Health & Lifestyle): A common English term meaning \"चीनी\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SHUG\" syllable (SHUG-er) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-090",
@@ -1167,7 +1790,14 @@
     "hindiExample": "हमने हल्के रात्रि भोजन में गर्म सूप लिया।",
     "level": "B1",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सप-अर",
+    "syllables": "Sup-per",
+    "englishDefinition": "Noun (B1, Daily Conversation): A common English term meaning \"रात्रि का हल्का भोजन\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"SUP\" syllable (SUP-er) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-091",
@@ -1180,7 +1810,14 @@
     "hindiExample": "पके आम स्वाभाविक रूप से मीठे होते हैं।",
     "level": "A1",
     "category": "Useful Adjectives",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्वीट",
+    "syllables": "Sweet",
+    "englishDefinition": "Adjective (A1, Useful Adjectives): Used to describe a quality or state corresponding to \"मीठा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"sw\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Adding precision and detail when describing things or situations",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-092",
@@ -1193,7 +1830,14 @@
     "hindiExample": "नींबू जांचने के लिए चटनी चखें।",
     "level": "A2",
     "category": "Actions & Activities",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "टेस्ट",
+    "syllables": "Taste",
+    "englishDefinition": "Verb (A2, Actions & Activities): To perform the action expressed by \"चखना\" in real-life communication.",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"TAYST\" syllable (TAYST) and keep unstressed syllables light.",
+    "usageContext": "Describing daily tasks, routines, and purposeful actions",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-093",
@@ -1206,7 +1850,14 @@
     "hindiExample": "सुबह की चाय पूरे परिवार को साथ लाती है।",
     "level": "A1",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "टी",
+    "syllables": "Tea",
+    "englishDefinition": "Noun (A1, Daily Conversation): A common English term meaning \"चाय\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"TEE\" syllable (TEE) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-094",
@@ -1219,7 +1870,14 @@
     "hindiExample": "जब भी प्यास लगे तो पानी पिएं।",
     "level": "A1",
     "category": "Feelings & Emotions",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "थर-स्टी",
+    "syllables": "Thir-sty",
+    "englishDefinition": "Adjective (A1, Feelings & Emotions): Used to describe a quality or state corresponding to \"प्यासा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Place your tongue lightly between your teeth for the \"th\" sound instead of pronouncing a hard Hindi त/थ/द stop.",
+    "usageContext": "Expressing emotions, reactions, and empathy clearly",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-095",
@@ -1232,7 +1890,14 @@
     "hindiExample": "पीनट बटर के साथ होल-ग्रेन टोस्ट खाएं।",
     "level": "A2",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "टोस्ट",
+    "syllables": "Toast",
+    "englishDefinition": "Noun (A2, Health & Lifestyle): A common English term meaning \"सेकी हुई ब्रेड\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"TOHST\" syllable (TOHST) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-096",
@@ -1245,7 +1910,14 @@
     "hindiExample": "सलाद के लिए सख्त लाल टमाटर चुनें।",
     "level": "A1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ट-मा-टो",
+    "syllables": "To-mato",
+    "englishDefinition": "Noun (A1, Health & Lifestyle): A common English term meaning \"टमाटर\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"MAH\" syllable (tuh-MAH-toh) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-097",
@@ -1258,7 +1930,14 @@
     "hindiExample": "एक चुटकी हल्दी रंग और गर्माहट देती है।",
     "level": "B1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "टर-मर-इक",
+    "syllables": "Tur-me-ric",
+    "englishDefinition": "Noun (B1, Health & Lifestyle): A common English term meaning \"हल्दी\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"TUR\" syllable (TUR-mer-ik) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day007-098",
@@ -1271,7 +1950,14 @@
     "hindiExample": "रोज़ाना कम से कम तीन बार सब्ज़ियाँ खाएं।",
     "level": "A1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "वेज-ट-बल",
+    "syllables": "Ve-ge-table",
+    "englishDefinition": "Noun (A1, Health & Lifestyle): A common English term meaning \"सब्ज़ी\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Notice the soft \"zh\" (/ʒ/) sound in the middle of \"Vegetable\", softer than a hard \"j\" or \"z\".",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-099",
@@ -1284,7 +1970,14 @@
     "hindiExample": "सिरके वाले प्याज़ में थोड़ा सिरका डालें।",
     "level": "B1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "विन-इ-गर",
+    "syllables": "Vi-ne-gar",
+    "englishDefinition": "Noun (B1, Health & Lifestyle): A common English term meaning \"सिरका\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day007-100",
@@ -1297,6 +1990,13 @@
     "hindiExample": "ताज़ी गेहूँ की रोटियाँ नरम और पौष्टिक होती हैं।",
     "level": "A2",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "वीट",
+    "syllables": "Wheat",
+    "englishDefinition": "Noun (A2, Health & Lifestyle): A common English term meaning \"गेहूँ\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": true
   }
 ]

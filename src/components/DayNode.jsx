@@ -22,7 +22,8 @@ export default function DayNode({ dayInfo, index = 0, align = 'center', nodeRef 
   const navigate = useNavigate();
   const { day, title, total, learned, pct, status } = dayInfo;
   const isLocked = status === 'locked';
-  const isCompleted = status === 'completed';
+  const isPerfect = status === 'perfect';
+  const isCompleted = status === 'completed' || isPerfect;
   const isCurrent = status === 'current';
 
   const iconIndex = ((day - 1) % 5) + 1;

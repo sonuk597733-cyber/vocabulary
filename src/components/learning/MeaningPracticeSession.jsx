@@ -26,10 +26,12 @@ import SpeechBubble from './SpeechBubble';
 
 export default function MeaningPracticeSession({
   dayNum,
+  cursorKey,
   words,
   onExit,
   onDayComplete,
 }) {
+  const effectiveCursorKey = cursorKey ?? dayNum;
   const {
     allWords,
     learnedSet,
@@ -48,18 +50,18 @@ export default function MeaningPracticeSession({
 
   const totalCount = words.length;
   const [currentIndex, setCurrentIndex] = useState(() =>
-    clampSessionIndex(progress.dayCursor?.[dayNum] ?? 0, totalCount)
+    clampSessionIndex(progress.dayCursor?.[effectiveCursorKey] ?? 0, totalCount)
   );
   const [showHindi, setShowHindi] = useState(false);
   const [selectedOption, setSelectedOption] = useState(null);
   const [checked, setChecked] = useState(false);
 
-  // Sync if dayNum changes
+  // Sync if dayNum or lesson changes
   useEffect(() => {
     setCurrentIndex(
-      clampSessionIndex(progress.dayCursor?.[dayNum] ?? 0, totalCount)
+      clampSessionIndex(progress.dayCursor?.[effectiveCursorKey] ?? 0, totalCount)
     );
-  }, [dayNum, totalCount]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [effectiveCursorKey, totalCount]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const safeIndex = clampSessionIndex(currentIndex, totalCount);
   const activeWord = words[safeIndex] || null;
@@ -77,9 +79,9 @@ export default function MeaningPracticeSession({
 
   useEffect(() => {
     if (totalCount > 0) {
-      setDayCursor(dayNum, safeIndex);
+      setDayCursor(effectiveCursorKey, safeIndex);
     }
-  }, [dayNum, safeIndex, totalCount, setDayCursor]);
+  }, [effectiveCursorKey, safeIndex, totalCount, setDayCursor]);
 
   const options = useMemo(() => {
     if (!activeWord) return [];

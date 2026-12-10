@@ -208,7 +208,7 @@ export default function PronunciationPracticeSession({
       >
         <div>
           <span className="rounded-full bg-teal-50 px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-teal-700 dark:bg-teal-500/15 dark:text-teal-300">
-            Pronunciation Practice
+            Pronunciation Challenge • {activeWord.difficulty || activeWord.level}
           </span>
           <h1 className="mt-3 text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-5xl">
             {activeWord.word}
@@ -216,6 +216,25 @@ export default function PronunciationPracticeSession({
           <p className="mt-1.5 text-sm font-semibold text-slate-500 dark:text-slate-400">
             {activeWord.ipa} • {activeWord.pronunciation}
           </p>
+          {(activeWord.hindiPronunciation || activeWord.syllables) && (
+            <div className="mt-2.5 flex flex-wrap items-center justify-center gap-2 text-xs">
+              {activeWord.hindiPronunciation && (
+                <span className="rounded-lg bg-slate-100 px-2.5 py-1 font-bold text-slate-700 dark:bg-slate-800 dark:text-slate-200">
+                  Hindi: {activeWord.hindiPronunciation}
+                </span>
+              )}
+              {activeWord.syllables && (
+                <span className="rounded-lg bg-emerald-50 px-2.5 py-1 font-bold text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300">
+                  Syllables: {activeWord.syllables}
+                </span>
+              )}
+            </div>
+          )}
+          {activeWord.pronunciationTip && (
+            <p className="mx-auto mt-2.5 max-w-md rounded-xl border border-amber-200/70 bg-amber-50/70 px-3 py-2 text-[11px] font-medium text-amber-900 dark:border-amber-500/20 dark:bg-amber-500/10 dark:text-amber-200">
+              {activeWord.pronunciationTip}
+            </p>
+          )}
         </div>
 
         {/* Listen Button */}

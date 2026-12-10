@@ -10,7 +10,14 @@
     "hindiExample": "दोपहर में बहुत तेज़ धूप हो जाती है।",
     "level": "A1",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "आफ़-टर-नून",
+    "syllables": "Af-ter-noon",
+    "englishDefinition": "Noun (A1, Daily Conversation): A common English term meaning \"दोपहर\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"NOON\" syllable (af-ter-NOON) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-002",
@@ -23,7 +30,14 @@
     "hindiExample": "पतझड़ में पूरे पार्क में सूखे पत्ते गिरते हैं।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ऑ-टम",
+    "syllables": "Au-tumn",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"पतझड़\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"AW\" syllable (AW-tum) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-003",
@@ -36,7 +50,14 @@
     "hindiExample": "बारिश के बाद शाम की ठंडी हवा चली।",
     "level": "B1",
     "category": "Useful Adjectives",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ब्रीज़",
+    "syllables": "Breeze",
+    "englishDefinition": "Noun (B1, Useful Adjectives): A common English term meaning \"ठंडी हल्की हवा\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"BREEZ\" syllable (BREEZ) and keep unstressed syllables light.",
+    "usageContext": "Adding precision and detail when describing things or situations",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-004",
@@ -49,7 +70,14 @@
     "hindiExample": "तेज़ धूप अंदर आने देने के लिए खिड़की खोलें।",
     "level": "A2",
     "category": "Useful Adjectives",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ब्राइट",
+    "syllables": "Bright",
+    "englishDefinition": "Adjective (A2, Useful Adjectives): Used to describe a quality or state corresponding to \"चमकदार\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"BRYT\" syllable (BRYT) and keep unstressed syllables light.",
+    "usageContext": "Adding precision and detail when describing things or situations",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-005",
@@ -62,7 +90,14 @@
     "hindiExample": "अपनी दीवार के कैलेंडर पर परीक्षा की तारीख़ें चिह्नित करें।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कैल-इन-डर",
+    "syllables": "Ca-len-dar",
+    "englishDefinition": "Noun (A2, Education): A common English term meaning \"कैलेंडर\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"KAL\" syllable (KAL-un-der) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-006",
@@ -75,7 +110,14 @@
     "hindiExample": "यह पुस्तकालय भवन एक शताब्दी से अधिक पुराना है।",
     "level": "B1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सेन-चर-ई",
+    "syllables": "Cen-tury",
+    "englishDefinition": "Noun (B1, Education): A common English term meaning \"शताब्दी\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"SEN\" syllable (SEN-chuh-ree) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-007",
@@ -88,7 +130,14 @@
     "hindiExample": "तटीय शहरों में आर्द्र जलवायु होती है।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "क्लाइ-मट",
+    "syllables": "Cli-mate",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"जलवायु\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"KLY\" syllable (KLY-mit) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-008",
@@ -101,7 +150,14 @@
     "hindiExample": "दोपहर से पहले आसमान बादलों से घिरा दिख रहा है।",
     "level": "A2",
     "category": "Useful Adjectives",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "क्लाउ-डी",
+    "syllables": "Cloudy",
+    "englishDefinition": "Adjective (A2, Useful Adjectives): Used to describe a quality or state corresponding to \"बादलों से घिरा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"KLOW\" syllable (KLOW-dee) and keep unstressed syllables light.",
+    "usageContext": "Adding precision and detail when describing things or situations",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-009",
@@ -114,7 +170,14 @@
     "hindiExample": "नवंबर में सुबहें ठंडी लगती हैं।",
     "level": "A1",
     "category": "Useful Adjectives",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कूल",
+    "syllables": "Cool",
+    "englishDefinition": "Adjective (A1, Useful Adjectives): Used to describe a quality or state corresponding to \"शीतल\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"KOOL\" syllable (KOOL) and keep unstressed syllables light.",
+    "usageContext": "Adding precision and detail when describing things or situations",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-010",
@@ -127,7 +190,14 @@
     "hindiExample": "भोर से ठीक पहले पक्षी गाना शुरू कर देते हैं।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डॉन",
+    "syllables": "Dawn",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"भोर\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"DAWN\" syllable (DAWN) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-011",
@@ -140,7 +210,14 @@
     "hindiExample": "गर्मियों की शामों में दिन का उजाला अधिक देर तक रहता है।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डे-लाइट",
+    "syllables": "Day-light",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"दिन का उजाला\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"DAY\" syllable (DAY-lyt) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-012",
@@ -153,7 +230,14 @@
     "hindiExample": "मोबाइल इंटरनेट ने एक दशक में दैनिक जीवन बदल दिया।",
     "level": "B1",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डेक-एड",
+    "syllables": "De-cade",
+    "englishDefinition": "Noun (B1, Technology): A common English term meaning \"दशक\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"DEK\" syllable (DEK-ayd) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-013",
@@ -166,7 +250,14 @@
     "hindiExample": "सुबह की ओस घास पर चमक रही थी।",
     "level": "B2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ड्यू",
+    "syllables": "Dew",
+    "englishDefinition": "Noun (B2, Travel & Places): A common English term meaning \"ओस\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"DYOO\" syllable (DYOO) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-014",
@@ -179,7 +270,14 @@
     "hindiExample": "हमारी सैर के दौरान हल्की बूंदाबांदी शुरू हो गई।",
     "level": "B2",
     "category": "Actions & Activities",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ड्रिज़-अल",
+    "syllables": "Driz-zle",
+    "englishDefinition": "Verb (B2, Actions & Activities): To perform the action expressed by \"बूंदाबांदी होना\" in real-life communication.",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"DRIZ\" syllable (DRIZ-ul) and keep unstressed syllables light.",
+    "usageContext": "Describing daily tasks, routines, and purposeful actions",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-015",
@@ -192,7 +290,14 @@
     "hindiExample": "जल संरक्षण गंभीर सूखे को रोकने में मदद करता है।",
     "level": "B2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ड्राउट",
+    "syllables": "Drought",
+    "englishDefinition": "Noun (B2, Travel & Places): A common English term meaning \"सूखा\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"DROWT\" syllable (DROWT) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-016",
@@ -205,7 +310,14 @@
     "hindiExample": "शाम होते ही स्ट्रीटलाइट अपने आप जल जाती हैं।",
     "level": "B2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डस्क",
+    "syllables": "Dusk",
+    "englishDefinition": "Noun (B2, Travel & Places): A common English term meaning \"गोधूलि बेला\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"DUSK\" syllable (DUSK) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-017",
@@ -218,7 +330,14 @@
     "hindiExample": "पेड़ लगाने से धरती हरी-भरी रहती है।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "अथ",
+    "syllables": "Earth",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"पृथ्वी\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Place your tongue lightly between your teeth for the \"th\" sound instead of pronouncing a hard Hindi त/थ/द stop.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-018",
@@ -231,7 +350,14 @@
     "hindiExample": "हम शाम को बैडमिंटन खेलते हैं।",
     "level": "A1",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ईव-निंग",
+    "syllables": "Eve-ning",
+    "englishDefinition": "Noun (A1, Daily Conversation): A common English term meaning \"शाम\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-019",
@@ -244,7 +370,14 @@
     "hindiExample": "भारी मानसूनी बारिश से स्थानीय सड़कों पर जलभराव हो गया।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "फ़्लड",
+    "syllables": "Flood",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"बाढ़\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"FLUD\" syllable (FLUD) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-020",
@@ -257,7 +390,14 @@
     "hindiExample": "चमेली के फूल रात में खिलते हैं।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "फ़्लाउ-अर",
+    "syllables": "Flo-wer",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"फूल\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"FLOW\" syllable (FLOW-er) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-021",
@@ -270,7 +410,14 @@
     "hindiExample": "घने सर्दी के कोहरे ने सुबह की ट्रेन में देरी कर दी।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "फ़ॉग",
+    "syllables": "Fog",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"कोहरा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"FOG\" syllable (FOG) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-022",
@@ -283,7 +430,14 @@
     "hindiExample": "राष्ट्रीय उद्यान घने वन आवासों की रक्षा करते हैं।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "फ़ॉर-इस्ट",
+    "syllables": "Fo-rest",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"जंगल\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"FOR\" syllable (FOR-ist) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-023",
@@ -296,7 +450,14 @@
     "hindiExample": "शून्य डिग्री सेल्सियस पर पानी जम सकता है।",
     "level": "A2",
     "category": "Actions & Activities",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "फ़्रीज़",
+    "syllables": "Freeze",
+    "englishDefinition": "Verb (A2, Actions & Activities): To perform the action expressed by \"जमना\" in real-life communication.",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"FREEZ\" syllable (FREEZ) and keep unstressed syllables light.",
+    "usageContext": "Describing daily tasks, routines, and purposeful actions",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-024",
@@ -309,7 +470,14 @@
     "hindiExample": "पहाड़ी सुबहें छतों पर सफ़ेद पाला लाती हैं।",
     "level": "B2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "फ़्रॉस्ट",
+    "syllables": "Frost",
+    "englishDefinition": "Noun (B2, Travel & Places): A common English term meaning \"पाला\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"FROST\" syllable (FROST) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-025",
@@ -322,7 +490,14 @@
     "hindiExample": "सुबह की साफ़ घास पर नंगे पांव चलें।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ग्रास",
+    "syllables": "Grass",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"घास\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"GRAS\" syllable (GRAS) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-026",
@@ -335,7 +510,14 @@
     "hindiExample": "अचानक ओलों ने बगीचे के फूलों को नुकसान पहुँचाया।",
     "level": "B2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "हेल",
+    "syllables": "Hail",
+    "englishDefinition": "Noun (B2, Travel & Places): A common English term meaning \"ओले\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"HAYL\" syllable (HAYL) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-027",
@@ -348,7 +530,14 @@
     "hindiExample": "किसान अच्छी फसल कटाई का जश्न त्योहारों से मनाते हैं।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "हार-विस्ट",
+    "syllables": "Har-vest",
+    "englishDefinition": "Noun (B1, Work & Career): A common English term meaning \"फसल कटाई\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-028",
@@ -361,7 +550,14 @@
     "hindiExample": "सूर्योदय से पहले हम छोटी पहाड़ी पर चढ़ गए।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "हिल",
+    "syllables": "Hill",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"पहाड़ी\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"HIL\" syllable (HIL) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-029",
@@ -374,7 +570,14 @@
     "hindiExample": "नारंगी सूरज क्षितिज के नीचे डूब गया।",
     "level": "B2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ह-राइ-ज़न",
+    "syllables": "Ho-ri-zon",
+    "englishDefinition": "Noun (B2, Travel & Places): A common English term meaning \"क्षितिज\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"RY\" syllable (huh-RY-zun) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-030",
@@ -387,7 +590,14 @@
     "hindiExample": "रोज़ाना आधे घंटे अंग्रेज़ी पढ़ें।",
     "level": "A1",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "आउअर",
+    "syllables": "Hour",
+    "englishDefinition": "Noun (A1, Daily Conversation): A common English term meaning \"घंटा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"OW\" syllable (OW-er) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-031",
@@ -400,7 +610,14 @@
     "hindiExample": "अगस्त की दोपहरें गर्म और उमस भरी लगती हैं।",
     "level": "B1",
     "category": "Useful Adjectives",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ह्यू-मिड",
+    "syllables": "Hu-mid",
+    "englishDefinition": "Adjective (B1, Useful Adjectives): Used to describe a quality or state corresponding to \"उमस भरा\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"HYOO\" syllable (HYOO-mid) and keep unstressed syllables light.",
+    "usageContext": "Adding precision and detail when describing things or situations",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-032",
@@ -413,7 +630,14 @@
     "hindiExample": "तटीय अलर्ट तूफ़ान से पहले निवासियों को चेतावनी देते हैं।",
     "level": "B2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "हर-इ-कन",
+    "syllables": "Hur-ri-cane",
+    "englishDefinition": "Noun (B2, Travel & Places): A common English term meaning \"चक्रवाती तूफ़ान\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"HUR\" syllable (HUR-ih-kayn) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-033",
@@ -426,7 +650,14 @@
     "hindiExample": "नींबू पानी में बर्फ़ के दो टुकड़े डालें।",
     "level": "A1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "आइस",
+    "syllables": "Ice",
+    "englishDefinition": "Noun (A1, Health & Lifestyle): A common English term meaning \"बर्फ़\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"YS\" syllable (YS) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-034",
@@ -439,7 +670,14 @@
     "hindiExample": "नाव चालीस मिनट में द्वीप पर पहुँच जाती है।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "आइ-लन्ड",
+    "syllables": "Is-land",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"द्वीप\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"EYE\" syllable (EYE-lund) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-035",
@@ -452,7 +690,14 @@
     "hindiExample": "परिवार हर रविवार झील के चारों ओर टहलते हैं।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "लेक",
+    "syllables": "Lake",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"झील\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"LAYK\" syllable (LAYK) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-036",
@@ -465,7 +710,14 @@
     "hindiExample": "हर हरा पत्ता सूर्य का प्रकाश सोखता है।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "लीफ़",
+    "syllables": "Leaf",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"पत्ता\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"LEEF\" syllable (LEEF) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-037",
@@ -478,7 +730,14 @@
     "hindiExample": "तेज़ बिजली चमकने के दौरान उपकरणों के प्लग निकाल दें।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "लाइट-निंग",
+    "syllables": "Ligh-tning",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"बिजली चमकना\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"LYT\" syllable (LYT-ning) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-038",
@@ -491,7 +750,14 @@
     "hindiExample": "आधी रात से काफी पहले सो जाएं।",
     "level": "A2",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "मिड-नाइट",
+    "syllables": "Mid-night",
+    "englishDefinition": "Noun (A2, Daily Conversation): A common English term meaning \"आधी रात\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"MID\" syllable (MID-nyt) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-039",
@@ -504,7 +770,14 @@
     "hindiExample": "मुझे पूरा करने के लिए बस दो मिनट दें।",
     "level": "A1",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "मिन-इट",
+    "syllables": "Mi-nute",
+    "englishDefinition": "Noun (A1, Daily Conversation): A common English term meaning \"मिनट\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"MIN\" syllable (MIN-it) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-040",
@@ -517,7 +790,14 @@
     "hindiExample": "हल्की धुंध ने चाय के बागानों को ढक लिया।",
     "level": "B2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "मिस्ट",
+    "syllables": "Mist",
+    "englishDefinition": "Noun (B2, Travel & Places): A common English term meaning \"हल्की धुंध\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"MIST\" syllable (MIST) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-041",
@@ -530,7 +810,14 @@
     "hindiExample": "आपके शहर में किस महीने में मानसून आता है?",
     "level": "A1",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "मन्थ",
+    "syllables": "Month",
+    "englishDefinition": "Noun (A1, Daily Conversation): A common English term meaning \"महीना\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Place your tongue lightly between your teeth for the \"th\" sound instead of pronouncing a hard Hindi त/थ/द stop.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-042",
@@ -543,7 +830,14 @@
     "hindiExample": "आज रात पूरा चाँद तेज़ी से चमक रहा था।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "मून",
+    "syllables": "Moon",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"चाँद\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"MOON\" syllable (MOON) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-043",
@@ -556,7 +850,14 @@
     "hindiExample": "सुबह की हवा ताज़ी और शांत लगती है।",
     "level": "A1",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "मॉर-निंग",
+    "syllables": "Mor-ning",
+    "englishDefinition": "Noun (A1, Daily Conversation): A common English term meaning \"सुबह\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"MOR\" syllable (MOR-ning) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-044",
@@ -569,7 +870,14 @@
     "hindiExample": "जनवरी में बर्फ़ पहाड़ की चोटियों को ढक लेती है।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "माउन-टिन",
+    "syllables": "Moun-tain",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"पर्वत\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"MOWN\" syllable (MOWN-tun) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-045",
@@ -582,7 +890,14 @@
     "hindiExample": "बगीचे के रास्ते के पास कीचड़ से बचकर चलें।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "मड",
+    "syllables": "Mud",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"कीचड़\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"MUD\" syllable (MUD) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-046",
@@ -595,7 +910,14 @@
     "hindiExample": "प्रकृति में समय बिताने से तनाव कम होता है।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ने-चर",
+    "syllables": "Na-ture",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"प्रकृति\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"NAY\" syllable (NAY-cher) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-047",
@@ -608,7 +930,14 @@
     "hindiExample": "बिना बादलों वाली रात में तारे स्पष्ट दिखाई देते हैं।",
     "level": "A1",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "नाइट",
+    "syllables": "Night",
+    "englishDefinition": "Noun (A1, Daily Conversation): A common English term meaning \"रात\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"NYT\" syllable (NYT) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-048",
@@ -621,7 +950,14 @@
     "hindiExample": "दोपहर ठीक बारह बजे सूरज सिर के ऊपर होता है।",
     "level": "A2",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "नून",
+    "syllables": "Noon",
+    "englishDefinition": "Noun (A2, Daily Conversation): A common English term meaning \"दोपहर बारह बजे\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"NOON\" syllable (NOON) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-049",
@@ -634,7 +970,14 @@
     "hindiExample": "हिंद महासागर प्रायद्वीप के दक्षिण में स्थित है।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ओ-शन",
+    "syllables": "Ocean",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"महासागर\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"OH\" syllable (OH-shun) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-050",
@@ -647,7 +990,14 @@
     "hindiExample": "अतीत से सीखें और आज पर ध्यान दें।",
     "level": "A2",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "पास्ट",
+    "syllables": "Past",
+    "englishDefinition": "Noun (A2, Daily Conversation): A common English term meaning \"अतीत\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"PAST\" syllable (PAST) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-051",
@@ -660,7 +1010,14 @@
     "hindiExample": "हमारे ग्रह की रक्षा छोटी आदतों से शुरू होती है।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "प्लैन-इट",
+    "syllables": "Pla-net",
+    "englishDefinition": "Noun (A2, Education): A common English term meaning \"ग्रह\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"PLAN\" syllable (PLAN-it) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-052",
@@ -673,7 +1030,14 @@
     "hindiExample": "इस इनडोर पौधे को कम धूप की ज़रूरत होती है।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "प्लान्ट",
+    "syllables": "Plant",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"पौधा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"PLANT\" syllable (PLANT) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-053",
@@ -686,7 +1050,14 @@
     "hindiExample": "बत्तखें गाँव के तालाब में तैर रही थीं।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "पॉन्ड",
+    "syllables": "Pond",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"तालाब\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"POND\" syllable (POND) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-054",
@@ -699,7 +1070,14 @@
     "hindiExample": "वर्तमान क्षण में सचेत रहें।",
     "level": "A2",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "प्रेज़-अन्ट",
+    "syllables": "Pre-sent",
+    "englishDefinition": "Noun (A2, Daily Conversation): A common English term meaning \"वर्तमान\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"PREZ\" syllable (PREZ-unt) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-055",
@@ -712,7 +1090,14 @@
     "hindiExample": "गेट के पास बारिश के पानी के गड्ढे के ऊपर से निकलें।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "पड-अल",
+    "syllables": "Pud-dle",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"पानी का गड्ढा\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"PUD\" syllable (PUD-ul) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-056",
@@ -725,7 +1110,14 @@
     "hindiExample": "किसान जून की पहली बारिश का स्वागत करते हैं।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "रेन",
+    "syllables": "Rain",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"बारिश\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"RAYN\" syllable (RAYN) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-057",
@@ -738,7 +1130,14 @@
     "hindiExample": "बौछार के बाद एक चमकदार इंद्रधनुष निकला।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "रेन-बो",
+    "syllables": "Rain-bow",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"इंद्रधनुष\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"RAYN\" syllable (RAYN-boh) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-058",
@@ -751,7 +1150,14 @@
     "hindiExample": "नदी घाटी से होकर शांति से बहती है।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "रिव-अर",
+    "syllables": "Ri-ver",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"नदी\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-059",
@@ -764,7 +1170,14 @@
     "hindiExample": "हमने झरने के पास एक सपाट चट्टान पर आराम किया।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "रॉक",
+    "syllables": "Rock",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"चट्टान\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"ROK\" syllable (ROK) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-060",
@@ -777,7 +1190,14 @@
     "hindiExample": "गर्म रेत हमारे पैरों के नीचे नरम लग रही थी।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सैन्ड",
+    "syllables": "Sand",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"रेत\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SAND\" syllable (SAND) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-061",
@@ -790,7 +1210,14 @@
     "hindiExample": "वसंत यात्रा के लिए एक सुखद ऋतु है।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सी-ज़न",
+    "syllables": "Sea-son",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"मौसम\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SEE\" syllable (SEE-zun) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-062",
@@ -803,7 +1230,14 @@
     "hindiExample": "एक सेकंड रुकें, मैं दरवाज़ा खोल रहा हूँ।",
     "level": "A1",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सेक-अन्ड",
+    "syllables": "Se-cond",
+    "englishDefinition": "Noun (A1, Daily Conversation): A common English term meaning \"सेकंड\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SEK\" syllable (SEK-und) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-063",
@@ -816,7 +1250,14 @@
     "hindiExample": "साइकिल को पेड़ की छाया में खड़ा करें।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "शेड",
+    "syllables": "Shade",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"छाया\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"SHAYD\" syllable (SHAYD) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-064",
@@ -829,7 +1270,14 @@
     "hindiExample": "लॉन में लंबी परछाइयाँ फैल गईं।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "शैड-ओ",
+    "syllables": "Sha-dow",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"परछाई\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SHAD\" syllable (SHAD-oh) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-065",
@@ -842,7 +1290,14 @@
     "hindiExample": "शहर की रोशनी से दूर तारे सबसे तेज़ चमकते हैं।",
     "level": "A2",
     "category": "Actions & Activities",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "शाइन",
+    "syllables": "Shine",
+    "englishDefinition": "Verb (A2, Actions & Activities): To perform the action expressed by \"चमकना\" in real-life communication.",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SHYN\" syllable (SHYN) and keep unstressed syllables light.",
+    "usageContext": "Describing daily tasks, routines, and purposeful actions",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-066",
@@ -855,7 +1310,14 @@
     "hindiExample": "दोपहर की हल्की बौछार ने हवा को ठंडा कर दिया।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "शाउ-अर",
+    "syllables": "Shower-rain",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"हल्की बौछार\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"SHOW\" syllable (SHOW-er) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-067",
@@ -868,7 +1330,14 @@
     "hindiExample": "शाम का आसमान हल्का गुलाबी हो गया।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्काइ",
+    "syllables": "Sky",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"आकाश\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"sk\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-068",
@@ -881,7 +1350,14 @@
     "hindiExample": "भारी हिमपात ने ऊँचे पहाड़ी दर्रे को बंद कर दिया।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्नो",
+    "syllables": "Snow",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"बर्फ़ (हिमपात)\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"sn\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-069",
@@ -894,7 +1370,14 @@
     "hindiExample": "बीज बोने से पहले बगीचे की मिट्टी ढीली करें।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सॉयल",
+    "syllables": "Soil",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"मिट्टी\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"SOYL\" syllable (SOYL) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-070",
@@ -907,7 +1390,14 @@
     "hindiExample": "वसंत में गेंदे और गुलाब खिलते हैं।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्प्रिंग",
+    "syllables": "Spring",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"वसंत ऋतु\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"sp\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-071",
@@ -920,7 +1410,14 @@
     "hindiExample": "क्या आप आज रात ध्रुव तारा देख सकते हैं?",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्टार",
+    "syllables": "Star",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"तारा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"st\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-072",
@@ -933,7 +1430,14 @@
     "hindiExample": "शाम के तूफ़ान से पहले बालकनी के गमले सुरक्षित रखें।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्टॉम",
+    "syllables": "Storm",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"आँधी\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"st\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-073",
@@ -946,7 +1450,14 @@
     "hindiExample": "झरने में साफ़ पहाड़ी पानी बह रहा था।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्ट्रीम",
+    "syllables": "Stream",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"छोटी नदी\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"st\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-074",
@@ -959,7 +1470,14 @@
     "hindiExample": "तेज़ गर्मियों में खूब पानी पिएं।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सम-अर",
+    "syllables": "Sum-mer",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"गर्मी का मौसम\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SUM\" syllable (SUM-er) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-075",
@@ -972,7 +1490,14 @@
     "hindiExample": "सुबह का सूरज कोमल और गुनगुना लगता है।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सन",
+    "syllables": "Sun",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"सूरज\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SUN\" syllable (SUN) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-076",
@@ -985,7 +1510,14 @@
     "hindiExample": "कमروں को प्राकृतिक धूप की ज़रूरत होती है।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सन-लाइट",
+    "syllables": "Sun-light",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"सूरज की रोशनी\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SUN\" syllable (SUN-lyt) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-077",
@@ -998,7 +1530,14 @@
     "hindiExample": "हम सूर्योदय से ठीक पहले समुद्र तट पर पहुँच गए।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सन-राइज़",
+    "syllables": "Sun-rise",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"सूर्योदय\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SUN\" syllable (SUN-ryz) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-078",
@@ -1011,7 +1550,14 @@
     "hindiExample": "सुनहरा सूर्यास्त देखने के लिए पर्यटक इकट्ठा हुए।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सन-सेट",
+    "syllables": "Sun-set",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"सूर्यास्त\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SUN\" syllable (SUN-set) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-079",
@@ -1024,7 +1570,14 @@
     "hindiExample": "दोपहर का तापमान अड़तीस डिग्री तक पहुँच गया।",
     "level": "B1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "टेम-प्र-चर",
+    "syllables": "Tem-pe-ra-ture",
+    "englishDefinition": "Noun (B1, Education): A common English term meaning \"तापमान\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"TEM\" syllable (TEM-per-uh-cher) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-080",
@@ -1037,7 +1590,14 @@
     "hindiExample": "तेज़ गड़गड़ाहट ने सोते हुए पिल्ले को जगा दिया।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "थन-डर",
+    "syllables": "Thun-der",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"बादल की गड़गड़ाहट\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Place your tongue lightly between your teeth for the \"th\" sound instead of pronouncing a hard Hindi त/थ/द stop.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-081",
@@ -1050,7 +1610,14 @@
     "hindiExample": "आज आपने कौन से नए शब्द सीखे?",
     "level": "A1",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ट-डे",
+    "syllables": "To-day",
+    "englishDefinition": "Adverb (A1, Daily Conversation): Modifies a verb or adjective to express \"आज\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"DAY\" syllable (tuh-DAY) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-082",
@@ -1063,7 +1630,14 @@
     "hindiExample": "कल हमारी सुबह जल्दी क्लास है।",
     "level": "A1",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ट-मॉर-ओ",
+    "syllables": "To-mor-row",
+    "englishDefinition": "Adverb (A1, Daily Conversation): Modifies a verb or adjective to express \"कल (आने वाला)\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"MOR\" syllable (tuh-MOR-oh) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-083",
@@ -1076,7 +1650,14 @@
     "hindiExample": "एक विशाल बरगद का पेड़ गाँव के चौक को छाया देता है।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ट्री",
+    "syllables": "Tree",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"पेड़\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"TREE\" syllable (TREE) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-084",
@@ -1089,7 +1670,14 @@
     "hindiExample": "चोटी से हरी घाटी शांत दिख रही थी।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "वैल-ई",
+    "syllables": "Val-ley",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"घाटी\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-085",
@@ -1102,7 +1690,14 @@
     "hindiExample": "अपने यात्रा बैग में एक गर्म शॉल रखें।",
     "level": "A1",
     "category": "Useful Adjectives",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "वॉम",
+    "syllables": "Warm",
+    "englishDefinition": "Adjective (A1, Useful Adjectives): Used to describe a quality or state corresponding to \"गुनगुना\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Adding precision and detail when describing things or situations",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-086",
@@ -1115,7 +1710,14 @@
     "hindiExample": "पिकनिक से पहले मौसम का पूर्वानुमान देखें।",
     "level": "A1",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "वेद-अर",
+    "syllables": "Weather",
+    "englishDefinition": "Noun (A1, Daily Conversation): A common English term meaning \"मौसम\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Place your tongue lightly between your teeth for the \"th\" sound instead of pronouncing a hard Hindi त/थ/द stop.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-087",
@@ -1128,7 +1730,14 @@
     "hindiExample": "वीक वॉरियर जीतने के लिए सात सत्र पूरे करें।",
     "level": "A1",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "वीक",
+    "syllables": "Week",
+    "englishDefinition": "Noun (A1, Daily Conversation): A common English term meaning \"सप्ताह\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-088",
@@ -1141,7 +1750,14 @@
     "hindiExample": "हम सप्ताहांत में रिश्तेदारों से मिलने जाते हैं।",
     "level": "A1",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "वीक-एन्ड",
+    "syllables": "Wee-kend",
+    "englishDefinition": "Noun (A1, Daily Conversation): A common English term meaning \"सप्ताहांत\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-089",
@@ -1154,7 +1770,14 @@
     "hindiExample": "तेज़ तटीय हवा ने खिड़कियों को खड़खड़ाया।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "विन्ड",
+    "syllables": "Wind",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"तेज़ हवा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-090",
@@ -1167,7 +1790,14 @@
     "hindiExample": "पेड़ों के पास पतंग उड़ाने के लिए हवा बहुत तेज़ है।",
     "level": "A2",
     "category": "Useful Adjectives",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "विन-डी",
+    "syllables": "Windy",
+    "englishDefinition": "Adjective (A2, Useful Adjectives): Used to describe a quality or state corresponding to \"हवादार\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Adding precision and detail when describing things or situations",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-091",
@@ -1180,7 +1810,14 @@
     "hindiExample": "सर्दियों में गर्म सूप सबसे अच्छा लगता है।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "विन-टर",
+    "syllables": "Win-ter",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"सर्दी का मौसम\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-092",
@@ -1193,7 +1830,14 @@
     "hindiExample": "अंग्रेज़ी दुनिया भर के शिक्षार्थियों को जोड़ती है।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "वल्ड",
+    "syllables": "World",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"दुनिया\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-093",
@@ -1206,7 +1850,14 @@
     "hindiExample": "इस साल मेरा लक्ष्य बारह किताबें पढ़ने का है।",
     "level": "A1",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "यिअर",
+    "syllables": "Year",
+    "englishDefinition": "Noun (A1, Daily Conversation): A common English term meaning \"साल\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"YEER\" syllable (YEER) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-094",
@@ -1219,7 +1870,14 @@
     "hindiExample": "क्या आपने कल के शब्द दोहराए?",
     "level": "A1",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "येस-टर-डे",
+    "syllables": "Yes-ter-day",
+    "englishDefinition": "Adverb (A1, Daily Conversation): Modifies a verb or adjective to express \"कल (बीता हुआ)\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"YES\" syllable (YES-ter-day) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day008-095",
@@ -1232,7 +1890,14 @@
     "hindiExample": "ठंडी बर्फीली बारिश ने पहाड़ी सड़क को फिसलन भरा बना दिया।",
     "level": "B2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्लीट",
+    "syllables": "Sleet",
+    "englishDefinition": "Noun (B2, Travel & Places): A common English term meaning \"बर्फीली बारिश\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"sl\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-096",
@@ -1245,7 +1910,14 @@
     "hindiExample": "राजस्थान अपने सुनहरे रेगिस्तानी टीलों के लिए प्रसिद्ध है।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डेज़-अट",
+    "syllables": "De-sert",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"रेगिस्तान\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"DEZ\" syllable (DEZ-ert) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-097",
@@ -1258,7 +1930,14 @@
     "hindiExample": "पश्चिमी समुद्र तट पर ताड़ के पेड़ लगे हैं।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कोस्ट",
+    "syllables": "Coast",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"समुद्र तट\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"KOHST\" syllable (KOHST) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-098",
@@ -1271,7 +1950,14 @@
     "hindiExample": "नम मिट्टी में तुलसी के बीज लगाएं।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सीड",
+    "syllables": "Seed",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"बीज\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SEED\" syllable (SEED) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-099",
@@ -1284,7 +1970,14 @@
     "hindiExample": "गहरी जड़ें ऊँचे पेड़ों को स्थिर रखती हैं।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "रूट",
+    "syllables": "Root",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"जड़\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"ROOT\" syllable (ROOT) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day008-100",
@@ -1297,6 +1990,13 @@
     "hindiExample": "आम की टहनी पर दो गौरैया बैठी थीं।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ब्रान्च",
+    "syllables": "Branch",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"टहनी\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"BRANCH\" syllable (BRANCH) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   }
 ]

@@ -10,7 +10,14 @@
     "hindiExample": "उड़ान से दो घंटे पहले हवाई अड्डे पहुँच जाएं।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "एअर-पॉट",
+    "syllables": "Air-port",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"हवाई अड्डा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"AIR\" syllable (AIR-port) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-002",
@@ -23,7 +30,14 @@
     "hindiExample": "यह संकरी गली सीधे मंदिर की ओर जाती है।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ऐल-ई",
+    "syllables": "Al-ley",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"गली\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"AL\" syllable (AL-ee) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-003",
@@ -36,7 +50,14 @@
     "hindiExample": "उन्होंने दो कमरों का उजला फ़्लैट किराए पर लिया।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "अ-पाट-मन्ट",
+    "syllables": "Apar-tment",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"फ़्लैट\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"PART\" syllable (uh-PART-munt) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-004",
@@ -49,7 +70,14 @@
     "hindiExample": "ऊँचे नीम के पेड़ मुख्य मार्ग को छाया देते हैं।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ऐव-अ-न्यू",
+    "syllables": "Ave-nue",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"चौड़ी सड़क\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-005",
@@ -62,7 +90,14 @@
     "hindiExample": "अपने बैकपैक की साइड जेब में पानी की बोतल रखें।",
     "level": "A2",
     "category": "Shopping & Money",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "बैक-पैक",
+    "syllables": "Back-pack",
+    "englishDefinition": "Noun (A2, Shopping & Money): A common English term meaning \"पीठ पर टांगने वाला बैग\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"BAK\" syllable (BAK-pak) and keep unstressed syllables light.",
+    "usageContext": "Handling prices, budgets, receipts, and everyday purchases",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-006",
@@ -75,7 +110,14 @@
     "hindiExample": "कोने की बेकरी छह बजे गर्म बन बेचती है।",
     "level": "A2",
     "category": "Shopping & Money",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "बे-क-री",
+    "syllables": "Ba-kery",
+    "englishDefinition": "Noun (A2, Shopping & Money): A common English term meaning \"बेकरी\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"BAY\" syllable (BAY-kuh-ree) and keep unstressed syllables light.",
+    "usageContext": "Handling prices, budgets, receipts, and everyday purchases",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-007",
@@ -88,7 +130,14 @@
     "hindiExample": "पासबुक अपडेट कराने के लिए मुझे बैंक जाना है।",
     "level": "A1",
     "category": "Shopping & Money",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "बैंक",
+    "syllables": "Bank",
+    "englishDefinition": "Noun (A1, Shopping & Money): A common English term meaning \"बैंक\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"BANK\" syllable (BANK) and keep unstressed syllables light.",
+    "usageContext": "Handling prices, budgets, receipts, and everyday purchases",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-008",
@@ -101,7 +150,14 @@
     "hindiExample": "आइए छाया में उस लकड़ी की बेंच पर बैठें।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "बेन्च",
+    "syllables": "Bench",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"बेंच\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"BENCH\" syllable (BENCH) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-009",
@@ -114,7 +170,14 @@
     "hindiExample": "साइकिल चलाने से ईंधन बचता है और आप फ़िट रहते हैं।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "बाइ-सि-कल",
+    "syllables": "Bi-cyc-le",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"साइकिल\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"BY\" syllable (BY-sih-kul) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-010",
@@ -127,7 +190,14 @@
     "hindiExample": "नियत तारीख़ से पहले बिजली का बिल भर दें।",
     "level": "A2",
     "category": "Shopping & Money",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "बिल",
+    "syllables": "Bill",
+    "englishDefinition": "Noun (A2, Shopping & Money): A common English term meaning \"बिल\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"BIL\" syllable (BIL) and keep unstressed syllables light.",
+    "usageContext": "Handling prices, budgets, receipts, and everyday purchases",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-011",
@@ -140,7 +210,14 @@
     "hindiExample": "हमने स्थानीय किताबों की दुकान देखने में एक घंटा बिताया।",
     "level": "A2",
     "category": "Shopping & Money",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "बुक-स्टॉर",
+    "syllables": "Book-store",
+    "englishDefinition": "Noun (A2, Shopping & Money): A common English term meaning \"किताबों की दुकान\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"BUK\" syllable (BUK-stor) and keep unstressed syllables light.",
+    "usageContext": "Handling prices, budgets, receipts, and everyday purchases",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-012",
@@ -153,7 +230,14 @@
     "hindiExample": "नए पुल ने यात्रा का समय आधा कर दिया।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ब्रिज",
+    "syllables": "Bridge",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"पुल\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Notice the soft \"zh\" (/ʒ/) sound in the middle of \"Bridge\", softer than a hard \"j\" or \"z\".",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-013",
@@ -166,7 +250,14 @@
     "hindiExample": "विज्ञान भवन पुस्तकालय के बगल में स्थित है।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "बिल-डिंग",
+    "syllables": "Buil-ding",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"इमारत\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"BIL\" syllable (BIL-ding) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-014",
@@ -179,7 +270,14 @@
     "hindiExample": "संग्रहालय पहुँचने के लिए बारह नंबर की बस लें।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "बस",
+    "syllables": "Bus",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"बस\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"BUS\" syllable (BUS) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-015",
@@ -192,7 +290,14 @@
     "hindiExample": "आइए कॉलेज के पास शांत कैफ़े में मिलें।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कैफ़-ए",
+    "syllables": "Cafe",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"कैफ़े\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"FAY\" syllable (kuh-FAY) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-016",
@@ -205,7 +310,14 @@
     "hindiExample": "फ़ोटो लेने से पहले कैमरे का लेंस साफ़ करें।",
     "level": "A1",
     "category": "Technology",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कैम-र",
+    "syllables": "Ca-mera",
+    "englishDefinition": "Noun (A1, Technology): A common English term meaning \"कैमरा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"KAM\" syllable (KAM-ruh) and keep unstressed syllables light.",
+    "usageContext": "Using apps, devices, digital tools, and online workflows",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-017",
@@ -218,7 +330,14 @@
     "hindiExample": "ऑटो किराए के लिए कुछ नकद पैसे साथ रखें।",
     "level": "A2",
     "category": "Shopping & Money",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कैश",
+    "syllables": "Cash",
+    "englishDefinition": "Noun (A2, Shopping & Money): A common English term meaning \"नकद पैसे\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"KASH\" syllable (KASH) and keep unstressed syllables light.",
+    "usageContext": "Handling prices, budgets, receipts, and everyday purchases",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-018",
@@ -231,7 +350,14 @@
     "hindiExample": "हमने सिनेमा घर में एक क्लासिक फ़िल्म देखी।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सिन-अ-म",
+    "syllables": "Ci-nema",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"सिनेमा घर\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SIN\" syllable (SIN-uh-muh) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-019",
@@ -244,7 +370,14 @@
     "hindiExample": "सार्वजनिक पार्क हर शहर को रहने योग्य बनाते हैं।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सिट-ई",
+    "syllables": "City",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"शहर\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SIT\" syllable (SIT-ee) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-020",
@@ -257,7 +390,14 @@
     "hindiExample": "स्टेशन की घड़ी हमेशा सटीक रहती है।",
     "level": "A1",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "क्लॉक",
+    "syllables": "Clock",
+    "englishDefinition": "Noun (A1, Daily Conversation): A common English term meaning \"दीवार घड़ी\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"KLOK\" syllable (KLOK) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-021",
@@ -270,7 +410,14 @@
     "hindiExample": "अपने बटुए में पाँच रुपये के सिक्के रखें।",
     "level": "A2",
     "category": "Shopping & Money",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कॉयन",
+    "syllables": "Coin",
+    "englishDefinition": "Noun (A2, Shopping & Money): A common English term meaning \"सिक्का\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"KOYN\" syllable (KOYN) and keep unstressed syllables light.",
+    "usageContext": "Handling prices, budgets, receipts, and everyday purchases",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-022",
@@ -283,7 +430,14 @@
     "hindiExample": "कोने वाली दवा दुकान से बाएँ मुड़ें।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कॉर-नर",
+    "syllables": "Cor-ner",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"कोना\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"KOR\" syllable (KOR-ner) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-023",
@@ -296,7 +450,14 @@
     "hindiExample": "व्यस्त सड़कों पर हमेशा ज़ेबरा क्रॉसिंग का उपयोग करें।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "क्रॉस-वॉक",
+    "syllables": "Cros-swalk",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"पैदल पारपथ\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"KROS\" syllable (KROS-wawk) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-024",
@@ -309,7 +470,14 @@
     "hindiExample": "अपनी अध्ययन मेज़ पर केवल एक नोटबुक रखें।",
     "level": "A1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डेस्क",
+    "syllables": "Desk",
+    "englishDefinition": "Noun (A1, Education): A common English term meaning \"लिखने की मेज़\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"DESK\" syllable (DESK) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-025",
@@ -322,7 +490,14 @@
     "hindiExample": "अपने पीछे दरवाज़ा धीरे से बंद करें।",
     "level": "A1",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डॉर",
+    "syllables": "Door",
+    "englishDefinition": "Noun (A1, Daily Conversation): A common English term meaning \"दरवाज़ा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"DOR\" syllable (DOR) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-026",
@@ -335,7 +510,14 @@
     "hindiExample": "चौथी मंज़िल पर जाने के लिए लिफ़्ट लें।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "एल-इ-वे-टर",
+    "syllables": "Ele-va-tor",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"लिफ़्ट\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-027",
@@ -348,7 +530,14 @@
     "hindiExample": "मॉल के मुख्य प्रवेश द्वार के पास मुझसे मिलें।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "एन-ट्रन्स",
+    "syllables": "En-trance",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"प्रवेश द्वार\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"EN\" syllable (EN-truns) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-028",
@@ -361,7 +550,14 @@
     "hindiExample": "लिफ़ाफ़े पर पिन कोड स्पष्ट रूप से लिखें।",
     "level": "B1",
     "category": "Communication",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "एन-व-लोप",
+    "syllables": "En-ve-lope",
+    "englishDefinition": "Noun (B1, Communication): A common English term meaning \"लिफ़ाफ़ा\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Explaining ideas, asking questions, and giving clear responses",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-029",
@@ -374,7 +570,14 @@
     "hindiExample": "निकास द्वार की ओर जाने वाले हरे संकेतों का पालन करें।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "एक-सिट",
+    "syllables": "Exit",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"निकास द्वार\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"EG\" syllable (EG-zit) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-030",
@@ -387,7 +590,14 @@
     "hindiExample": "कपड़ा कारखाना स्थानीय बुनकरों को रोज़गार देता है।",
     "level": "A2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "फ़ैक-टर-ई",
+    "syllables": "Fac-tory",
+    "englishDefinition": "Noun (A2, Work & Career): A common English term meaning \"कारखाना\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"FAK\" syllable (FAK-tuh-ree) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-031",
@@ -400,7 +610,14 @@
     "hindiExample": "टोकन खरीदने से पहले मेट्रो किराया सूची देखें।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "फ़ेअर",
+    "syllables": "Fare",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"किराया (यात्रा का)\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"FAIR\" syllable (FAIR) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-032",
@@ -413,7 +630,14 @@
     "hindiExample": "सुबह की फ़ेरी हर घंटे नदी पार करती है।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "फ़ेर-ई",
+    "syllables": "Ferry",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"नाव\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"FER\" syllable (FER-ee) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-033",
@@ -426,7 +650,14 @@
     "hindiExample": "अपनी यात्रा किट में एक छोटी टॉर्च रखें।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "फ़्लैश-लाइट",
+    "syllables": "Flash-light",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"टॉर्च\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"FLASH\" syllable (FLASH-lyt) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-034",
@@ -439,7 +670,14 @@
     "hindiExample": "बच्चे पत्थर के फव्वारे के पास खेल रहे थे।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "फ़ाउन-टिन",
+    "syllables": "Foun-tain",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"फव्वारा\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"FOWN\" syllable (FOWN-tun) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-035",
@@ -452,7 +690,14 @@
     "hindiExample": "कला दीर्घा में स्थानीय चित्र प्रदर्शित किए जाते हैं।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "गैल-अर-ई",
+    "syllables": "Gal-lery",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"कला दीर्घा\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"GAL\" syllable (GAL-uh-ree) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-036",
@@ -465,7 +710,14 @@
     "hindiExample": "मुलायम कपड़े से अपना पढ़ने का चश्मा साफ़ करें।",
     "level": "A1",
     "category": "Health & Lifestyle",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ग्ला-सिज़",
+    "syllables": "Glas-ses",
+    "englishDefinition": "Noun (A1, Health & Lifestyle): A common English term meaning \"चश्मा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"GLAS\" syllable (GLAS-iz) and keep unstressed syllables light.",
+    "usageContext": "Talking about wellness, food, fitness, and medical needs",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-037",
@@ -478,7 +730,14 @@
     "hindiExample": "किराना दुकान जाने से पहले सूची बना लें।",
     "level": "A2",
     "category": "Shopping & Money",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ग्रो-सर-ई",
+    "syllables": "Gro-cery",
+    "englishDefinition": "Noun (A2, Shopping & Money): A common English term meaning \"किराना सामान\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"GROH\" syllable (GROH-suh-ree) and keep unstressed syllables light.",
+    "usageContext": "Handling prices, budgets, receipts, and everyday purchases",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-038",
@@ -491,7 +750,14 @@
     "hindiExample": "भोर में मछली पकड़ने वाली नावें बंदरगाह लौट आईं।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "हार-बर",
+    "syllables": "Har-bor",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"बंदरगाह\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"HAR\" syllable (HAR-ber) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-039",
@@ -504,7 +770,14 @@
     "hindiExample": "दोपहिया वाहन पर हमेशा प्रमाणित हेलमेट पहनें।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "हेल-मट",
+    "syllables": "Hel-met",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"हेलमेट\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep the \"l\" silent in \"Helmet\" — pronounce it smoothly like \"HEL-mit\", not with a hard \"l\".",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-040",
@@ -517,7 +790,14 @@
     "hindiExample": "हाईवे पर गति सीमा के भीतर गाड़ी चलाएं।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "हाइ-वे",
+    "syllables": "Hig-hway",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"राजमार्ग\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"HY\" syllable (HY-way) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-041",
@@ -530,7 +810,14 @@
     "hindiExample": "रेलवे स्टेशन के पास एक साफ़ होटल बुक करें।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "हो-टेल",
+    "syllables": "Ho-tel",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"होटल\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"TEL\" syllable (hoh-TEL) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-042",
@@ -543,7 +830,14 @@
     "hindiExample": "अपने कमरे की चाबी अंदर मत भूल जाना।",
     "level": "A1",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "की",
+    "syllables": "Key",
+    "englishDefinition": "Noun (A1, Daily Conversation): A common English term meaning \"चाबी\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"KEE\" syllable (KEE) and keep unstressed syllables light.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-043",
@@ -556,7 +850,14 @@
     "hindiExample": "मुड़ते समय बाईं लेन में रहें।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "लेन",
+    "syllables": "Lane",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"संकरी सड़क\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"LAYN\" syllable (LAYN) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-044",
@@ -569,7 +870,14 @@
     "hindiExample": "सामान के हर बैग पर अपना फ़ोन नंबर लिखें।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "लग-इज",
+    "syllables": "Lug-gage",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"यात्रा का सामान\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Notice the soft \"zh\" (/ʒ/) sound in the middle of \"Luggage\", softer than a hard \"j\" or \"z\".",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-045",
@@ -582,7 +890,14 @@
     "hindiExample": "सप्ताहांत में शॉपिंग मॉल में भीड़ बढ़ जाती है।",
     "level": "A2",
     "category": "Shopping & Money",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "मॉल",
+    "syllables": "Mall",
+    "englishDefinition": "Noun (A2, Shopping & Money): A common English term meaning \"शॉपिंग मॉल\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"MAWL\" syllable (MAWL) and keep unstressed syllables light.",
+    "usageContext": "Handling prices, budgets, receipts, and everyday purchases",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-046",
@@ -595,7 +910,14 @@
     "hindiExample": "यात्रा शुरू करने से पहले मार्ग का नक्शा देखें।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "मैप",
+    "syllables": "Map",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"नक्शा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"MAP\" syllable (MAP) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-047",
@@ -608,7 +930,14 @@
     "hindiExample": "फूलों का बाज़ार सुबह पाँच बजे खुलता है।",
     "level": "A1",
     "category": "Shopping & Money",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "मार-किट",
+    "syllables": "Mar-ket",
+    "englishDefinition": "Noun (A1, Shopping & Money): A common English term meaning \"बाज़ार\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"MAR\" syllable (MAR-kit) and keep unstressed syllables light.",
+    "usageContext": "Handling prices, budgets, receipts, and everyday purchases",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-048",
@@ -621,7 +950,14 @@
     "hindiExample": "शुक्रवार को विरासत संग्रहालय में प्रवेश निःशुल्क है।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "म्यू-ज़ी-अम",
+    "syllables": "Mu-seum",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"संग्रहालय\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"ZEE\" syllable (myoo-ZEE-um) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-049",
@@ -634,7 +970,14 @@
     "hindiExample": "हमारे मोहल्ले में दो साफ़ पार्क हैं।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ने-बर-हुड",
+    "syllables": "Neig-hbor-hood",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"मोहल्ला\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"NAY\" syllable (NAY-ber-hud) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-050",
@@ -647,7 +990,14 @@
     "hindiExample": "अंग्रेज़ी अख़बार पढ़ने से समसामयिक शब्दावली बढ़ती है।",
     "level": "A2",
     "category": "Communication",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "न्यूज़-पे-पर",
+    "syllables": "New-spa-per",
+    "englishDefinition": "Noun (A2, Communication): A common English term meaning \"अख़बार\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"NYOOZ\" syllable (NYOOZ-pay-per) and keep unstressed syllables light.",
+    "usageContext": "Explaining ideas, asking questions, and giving clear responses",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-051",
@@ -660,7 +1010,14 @@
     "hindiExample": "पार्सल मिलने के बाद पर्ची पर हस्ताक्षर करें।",
     "level": "A2",
     "category": "Shopping & Money",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "पैक-इज",
+    "syllables": "Package",
+    "englishDefinition": "Noun (A2, Shopping & Money): A common English term meaning \"पार्सल\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Notice the soft \"zh\" (/ʒ/) sound in the middle of \"Package\", softer than a hard \"j\" or \"z\".",
+    "usageContext": "Handling prices, budgets, receipts, and everyday purchases",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-052",
@@ -673,7 +1030,14 @@
     "hindiExample": "बच्चे हर रविवार पार्क में क्रिकेट खेलते हैं।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "पाक",
+    "syllables": "Park",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"उद्यान\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"PARK\" syllable (PARK) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-053",
@@ -686,7 +1050,14 @@
     "hindiExample": "अपना पासपोर्ट वाटरप्रूफ पाउच में रखें।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "पास-पॉट",
+    "syllables": "Pas-sport",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"पासपोर्ट\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"PAS\" syllable (PAS-port) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-054",
@@ -699,7 +1070,14 @@
     "hindiExample": "तेज़ ट्रैफ़िक से दूर फुटपाथ पर चलें।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "पेव-मन्ट",
+    "syllables": "Pave-ment",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"फुटपाथ\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-055",
@@ -712,7 +1090,14 @@
     "hindiExample": "परीक्षा हॉल में एक अतिरिक्त नीला पेन ले जाएं।",
     "level": "A1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "पेन",
+    "syllables": "Pen",
+    "englishDefinition": "Noun (A1, Education): A common English term meaning \"कलम\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"PEN\" syllable (PEN) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-056",
@@ -725,7 +1110,14 @@
     "hindiExample": "चित्र बनाने से पहले अपनी पेंसिल छील लें।",
     "level": "A1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "पेन-सल",
+    "syllables": "Pen-cil",
+    "englishDefinition": "Noun (A1, Education): A common English term meaning \"पेंसिल\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"PEN\" syllable (PEN-sul) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-057",
@@ -738,7 +1130,14 @@
     "hindiExample": "एक्सप्रेस ट्रेन प्लेटफॉर्म चार पर आती है।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "प्लैट-फ़ॉम",
+    "syllables": "Platform-train",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"रेलवे प्लेटफॉर्म\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"PLAT\" syllable (PLAT-form) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-058",
@@ -751,7 +1150,14 @@
     "hindiExample": "भीड़ वाली बसों में अपनी जेब सुरक्षित बंद रखें।",
     "level": "A2",
     "category": "Shopping & Money",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "पॉक-इट",
+    "syllables": "Pocket",
+    "englishDefinition": "Noun (A2, Shopping & Money): A common English term meaning \"जेब\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"POK\" syllable (POK-it) and keep unstressed syllables light.",
+    "usageContext": "Handling prices, budgets, receipts, and everyday purchases",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-059",
@@ -764,7 +1170,14 @@
     "hindiExample": "डाकघर शहर के पुस्तकालय के बगल में है।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "पोस्ट-ऑफ़-इस",
+    "syllables": "Post-office",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"डाकघर\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"POHST\" syllable (POHST-of-is) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-060",
@@ -777,7 +1190,14 @@
     "hindiExample": "खरीदने से पहले दो दुकानों पर कीमत की तुलना करें।",
     "level": "A2",
     "category": "Shopping & Money",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "प्राइस",
+    "syllables": "Price",
+    "englishDefinition": "Noun (A2, Shopping & Money): A common English term meaning \"कीमत\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"PRYS\" syllable (PRYS) and keep unstressed syllables light.",
+    "usageContext": "Handling prices, budgets, receipts, and everyday purchases",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-061",
@@ -790,7 +1210,14 @@
     "hindiExample": "छोटे पर्स में आपातकालीन खुल्ले पैसे रखें।",
     "level": "A2",
     "category": "Shopping & Money",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "पस",
+    "syllables": "Purse",
+    "englishDefinition": "Noun (A2, Shopping & Money): A common English term meaning \"पर्स\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"PURS\" syllable (PURS) and keep unstressed syllables light.",
+    "usageContext": "Handling prices, budgets, receipts, and everyday purchases",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-062",
@@ -803,7 +1230,14 @@
     "hindiExample": "भुगतान करने के बाद प्रिंटेड रसीद माँगें।",
     "level": "B1",
     "category": "Shopping & Money",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "रि-सीट",
+    "syllables": "Re-ceipt",
+    "englishDefinition": "Noun (B1, Shopping & Money): A common English term meaning \"रसीद\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"SEET\" syllable (rih-SEET) and keep unstressed syllables light.",
+    "usageContext": "Handling prices, budgets, receipts, and everyday purchases",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-063",
@@ -816,7 +1250,14 @@
     "hindiExample": "वह पारिवारिक रेस्तरां ताज़ी थाली परोसता है।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "रेस-ट्रॉन्ट",
+    "syllables": "Res-tau-rant",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"भोजनालय\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"RES\" syllable (RES-tuh-ront) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-064",
@@ -829,7 +1270,14 @@
     "hindiExample": "सड़क पार करने से पहले दोनों तरफ़ देखें।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "रोड",
+    "syllables": "Road",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"सड़क\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"ROHD\" syllable (ROHD) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-065",
@@ -842,7 +1290,14 @@
     "hindiExample": "यह सुंदर मार्ग चीड़ की पहाड़ियों से होकर जाता है।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "रूट",
+    "syllables": "Route",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"रास्ता\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"ROOT\" syllable (ROOT) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-066",
@@ -855,7 +1310,14 @@
     "hindiExample": "प्राथमिक विद्यालय आठ बजे खुलता है।",
     "level": "A1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्कूल",
+    "syllables": "School",
+    "englishDefinition": "Noun (A1, Education): A common English term meaning \"विद्यालय\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"sc\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-067",
@@ -868,7 +1330,14 @@
     "hindiExample": "तेज़ कैंची को बच्चों की पहुँच से दूर रखें।",
     "level": "A2",
     "category": "Actions & Activities",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सिज़-अज़",
+    "syllables": "Scis-sors",
+    "englishDefinition": "Noun (A2, Actions & Activities): A common English term meaning \"कैंची\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"sc\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Describing daily tasks, routines, and purposeful actions",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-068",
@@ -881,7 +1350,14 @@
     "hindiExample": "बुज़ुर्ग यात्रियों को अपनी सीट दें।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सीट",
+    "syllables": "Seat",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"सीट\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SEET\" syllable (SEET) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-069",
@@ -894,7 +1370,14 @@
     "hindiExample": "स्टेशनरी की दुकान नौ बजे बंद होती है।",
     "level": "A1",
     "category": "Shopping & Money",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "शॉप",
+    "syllables": "Shop",
+    "englishDefinition": "Noun (A1, Shopping & Money): A common English term meaning \"दुकान\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SHOP\" syllable (SHOP) and keep unstressed syllables light.",
+    "usageContext": "Handling prices, budgets, receipts, and everyday purchases",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-070",
@@ -907,7 +1390,14 @@
     "hindiExample": "दुकानदारों ने पैदल पथ को साफ़ रखा।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "साइड-वॉक",
+    "syllables": "Side-walk",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"पैदल पथ\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"SYD\" syllable (SYD-wawk) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-071",
@@ -920,7 +1410,14 @@
     "hindiExample": "मेट्रो गेट के लिए तीर के निशान का पालन करें।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "साइन",
+    "syllables": "Sign",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"संकेत चिह्न\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SYN\" syllable (SYN) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-072",
@@ -933,7 +1430,14 @@
     "hindiExample": "शाम को स्थानीय लोग शहर के चौक पर इकट्ठा होते हैं।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्क्वेअर",
+    "syllables": "Square",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"चौक\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"SKWAIR\" syllable (SKWAIR) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-073",
@@ -946,7 +1450,14 @@
     "hindiExample": "स्टेडियम के अंदर चालीस हज़ार प्रशंसकों ने उत्साह बढ़ाया।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्टे-डी-अम",
+    "syllables": "Sta-dium",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"स्टेडियम\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"st\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-074",
@@ -959,7 +1470,14 @@
     "hindiExample": "पोस्टकार्ड पर पाँच रुपये का डाक टिकट चिपकाएं।",
     "level": "A2",
     "category": "Communication",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्टैम्प",
+    "syllables": "Stamp",
+    "englishDefinition": "Noun (A2, Communication): A common English term meaning \"डाक टिकट\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"st\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Explaining ideas, asking questions, and giving clear responses",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-075",
@@ -972,7 +1490,14 @@
     "hindiExample": "रेलवे स्टेशन दस मिनट की दूरी पर है।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्टे-शन",
+    "syllables": "Sta-tion",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"स्टेशन\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"st\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-076",
@@ -985,7 +1510,14 @@
     "hindiExample": "मेडिकल स्टोर देर रात तक खुला रहता है।",
     "level": "A1",
     "category": "Shopping & Money",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्टॉर",
+    "syllables": "Store",
+    "englishDefinition": "Noun (A1, Shopping & Money): A common English term meaning \"दुकान\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"st\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Handling prices, budgets, receipts, and everyday purchases",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-077",
@@ -998,7 +1530,14 @@
     "hindiExample": "हमारी सड़क के किनारे गुलमोहर के पेड़ हैं।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्ट्रीट",
+    "syllables": "Street",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"गली\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"st\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-078",
@@ -1011,7 +1550,14 @@
     "hindiExample": "मेट्रो भीड़भाड़ वाले ट्रैफ़िक से बचाती है।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सब-वे",
+    "syllables": "Sub-way",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"भूमिगत रेल\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"SUB\" syllable (SUB-way) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-079",
@@ -1024,7 +1570,14 @@
     "hindiExample": "छोटे सूटकेस में हल्के कपड़े पैक करें।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सूट-केस",
+    "syllables": "Suit-case",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"सूटकेस\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SOOT\" syllable (SOOT-kays) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-080",
@@ -1037,7 +1590,14 @@
     "hindiExample": "हम महीने का राशन सुपरमार्केट से खरीदते हैं।",
     "level": "A2",
     "category": "Shopping & Money",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सू-पर-मार-किट",
+    "syllables": "Su-per-mar-ket",
+    "englishDefinition": "Noun (A2, Shopping & Money): A common English term meaning \"सुपरमार्केट\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SOO\" syllable (SOO-per-mar-kit) and keep unstressed syllables light.",
+    "usageContext": "Handling prices, budgets, receipts, and everyday purchases",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-081",
@@ -1050,7 +1610,14 @@
     "hindiExample": "सुबह की उड़ानों के लिए जल्दी टैक्सी बुक करें।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "टैक-सी",
+    "syllables": "Taxi",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"टैक्सी\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"TAK\" syllable (TAK-see) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-082",
@@ -1063,7 +1630,14 @@
     "hindiExample": "पत्थर के मंदिर में सुबह की घंटियाँ मधुर बज रही थीं।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "टेम-पल",
+    "syllables": "Tem-ple",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"मंदिर\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"TEM\" syllable (TEM-pul) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-083",
@@ -1076,7 +1650,14 @@
     "hindiExample": "हमने थिएटर में एक हिंदी नाटक देखा।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "थिअ-टर",
+    "syllables": "Thea-ter",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"रंगमंच\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Place your tongue lightly between your teeth for the \"th\" sound instead of pronouncing a hard Hindi त/थ/द stop.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-084",
@@ -1089,7 +1670,14 @@
     "hindiExample": "जांच के लिए अपना ट्रेन टिकट तैयार रखें।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "टिक-इट",
+    "syllables": "Ticket",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"टिकट\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"TIK\" syllable (TIK-it) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-085",
@@ -1102,7 +1690,14 @@
     "hindiExample": "इस शांत पहाड़ी कस्बे की हवा साफ़ है।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "टाउन",
+    "syllables": "Town",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"कस्बा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"TOWN\" syllable (TOWN) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-086",
@@ -1115,7 +1710,14 @@
     "hindiExample": "सुबह के दफ़्तर ट्रैफ़िक से बचने के लिए जल्दी निकलें।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ट्रैफ़-इक",
+    "syllables": "Traf-fic",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"यातायात\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"TRAF\" syllable (TRAF-ik) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-087",
@@ -1128,7 +1730,14 @@
     "hindiExample": "पुरानी ट्राम पुराने शहर से होकर गुजरती है।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ट्रैम",
+    "syllables": "Tram",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"ट्राम (शहरी रेल)\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"TRAM\" syllable (TRAM) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-088",
@@ -1141,7 +1750,14 @@
     "hindiExample": "उदयपुर की हमारी कॉलेज यात्रा अविस्मरणीय थी।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ट्रिप",
+    "syllables": "Trip",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"यात्रा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"TRIP\" syllable (TRIP) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-089",
@@ -1154,7 +1770,14 @@
     "hindiExample": "जुलाई में फोल्डिंग छाता साथ रखें।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "अम-ब्रेल-अ",
+    "syllables": "Um-brella",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"छाता\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"BREL\" syllable (um-BREL-uh) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-090",
@@ -1167,7 +1790,14 @@
     "hindiExample": "वह दिल्ली विश्वविद्यालय में साहित्य पढ़ाती हैं।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "यू-नि-वर-स-टी",
+    "syllables": "Uni-ver-sity",
+    "englishDefinition": "Noun (A2, Education): A common English term meaning \"विश्वविद्यालय\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-091",
@@ -1180,7 +1810,14 @@
     "hindiExample": "हर महीने वाहन के टायर का दबाव जांचें।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "विअ-कल",
+    "syllables": "Ve-hic-le",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"वाहन\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-092",
@@ -1193,7 +1830,14 @@
     "hindiExample": "मेरा पैतृक गाँव आम के बागों से घिरा हुआ है।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "विल-इज",
+    "syllables": "Vil-lage",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"गाँव\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Notice the soft \"zh\" (/ʒ/) sound in the middle of \"Village\", softer than a hard \"j\" or \"z\".",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-093",
@@ -1206,7 +1850,14 @@
     "hindiExample": "अपना छात्र पहचान पत्र बटुए के अंदर रखें।",
     "level": "A2",
     "category": "Shopping & Money",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "वॉल-इट",
+    "syllables": "Wal-let",
+    "englishDefinition": "Noun (A2, Shopping & Money): A common English term meaning \"बटुआ\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Handling prices, budgets, receipts, and everyday purchases",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-094",
@@ -1219,7 +1870,14 @@
     "hindiExample": "परीक्षा का समय प्रबंधित करने के लिए अपनी घड़ी देखें।",
     "level": "A1",
     "category": "Daily Conversation",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "वॉच",
+    "syllables": "Watch",
+    "englishDefinition": "Noun (A1, Daily Conversation): A common English term meaning \"कलाई घड़ी\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Everyday conversations with friends, family, and colleagues",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-095",
@@ -1232,7 +1890,14 @@
     "hindiExample": "हरे खेतों का आनंद लेने के लिए ट्रेन की खिड़की के पास बैठें।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "विन-डो",
+    "syllables": "Win-dow",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"खिड़की\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-096",
@@ -1245,7 +1910,14 @@
     "hindiExample": "छुट्टियों में बच्चे शहर के चिड़ियाघर जाना पसंद करते हैं।",
     "level": "A1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ज़ू",
+    "syllables": "Zoo",
+    "englishDefinition": "Noun (A1, Travel & Places): A common English term meaning \"चिड़ियाघर\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"ZOO\" syllable (ZOO) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-097",
@@ -1258,7 +1930,14 @@
     "hindiExample": "नए शब्दों को दोहराने के लिए स्टडी कार्ड का उपयोग करें।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ब्रिज",
+    "syllables": "Bridge-card",
+    "englishDefinition": "Noun (A2, Education): A common English term meaning \"मार्गदर्शक कार्ड\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Notice the soft \"zh\" (/ʒ/) sound in the middle of \"Bridge-card\", softer than a hard \"j\" or \"z\".",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-098",
@@ -1271,7 +1950,14 @@
     "hindiExample": "पर्वतारोही नक्शा और दिशासूचक यंत्र साथ रखते हैं।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कम-पस",
+    "syllables": "Compass-tool",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"दिशासूचक यंत्र\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"KUM\" syllable (KUM-pus) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day010-099",
@@ -1284,7 +1970,14 @@
     "hindiExample": "छायादार पार्क की सीट पर थोड़ा आराम करें।",
     "level": "A2",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "बेन्च",
+    "syllables": "Bench-park",
+    "englishDefinition": "Noun (A2, Travel & Places): A common English term meaning \"पार्क की सीट\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"BENCH\" syllable (BENCH-park) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day010-100",
@@ -1297,6 +1990,13 @@
     "hindiExample": "स्थानीय लोग नौका सेवा से नदी पार करते हैं।",
     "level": "B1",
     "category": "Travel & Places",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "फ़ेर-ई",
+    "syllables": "Ferry-boat",
+    "englishDefinition": "Noun (B1, Travel & Places): A common English term meaning \"नौका सेवा\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"FER\" syllable (FER-ee-boht) and keep unstressed syllables light.",
+    "usageContext": "Navigating cities, journeys, weather, and public spaces",
+    "isPronunciationChallenge": true
   }
 ]

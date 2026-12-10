@@ -10,7 +10,14 @@
     "hindiExample": "विश्वविद्यालय ने अपना कंप्यूटर साइंस पाठ्यक्रम अपडेट किया।",
     "level": "B2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "क-रिक-य-लम",
+    "syllables": "Cur-ri-cu-lum",
+    "englishDefinition": "Noun (B2, Education): A common English term meaning \"पाठ्यक्रम\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"RIK\" syllable (kuh-RIK-yuh-lum) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-002",
@@ -23,7 +30,14 @@
     "hindiExample": "हमें शुक्रवार तक अपना इतिहास का असाइनमेंट जमा करना है।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "अ-साइन-मन्ट",
+    "syllables": "As-sign-ment",
+    "englishDefinition": "Noun (A2, Education): A common English term meaning \"सौंपा गया कार्य\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SYN\" syllable (uh-SYN-munt) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-003",
@@ -36,7 +50,14 @@
     "hindiExample": "नोटिफिकेशन बंद कर दें ताकि आप बेहतर ध्यान केंद्रित कर सकें।",
     "level": "B1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कॉन-सन-ट्रेट",
+    "syllables": "Con-cen-trate",
+    "englishDefinition": "Verb (B1, Education): To perform the action expressed by \"ध्यान केंद्रित करना\" in real-life communication.",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"KON\" syllable (KON-sun-trayt) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-004",
@@ -49,7 +70,14 @@
     "hindiExample": "धीरे पढ़ने से आपको जटिल लेखों को समझने में मदद मिलती है।",
     "level": "B2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कॉम-प्रि-हेन्ड",
+    "syllables": "Com-pre-hend",
+    "englishDefinition": "Verb (B2, Education): To perform the action expressed by \"अच्छी तरह समझना\" in real-life communication.",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"HEND\" syllable (kom-prih-HEND) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-005",
@@ -62,7 +90,14 @@
     "hindiExample": "उसे विदेश में पढ़ने के लिए पूरी छात्रवृत्ति मिली।",
     "level": "B1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्कॉल-अर-शिप",
+    "syllables": "Scho-lar-ship",
+    "englishDefinition": "Noun (B1, Education): A common English term meaning \"छात्रवृत्ति\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"sc\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-006",
@@ -75,7 +110,14 @@
     "hindiExample": "मॉक टेस्ट आपको अपनी तैयारी के स्तर का मूल्यांकन करने में मदद करते हैं।",
     "level": "B2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "इ-वैल-यू-एट",
+    "syllables": "Eva-lu-ate",
+    "englishDefinition": "Verb (B2, Education): To perform the action expressed by \"मूल्यांकन करना\" in real-life communication.",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-007",
@@ -88,7 +130,14 @@
     "hindiExample": "कृपया इस अध्याय का सारांश पाँच बिंदुओं में लिखें।",
     "level": "B1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सम-अ-राइज़",
+    "syllables": "Sum-ma-rize",
+    "englishDefinition": "Verb (B1, Education): To perform the action expressed by \"संक्षेप में बताना\" in real-life communication.",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"SUM\" syllable (SUM-uh-ryz) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-008",
@@ -101,7 +150,14 @@
     "hindiExample": "दोस्तों के साथ बोलने से अंग्रेज़ी में प्रवाह जल्दी आता है।",
     "level": "B1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "फ़्लू-अन-सी",
+    "syllables": "Flu-ency",
+    "englishDefinition": "Noun (B1, Education): A common English term meaning \"प्रवाह\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"FLOO\" syllable (FLOO-un-see) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-009",
@@ -114,7 +170,14 @@
     "hindiExample": "मैं हर सुबह कल की शब्दावली दोहराता हूँ।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "रि-वाइज़",
+    "syllables": "Re-vise",
+    "englishDefinition": "Verb (A2, Education): To perform the action expressed by \"दोहराना\" in real-life communication.",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-010",
@@ -127,7 +190,14 @@
     "hindiExample": "सही मार्गदर्शन से कोई भी छात्र सफल हो सकता है।",
     "level": "B1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "गाइ-डन्स",
+    "syllables": "Gui-dance",
+    "englishDefinition": "Noun (B1, Education): A common English term meaning \"मार्गदर्शन\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"GY\" syllable (GY-duns) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-011",
@@ -140,7 +210,14 @@
     "hindiExample": "प्रोजेक्ट की समय-सीमा पूरी करने के लिए हमने देर तक काम किया।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डेड-लाइन",
+    "syllables": "Dead-line",
+    "englishDefinition": "Noun (B1, Work & Career): A common English term meaning \"अंतिम समय-सीमा\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"DED\" syllable (DED-lyn) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-012",
@@ -153,7 +230,14 @@
     "hindiExample": "डिज़ाइनर और इंजीनियर हर फ़ीचर पर मिलकर काम करते हैं।",
     "level": "B2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "क-लैब-अ-रेट",
+    "syllables": "Col-la-bo-rate",
+    "englishDefinition": "Verb (B2, Work & Career): To perform the action expressed by \"मिलकर काम करना\" in real-life communication.",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"LAB\" syllable (kuh-LAB-uh-rayt) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-013",
@@ -166,7 +250,14 @@
     "hindiExample": "सेल्स टीम का नेतृत्व करने के बाद उसे पदोन्नति मिली।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "प्र-मो-शन",
+    "syllables": "Pro-mo-tion",
+    "englishDefinition": "Noun (B1, Work & Career): A common English term meaning \"पदोन्नति\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"MOH\" syllable (pruh-MOH-shun) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-014",
@@ -179,7 +270,14 @@
     "hindiExample": "मेरे सहकर्मी ने मुझे रिपोर्ट फ़ॉर्मेट करने का तेज़ तरीका दिखाया।",
     "level": "A2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कॉल-ईग",
+    "syllables": "Col-league",
+    "englishDefinition": "Noun (A2, Work & Career): A common English term meaning \"सहकर्मी\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"KOL\" syllable (KOL-eeg) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-015",
@@ -192,7 +290,14 @@
     "hindiExample": "इस पद के लिए डिग्री या समकक्ष योग्यता की आवश्यकता है।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "क्वॉल-इ-फ़ि-के-शन",
+    "syllables": "Qua-li-fi-ca-tion",
+    "englishDefinition": "Noun (B1, Work & Career): A common English term meaning \"योग्यता\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"KAY\" syllable (kwol-ih-fih-KAY-shun) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-016",
@@ -205,7 +310,14 @@
     "hindiExample": "पढ़ाई के दौरान छोटे ब्रेक आपकी कार्यक्षमता बढ़ा सकते हैं।",
     "level": "B2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "प्रॉड-अक-टिव-अ-टी",
+    "syllables": "Pro-duc-ti-vity",
+    "englishDefinition": "Noun (B2, Work & Career): A common English term meaning \"उत्पादकता\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-017",
@@ -218,7 +330,14 @@
     "hindiExample": "अपने काम की ज़िम्मेदारी लेने से विश्वास बनता है।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "रि-स्पॉन-सि-बिल-अ-टी",
+    "syllables": "Res-pon-si-bi-lity",
+    "englishDefinition": "Noun (B1, Work & Career): A common English term meaning \"ज़िम्मेदारी\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"BIL\" syllable (rih-spon-sih-BIL-ih-tee) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-018",
@@ -231,7 +350,14 @@
     "hindiExample": "वेतन पर बातचीत करने से पहले हमेशा बाज़ार के वेतन की जानकारी लें।",
     "level": "B2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "नि-गो-शी-एट",
+    "syllables": "Ne-go-ti-ate",
+    "englishDefinition": "Verb (B2, Work & Career): To perform the action expressed by \"मोलभाव करना\" in real-life communication.",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"GOH\" syllable (nih-GOH-shee-ayt) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-019",
@@ -244,7 +370,14 @@
     "hindiExample": "अपना रिज़्यूमे स्पष्ट, संक्षिप्त और त्रुटि-रहित रखें।",
     "level": "A2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "रेज़-यू-मे",
+    "syllables": "Re-sume",
+    "englishDefinition": "Noun (A2, Work & Career): A common English term meaning \"बायोडाटा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"REZ\" syllable (REZ-oo-may) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-020",
@@ -257,7 +390,14 @@
     "hindiExample": "एक रात पहले अपने दिन की योजना बनाना एक कुशल आदत है।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "इ-फ़िश-अन्ट",
+    "syllables": "Ef-fi-cient",
+    "englishDefinition": "Adjective (B1, Work & Career): Used to describe a quality or state corresponding to \"कुशल\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"FISH\" syllable (ih-FISH-unt) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-021",
@@ -270,7 +410,14 @@
     "hindiExample": "इस वर्ष उनका शैक्षणिक प्रदर्शन लगातार बेहतर हुआ।",
     "level": "B1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ऐक-अ-डेम-इक",
+    "syllables": "Aca-de-mic",
+    "englishDefinition": "Adjective (B1, Education): Used to describe a quality or state corresponding to \"शैक्षणिक\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"DEM\" syllable (ak-uh-DEM-ik) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-022",
@@ -283,7 +430,14 @@
     "hindiExample": "सर्वेक्षण परिणामों का स्पष्ट विश्लेषण लिखें।",
     "level": "B2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "अ-नैल-अ-सिस",
+    "syllables": "Ana-ly-sis",
+    "englishDefinition": "Noun (B2, Education): A common English term meaning \"विश्लेषण\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"NAL\" syllable (uh-NAL-ih-sis) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-023",
@@ -296,7 +450,14 @@
     "hindiExample": "कठिन शब्दों को याद करने के लिए एक दृश्य तरीका आज़माएं।",
     "level": "B1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "अ-प्रोच",
+    "syllables": "Ap-proach",
+    "englishDefinition": "Noun (B1, Education): A common English term meaning \"दृष्टिकोण\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"PROHCH\" syllable (uh-PROHCH) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-024",
@@ -309,7 +470,14 @@
     "hindiExample": "छात्रों को अस्सी प्रतिशत व्याख्यानों में उपस्थित होना आवश्यक है।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "अ-टेन्ड",
+    "syllables": "At-tend",
+    "englishDefinition": "Verb (A2, Education): To perform the action expressed by \"उपस्थित होना\" in real-life communication.",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"TEND\" syllable (uh-TEND) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-025",
@@ -322,7 +490,14 @@
     "hindiExample": "कोर्स पूरा करने के बाद आपको एक प्रमाणपत्र मिलेगा।",
     "level": "B1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सर-टिफ़-इ-कट",
+    "syllables": "Cer-ti-fi-cate",
+    "englishDefinition": "Noun (B1, Education): A common English term meaning \"प्रमाणपत्र\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"TIF\" syllable (ser-TIF-ih-kit) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-026",
@@ -335,7 +510,14 @@
     "hindiExample": "कल की क्लास से पहले पहला अध्याय पढ़ें।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "चैप-टर",
+    "syllables": "Chap-ter",
+    "englishDefinition": "Noun (A2, Education): A common English term meaning \"अध्याय\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"CHAP\" syllable (CHAP-ter) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-027",
@@ -348,7 +530,14 @@
     "hindiExample": "एक बार मूल अवधारणा स्पष्ट हो जाए तो अभ्यास आसान लगते हैं।",
     "level": "B1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कॉन-सेप्ट",
+    "syllables": "Con-cept",
+    "englishDefinition": "Noun (B1, Education): A common English term meaning \"अवधारणा\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"KON\" syllable (KON-sept) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-028",
@@ -361,7 +550,14 @@
     "hindiExample": "वह इस महीने स्पोकन इंग्लिश कोर्स में शामिल हुआ।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कॉस",
+    "syllables": "Course",
+    "englishDefinition": "Noun (A2, Education): A common English term meaning \"पाठ्यक्रम\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"KORS\" syllable (KORS) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-029",
@@ -374,7 +570,14 @@
     "hindiExample": "उसने वाणिज्य में अपनी स्नातक डिग्री पूरी की।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डि-ग्री",
+    "syllables": "Deg-ree",
+    "englishDefinition": "Noun (A2, Education): A common English term meaning \"उपाधि\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"GREE\" syllable (dih-GREE) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-030",
@@ -387,7 +590,14 @@
     "hindiExample": "प्राकृतिक उदाहरण देखने के लिए लर्नर्स डिक्शनरी का उपयोग करें।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डिक-शन-अर-ई",
+    "syllables": "Dic-ti-onary",
+    "englishDefinition": "Noun (A2, Education): A common English term meaning \"शब्दकोश\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"DIK\" syllable (DIK-shuh-ner-ee) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-031",
@@ -400,7 +610,14 @@
     "hindiExample": "आत्म-अनुशासन दैनिक प्रगति का रहस्य है।",
     "level": "B1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डिस-अ-प्लिन",
+    "syllables": "Dis-cip-line",
+    "englishDefinition": "Noun (B1, Education): A common English term meaning \"अनुशासन\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"DIS\" syllable (DIS-uh-plin) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-032",
@@ -413,7 +630,14 @@
     "hindiExample": "स्वच्छ ऊर्जा पर एक छोटा निबंध लिखें।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "एस-ए",
+    "syllables": "Es-say",
+    "englishDefinition": "Noun (A2, Education): A common English term meaning \"निबंध\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"ES\" syllable (ES-ay) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-033",
@@ -426,7 +650,14 @@
     "hindiExample": "परीक्षा से एक रात पहले मुख्य सूत्र दोहराएं।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "इग-ज़ैम",
+    "syllables": "Exam",
+    "englishDefinition": "Noun (A2, Education): A common English term meaning \"परीक्षा\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"ZAM\" syllable (ig-ZAM) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-034",
@@ -439,7 +670,14 @@
     "hindiExample": "विज्ञान का प्रयोग पहले ही प्रयास में सफल रहा।",
     "level": "B1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "इक-स्पेर-इ-मन्ट",
+    "syllables": "Ex-pe-ri-ment",
+    "englishDefinition": "Noun (B1, Education): A common English term meaning \"प्रयोग\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"SPER\" syllable (ik-SPER-ih-munt) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-035",
@@ -452,7 +690,14 @@
     "hindiExample": "बेहतर याददाश्त के लिए एक समय में एक विषय पर ध्यान लगाएं।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "फ़ो-कस",
+    "syllables": "Fo-cus",
+    "englishDefinition": "Verb (A2, Education): To perform the action expressed by \"ध्यान लगाना\" in real-life communication.",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"FOH\" syllable (FOH-kus) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-036",
@@ -465,7 +710,14 @@
     "hindiExample": "पाठ्यपुस्तक के अंत में दी गई शब्दावली सूची देखें।",
     "level": "B2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ग्लॉस-अर-ई",
+    "syllables": "Glos-sary",
+    "englishDefinition": "Noun (B2, Education): A common English term meaning \"शब्दावली सूची\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"GLOS\" syllable (GLOS-uh-ree) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-037",
@@ -478,7 +730,14 @@
     "hindiExample": "उसने गणित में शीर्ष ग्रेड प्राप्त किया।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ग्रेड",
+    "syllables": "Grade",
+    "englishDefinition": "Noun (A2, Education): A common English term meaning \"अंक\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"GRAYD\" syllable (GRAYD) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-038",
@@ -491,7 +750,14 @@
     "hindiExample": "स्पष्ट दैनिक संवाद के लिए सरल व्याकरण पर्याप्त है।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ग्रैम-अर",
+    "syllables": "Gram-mar",
+    "englishDefinition": "Noun (A2, Education): A common English term meaning \"व्याकरण\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"GRAM\" syllable (GRAM-er) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-039",
@@ -504,7 +770,14 @@
     "hindiExample": "रात के खाने से पहले अपना गृहकार्य पूरा करें।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "होम-वक",
+    "syllables": "Home-work",
+    "englishDefinition": "Noun (A2, Education): A common English term meaning \"गृहकार्य\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"HOHM\" syllable (HOHM-wurk) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-040",
@@ -517,7 +790,14 @@
     "hindiExample": "ज्ञान साझा करने से सभी साथ में आगे बढ़ते हैं।",
     "level": "B1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "नॉल-इज",
+    "syllables": "Know-ledge",
+    "englishDefinition": "Noun (B1, Education): A common English term meaning \"ज्ञान\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "\"Knowledge\" contains a silent letter — follow the phonetic guide (NOL-ij) rather than spelling.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-041",
@@ -530,7 +810,14 @@
     "hindiExample": "आज के पाठ में बीस रोज़मर्रा की क्रियाएँ शामिल हैं।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "लेस-अन",
+    "syllables": "Les-son",
+    "englishDefinition": "Noun (A2, Education): A common English term meaning \"पाठ\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"LES\" syllable (LES-un) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-042",
@@ -543,7 +830,14 @@
     "hindiExample": "शहर का पुस्तकालय आठ बजे तक खुला रहता है।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "लाइ-ब्रर-ई",
+    "syllables": "Lib-rary",
+    "englishDefinition": "Noun (A2, Education): A common English term meaning \"पुस्तकालय\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"LY\" syllable (LY-brer-ee) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-043",
@@ -556,7 +850,14 @@
     "hindiExample": "नियमित अंतराल पर दोहराने से दीर्घकालिक याददाश्त मज़बूत होती है।",
     "level": "B1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "मेम-अर-ई",
+    "syllables": "Me-mory",
+    "englishDefinition": "Noun (B1, Education): A common English term meaning \"याददाश्त\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"MEM\" syllable (MEM-uh-ree) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-044",
@@ -569,7 +870,14 @@
     "hindiExample": "आपके लिए कौन सा अध्ययन तरीका सबसे अच्छा काम करता है?",
     "level": "B1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "मेथ-अड",
+    "syllables": "Method",
+    "englishDefinition": "Noun (B1, Education): A common English term meaning \"तरीका\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Place your tongue lightly between your teeth for the \"th\" sound instead of pronouncing a hard Hindi त/थ/द stop.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-045",
@@ -582,7 +890,14 @@
     "hindiExample": "नए अंग्रेज़ी वाक्यांशों के लिए एक पॉकेट नोटबुक रखें।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "नोट-बुक",
+    "syllables": "Note-book",
+    "englishDefinition": "Noun (A2, Education): A common English term meaning \"नोटबुक\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"NOHT\" syllable (NOHT-buk) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-046",
@@ -595,7 +910,14 @@
     "hindiExample": "दस मिनट का बोलने का अभ्यास घंटों के सिद्धांत से बेहतर है।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "प्रैक-टिस",
+    "syllables": "Prac-tice",
+    "englishDefinition": "Noun (A2, Education): A common English term meaning \"अभ्यास\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"PRAK\" syllable (PRAK-tis) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-047",
@@ -608,7 +930,14 @@
     "hindiExample": "उनकी स्लाइड प्रस्तुति स्पष्ट और आकर्षक थी।",
     "level": "B1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "प्रेज़-अन-टे-शन",
+    "syllables": "Pre-sen-ta-tion",
+    "englishDefinition": "Noun (B1, Education): A common English term meaning \"प्रस्तुति\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"TAY\" syllable (prez-un-TAY-shun) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-048",
@@ -621,7 +950,14 @@
     "hindiExample": "हर दिन पूरा करने के बाद पाँच मिनट की प्रश्नोत्तरी लें।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "क्विज़",
+    "syllables": "Quiz",
+    "englishDefinition": "Noun (A2, Education): A common English term meaning \"प्रश्नोत्तरी\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"KWIZ\" syllable (KWIZ) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-049",
@@ -634,7 +970,14 @@
     "hindiExample": "करियर चुनने से पहले बुनियादी शोध करें।",
     "level": "B1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "रि-सच",
+    "syllables": "Re-search",
+    "englishDefinition": "Noun (B1, Education): A common English term meaning \"शोध\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"SURCH\" syllable (rih-SURCH) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-050",
@@ -647,7 +990,14 @@
     "hindiExample": "प्रवेश परीक्षा का परिणाम अगले सप्ताह आएगा।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "रि-ज़ल्ट",
+    "syllables": "Re-sult",
+    "englishDefinition": "Noun (A2, Education): A common English term meaning \"परिणाम\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"ZULT\" syllable (rih-ZULT) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-051",
@@ -660,7 +1010,14 @@
     "hindiExample": "हर रविवार सुबह कठिन शब्दों की समीक्षा करें।",
     "level": "B1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "रि-व्यू",
+    "syllables": "Re-view",
+    "englishDefinition": "Verb (B1, Education): To perform the action expressed by \"समीक्षा करना\" in real-life communication.",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-052",
@@ -673,7 +1030,14 @@
     "hindiExample": "हमने सभागार में एक करियर सेमिनार में भाग लिया।",
     "level": "B1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सेम-इ-नार",
+    "syllables": "Se-mi-nar",
+    "englishDefinition": "Noun (B1, Education): A common English term meaning \"संगोष्ठी\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"SEM\" syllable (SEM-ih-nar) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-053",
@@ -686,7 +1050,14 @@
     "hindiExample": "सुनना एक अत्यंत आवश्यक संवाद कौशल है।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्किल",
+    "syllables": "Skill",
+    "englishDefinition": "Noun (A2, Education): A common English term meaning \"कौशल\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"sk\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-054",
@@ -699,7 +1070,14 @@
     "hindiExample": "कॉलेज में अंग्रेज़ी उनका पसंदीदा विषय बन गया।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सब-जेक्ट",
+    "syllables": "Sub-ject",
+    "englishDefinition": "Noun (A2, Education): A common English term meaning \"विषय\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Notice the soft \"zh\" (/ʒ/) sound in the middle of \"Subject\", softer than a hard \"j\" or \"z\".",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-055",
@@ -712,7 +1090,14 @@
     "hindiExample": "पोर्टल से अपडेटेड परीक्षा सिलेबस डाउनलोड करें।",
     "level": "B1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सिल-अ-बस",
+    "syllables": "Syl-la-bus",
+    "englishDefinition": "Noun (B1, Education): A common English term meaning \"पाठ्य-विवरण\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"SIL\" syllable (SIL-uh-bus) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-056",
@@ -725,7 +1110,14 @@
     "hindiExample": "अपनी पाठ्यपुस्तक में मुख्य परिभाषाओं को हाइलाइट करें।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "टेक्स्ट-बुक",
+    "syllables": "Text-book",
+    "englishDefinition": "Noun (A2, Education): A common English term meaning \"पाठ्यपुस्तक\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"TEKST\" syllable (TEKST-buk) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-057",
@@ -738,7 +1130,14 @@
     "hindiExample": "अपने दैनिक बोलने के अभ्यास के लिए एक सरल विषय चुनें।",
     "level": "A2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "टॉप-इक",
+    "syllables": "To-pic",
+    "englishDefinition": "Noun (A2, Education): A common English term meaning \"विषय\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"TOP\" syllable (TOP-ik) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-058",
@@ -751,7 +1150,14 @@
     "hindiExample": "नए कर्मचारियों को दो सप्ताह का प्रशिक्षण मिलता है।",
     "level": "B1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ट्रे-निंग",
+    "syllables": "Trai-ning",
+    "englishDefinition": "Noun (B1, Education): A common English term meaning \"प्रशिक्षण\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"TRAY\" syllable (TRAY-ning) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-059",
@@ -764,7 +1170,14 @@
     "hindiExample": "छात्रवृत्ति से उनकी पूरी कॉलेज की फीस कवर हो गई।",
     "level": "B2",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ट्यू-इश-अन",
+    "syllables": "Tu-ition",
+    "englishDefinition": "Noun (B2, Education): A common English term meaning \"शिक्षा शुल्क\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"ISH\" syllable (tyoo-ISH-un) and keep unstressed syllables light.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-060",
@@ -777,7 +1190,14 @@
     "hindiExample": "सुधार के लिए सप्ताहांत लेखन कार्यशाला में शामिल हों।",
     "level": "B1",
     "category": "Education",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "वक-शॉप",
+    "syllables": "Work-shop",
+    "englishDefinition": "Noun (B1, Education): A common English term meaning \"कार्यशाला\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Classroom discussions, studying, and academic writing",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-061",
@@ -790,7 +1210,14 @@
     "hindiExample": "सभी को पहले से मीटिंग की कार्यसूची भेज दें।",
     "level": "B2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "अ-जेन-ड",
+    "syllables": "Agenda",
+    "englishDefinition": "Noun (B2, Work & Career): A common English term meaning \"कार्यसूची\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Notice the soft \"zh\" (/ʒ/) sound in the middle of \"Agenda\", softer than a hard \"j\" or \"z\".",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-062",
@@ -803,7 +1230,14 @@
     "hindiExample": "हर आवेदक को अपडेटेड रिज़्यूमे संलग्न करना होगा।",
     "level": "B2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ऐप-लि-कन्ट",
+    "syllables": "Ap-pli-cant",
+    "englishDefinition": "Noun (B2, Work & Career): A common English term meaning \"आवेदक\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"AP\" syllable (AP-lih-kunt) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-063",
@@ -816,7 +1250,14 @@
     "hindiExample": "निदेशक के साथ मेरी चार बजे की मीटिंग तय है।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "अ-पॉयन्ट-मन्ट",
+    "syllables": "Ap-point-ment",
+    "englishDefinition": "Noun (B1, Work & Career): A common English term meaning \"नियुक्ति\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"POYNT\" syllable (uh-POYNT-munt) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-064",
@@ -829,7 +1270,14 @@
     "hindiExample": "फ़ाइल प्रकाशित करने से पहले हमें मैनेजर की मंज़ूरी चाहिए।",
     "level": "B2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "अ-प्रू-वल",
+    "syllables": "Ap-pro-val",
+    "englishDefinition": "Noun (B2, Work & Career): A common English term meaning \"स्वीकृति\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-065",
@@ -842,7 +1290,14 @@
     "hindiExample": "टीम ने कार्यक्रम को बजट के भीतर पूरा किया।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "बज-इट",
+    "syllables": "Bud-get",
+    "englishDefinition": "Noun (B1, Work & Career): A common English term meaning \"बजट\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Notice the soft \"zh\" (/ʒ/) sound in the middle of \"Budget\", softer than a hard \"j\" or \"z\".",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-066",
@@ -855,7 +1310,14 @@
     "hindiExample": "उम्मीदवार ने हर तकनीकी प्रश्न का अच्छा उत्तर दिया।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कैन-डि-डट",
+    "syllables": "Can-di-date",
+    "englishDefinition": "Noun (B1, Work & Career): A common English term meaning \"उम्मीदवार\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"KAN\" syllable (KAN-dih-dayt) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-067",
@@ -868,7 +1330,14 @@
     "hindiExample": "मज़बूत अंग्रेज़ी वैश्विक करियर के रास्ते खोलती है।",
     "level": "A2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "क-रिअर",
+    "syllables": "Ca-reer",
+    "englishDefinition": "Noun (A2, Work & Career): A common English term meaning \"करियर\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"REER\" syllable (kuh-REER) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-068",
@@ -881,7 +1350,14 @@
     "hindiExample": "हमेशा क्लाइंट की ज़रूरतों को ध्यान से सुनें।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "क्लाइ-अन्ट",
+    "syllables": "Client",
+    "englishDefinition": "Noun (B1, Work & Career): A common English term meaning \"ग्राहक\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"KLY\" syllable (KLY-unt) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-069",
@@ -894,7 +1370,14 @@
     "hindiExample": "कंपनी हर गर्मियों में नए स्नातकों को नौकरी देती है।",
     "level": "A2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कम-प-नी",
+    "syllables": "Com-pany",
+    "englishDefinition": "Noun (A2, Work & Career): A common English term meaning \"कंपनी\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"KUM\" syllable (KUM-puh-nee) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-070",
@@ -907,7 +1390,14 @@
     "hindiExample": "हस्ताक्षर करने से पहले रोज़गार अनुबंध को ध्यान से पढ़ें।",
     "level": "B2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "कॉन-ट्रैक्ट",
+    "syllables": "Con-tract",
+    "englishDefinition": "Noun (B2, Work & Career): A common English term meaning \"अनुबंध\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"KON\" syllable (KON-trakt) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-071",
@@ -920,7 +1410,14 @@
     "hindiExample": "समय पर काम पूरा करने के लिए विभागों को सहयोग करना होगा।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "को-ऑप-अ-रेट",
+    "syllables": "Coo-pe-rate",
+    "englishDefinition": "Verb (B1, Work & Career): To perform the action expressed by \"सहयोग करना\" in real-life communication.",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"OP\" syllable (koh-OP-uh-rayt) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-072",
@@ -933,7 +1430,14 @@
     "hindiExample": "वह तीन टीमों के बीच समय-सारणी का समन्वय करेंगी।",
     "level": "B2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "को-ऑर-डि-नेट",
+    "syllables": "Coor-di-nate",
+    "englishDefinition": "Verb (B2, Work & Career): To perform the action expressed by \"समन्वय करना\" in real-life communication.",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"OR\" syllable (koh-OR-dih-nayt) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-073",
@@ -946,7 +1450,14 @@
     "hindiExample": "अच्छे लीडर साथियों को स्पष्ट रूप से कार्य सौंपते हैं।",
     "level": "B2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डेल-इ-गेट",
+    "syllables": "De-le-gate",
+    "englishDefinition": "Verb (B2, Work & Career): To perform the action expressed by \"कार्य सौंपना\" in real-life communication.",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Keep primary stress on the \"DEL\" syllable (DEL-ih-gayt) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-074",
@@ -959,7 +1470,14 @@
     "hindiExample": "बिल संबंधी प्रश्नों के लिए वित्त विभाग से संपर्क करें।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "डि-पाट-मन्ट",
+    "syllables": "De-par-tment",
+    "englishDefinition": "Noun (B1, Work & Career): A common English term meaning \"विभाग\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"PART\" syllable (dih-PART-munt) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-075",
@@ -972,7 +1490,14 @@
     "hindiExample": "हर कर्मचारी को पहले दिन एक पहचान पत्र मिलता है।",
     "level": "A2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "इम-प्लॉय-ई",
+    "syllables": "Em-ployee",
+    "englishDefinition": "Noun (A2, Work & Career): A common English term meaning \"कर्मचारी\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"PLOY\" syllable (em-PLOY-ee) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-076",
@@ -985,7 +1510,14 @@
     "hindiExample": "उनके नियोक्ता ऑनलाइन शिक्षण पाठ्यक्रमों का समर्थन करते हैं।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "इम-प्लॉय-अर",
+    "syllables": "Em-ployer",
+    "englishDefinition": "Noun (B1, Work & Career): A common English term meaning \"नियोक्ता\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"PLOY\" syllable (em-PLOY-er) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-077",
@@ -998,7 +1530,14 @@
     "hindiExample": "इंटर्नशिप का अनुभव कैंपस प्लेसमेंट में मदद करता है।",
     "level": "A2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "इक-स्पिअर-री-अन्स",
+    "syllables": "Ex-pe-rience",
+    "englishDefinition": "Noun (A2, Work & Career): A common English term meaning \"अनुभव\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SPEER\" syllable (ik-SPEER-ee-uns) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-078",
@@ -1011,7 +1550,14 @@
     "hindiExample": "अपने करियर की प्रगति के लिए स्पष्ट साप्ताहिक लक्ष्य तय करें।",
     "level": "A2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "गोल",
+    "syllables": "Goal",
+    "englishDefinition": "Noun (A2, Work & Career): A common English term meaning \"लक्ष्य\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"GOHL\" syllable (GOHL) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-079",
@@ -1024,7 +1570,14 @@
     "hindiExample": "अपनी मासिक आय का एक छोटा हिस्सा नियमित रूप से बचाएं।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "इन-कम",
+    "syllables": "In-come",
+    "englishDefinition": "Noun (B1, Work & Career): A common English term meaning \"आय\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"IN\" syllable (IN-kum) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-080",
@@ -1037,7 +1590,14 @@
     "hindiExample": "सॉफ़्टवेयर उद्योग निरंतर सीखने को महत्व देता है।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "इन-ड-स्ट्री",
+    "syllables": "In-dus-try",
+    "englishDefinition": "Noun (B1, Work & Career): A common English term meaning \"उद्योग\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"IN\" syllable (IN-dus-tree) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-081",
@@ -1050,7 +1610,14 @@
     "hindiExample": "उसने दो महीने की ग्रीष्मकालीन इंटर्नशिप पूरी की।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "इन-टन-शिप",
+    "syllables": "In-tern-ship",
+    "englishDefinition": "Noun (B1, Work & Career): A common English term meaning \"इंटर्नशिप\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"IN\" syllable (IN-turn-ship) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-082",
@@ -1063,7 +1630,14 @@
     "hindiExample": "अच्छा नेतृत्व टीम में आत्मविश्वास जगाता है।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ली-डर-शिप",
+    "syllables": "Lea-der-ship",
+    "englishDefinition": "Noun (B1, Work & Career): A common English term meaning \"नेतृत्व\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"LEE\" syllable (LEE-der-ship) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-083",
@@ -1076,7 +1650,14 @@
     "hindiExample": "प्रोजेक्ट मैनेजर ने शुक्रवार की समय-सीमा साझा की।",
     "level": "A2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "मैन-इ-जर",
+    "syllables": "Ma-na-ger",
+    "englishDefinition": "Noun (A2, Work & Career): A common English term meaning \"प्रबंधक\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Notice the soft \"zh\" (/ʒ/) sound in the middle of \"Manager\", softer than a hard \"j\" or \"z\".",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-084",
@@ -1089,7 +1670,14 @@
     "hindiExample": "हमारी सुबह की मीटिंग दस मिनट चलती है।",
     "level": "A2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "मी-टिंग",
+    "syllables": "Mee-ting",
+    "englishDefinition": "Noun (A2, Work & Career): A common English term meaning \"बैठक\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"MEE\" syllable (MEE-ting) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-085",
@@ -1102,7 +1690,14 @@
     "hindiExample": "पहली स्लाइड पर मुख्य उद्देश्य लिखें।",
     "level": "B2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "अब-जेक-टिव",
+    "syllables": "Ob-jec-tive",
+    "englishDefinition": "Noun (B2, Work & Career): A common English term meaning \"उद्देश्य\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Notice the soft \"zh\" (/ʒ/) sound in the middle of \"Objective\", softer than a hard \"j\" or \"z\".",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-086",
@@ -1115,7 +1710,14 @@
     "hindiExample": "ऑफिस मेट्रो से दस मिनट की पैदल दूरी पर है।",
     "level": "A2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ऑफ़-इस",
+    "syllables": "Of-fice",
+    "englishDefinition": "Noun (A2, Work & Career): A common English term meaning \"कार्यालय\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"OF\" syllable (OF-is) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-087",
@@ -1128,7 +1730,14 @@
     "hindiExample": "हर चुनौती सीखने का एक अवसर लाती है।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ऑप-अर-ट्यू-न-टी",
+    "syllables": "Op-por-tu-nity",
+    "englishDefinition": "Noun (B1, Work & Career): A common English term meaning \"अवसर\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"TYOO\" syllable (op-er-TYOO-nih-tee) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-088",
@@ -1141,7 +1750,14 @@
     "hindiExample": "सामान्य सप्ताहों में कर्मचारी शायद ही ओवरटाइम करते हैं।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "ओ-वर-टाइम",
+    "syllables": "Over-time",
+    "englishDefinition": "Noun (B1, Work & Career): A common English term meaning \"अतिरिक्त समय का काम\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-089",
@@ -1154,7 +1770,14 @@
     "hindiExample": "नियमित फीडबैक कार्य प्रदर्शन सुधारने में मदद करता है।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "पर-फ़ॉर-मन्स",
+    "syllables": "Per-for-mance",
+    "englishDefinition": "Noun (B1, Work & Career): A common English term meaning \"प्रदर्शन\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"FOR\" syllable (per-FOR-muns) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-090",
@@ -1167,7 +1790,14 @@
     "hindiExample": "शिक्षण एक अत्यंत सम्मानित पेशा है।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "प्र-फ़ेश-अन",
+    "syllables": "Pro-fes-sion",
+    "englishDefinition": "Noun (B1, Work & Career): A common English term meaning \"पेशा\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"FESH\" syllable (pruh-FESH-un) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-091",
@@ -1180,7 +1810,14 @@
     "hindiExample": "प्रेरित रहने के लिए अपनी दैनिक प्रगति ट्रैक करें।",
     "level": "A2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "प्रो-ग्रेस",
+    "syllables": "Prog-ress",
+    "englishDefinition": "Noun (A2, Work & Career): A common English term meaning \"प्रगति\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"PROG\" syllable (PROG-res) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-092",
@@ -1193,7 +1830,14 @@
     "hindiExample": "हमारी टीम ने क्लाइंट प्रोजेक्ट समय से पहले पूरा किया।",
     "level": "A2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "प्रॉज-एक्ट",
+    "syllables": "Pro-ject",
+    "englishDefinition": "Noun (A2, Work & Career): A common English term meaning \"परियोजना\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Notice the soft \"zh\" (/ʒ/) sound in the middle of \"Project\", softer than a hard \"j\" or \"z\".",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-093",
@@ -1206,7 +1850,14 @@
     "hindiExample": "हर महीने के अंतिम दिन वेतन खाते में आता है।",
     "level": "A2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सैल-अर-ई",
+    "syllables": "Sa-lary",
+    "englishDefinition": "Noun (A2, Work & Career): A common English term meaning \"वेतन\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SAL\" syllable (SAL-uh-ree) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-094",
@@ -1219,7 +1870,14 @@
     "hindiExample": "काम और आराम के लिए एक व्यावहारिक दैनिक समय-सारणी का पालन करें।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "शेड-यूल",
+    "syllables": "Sche-dule",
+    "englishDefinition": "Noun (B1, Work & Career): A common English term meaning \"समय-सारणी\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"sc\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-095",
@@ -1232,7 +1890,14 @@
     "hindiExample": "सहायक कर्मचारियों ने समस्या को जल्दी हल कर दिया।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्टाफ़",
+    "syllables": "Staff",
+    "englishDefinition": "Noun (B1, Work & Career): A common English term meaning \"कर्मचारी वर्ग\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Avoid adding an extra \"इ\" vowel before \"st\" (e.g., avoid \"is-...\"); start cleanly on the \"s\" consonant.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-096",
@@ -1245,7 +1910,14 @@
     "hindiExample": "लॉन्च करने से पहले हमें एक स्पष्ट रणनीति की ज़रूरत है।",
     "level": "B2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "स्ट्रैट-अ-जी",
+    "syllables": "St-ra-tegy",
+    "englishDefinition": "Noun (B2, Work & Career): A common English term meaning \"रणनीति\".",
+    "difficulty": "Advanced",
+    "pronunciationTip": "Notice the soft \"zh\" (/ʒ/) sound in the middle of \"Strategy\", softer than a hard \"j\" or \"z\".",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": true
   },
   {
     "id": "day003-097",
@@ -1258,7 +1930,14 @@
     "hindiExample": "छोटी दैनिक आदतें दीर्घकालिक सफलता की ओर ले जाती हैं।",
     "level": "A2",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "सक-सेस",
+    "syllables": "Suc-cess",
+    "englishDefinition": "Noun (A2, Work & Career): A common English term meaning \"सफलता\".",
+    "difficulty": "Beginner",
+    "pronunciationTip": "Keep primary stress on the \"SES\" syllable (suk-SES) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-098",
@@ -1271,7 +1950,14 @@
     "hindiExample": "हमने समय से पहले अपना मासिक बिक्री लक्ष्य पूरा कर लिया।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "टार-गिट",
+    "syllables": "Tar-get",
+    "englishDefinition": "Noun (B1, Work & Career): A common English term meaning \"लक्ष्य\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"TAR\" syllable (TAR-git) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-099",
@@ -1284,7 +1970,14 @@
     "hindiExample": "मज़बूत टीमवर्क कठिन समय-सीमा को आसान बना देता है।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "टीम-वक",
+    "syllables": "Team-work",
+    "englishDefinition": "Noun (B1, Work & Career): A common English term meaning \"टीमवर्क\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Keep primary stress on the \"TEEM\" syllable (TEEM-wurk) and keep unstressed syllables light.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   },
   {
     "id": "day003-100",
@@ -1297,6 +1990,13 @@
     "hindiExample": "सम्मानजनक कार्यस्थल मनोबल ऊँचा रखता है।",
     "level": "B1",
     "category": "Work & Career",
-    "dateAdded": "2026-12-11"
+    "dateAdded": "2026-12-11",
+    "hindiPronunciation": "वक-प्लेस",
+    "syllables": "Work-place",
+    "englishDefinition": "Noun (B1, Work & Career): A common English term meaning \"कार्यस्थल\".",
+    "difficulty": "Intermediate",
+    "pronunciationTip": "Distinguish /v/ (upper teeth touch lower lip) from /w/ (rounded lips without teeth touching) — Hindi speakers often merge both into व.",
+    "usageContext": "Meetings, interviews, teamwork, and office communication",
+    "isPronunciationChallenge": false
   }
 ]

@@ -279,6 +279,16 @@ export function buildJourneyDays(
   return dailyCollections.map((col, idx) => {
     const total = col.words.length;
     const learned = col.words.filter((w) => learnedSet.has(w.id)).length;
+    const pronChallengeWords = col.words.filter(
+      (w) => w.isPronunciationChallenge === true
+    );
+    const pronTargetWords =
+      pronChallengeWords.length > 0 ? pronChallengeWords : col.words.slice(0, 30);
+    const pronChallengeTotal = pronTargetWords.length;
+    const pronChallengeCompleted = pronTargetWords.filter((w) =>
+      pronunciationSet.has(w.id)
+    ).length;
+
     const pronunciationCompleted = col.words.filter((w) =>
       pronunciationSet.has(w.id)
     ).length;
@@ -291,7 +301,26 @@ export function buildJourneyDays(
         ? Math.round(scoredWords.reduce((a, b) => a + b, 0) / scoredWords.length)
         : null;
 
+    const lessons = Array.from({ length: 5 }, (_, lIdx) => {
+      const slice = col.words.slice(lIdx * 20, (lIdx + 1) * 20);
+      const lTotal = slice.length;
+      const lLearned = slice.filter((w) => learnedSet.has(w.id)).length;
+      const lDone = lTotal > 0 && lLearned >= lTotal;
+      return {
+        lessonNumber: lIdx + 1,
+        rangeLabel: `Words ${lIdx * 20 + 1}–${Math.min((lIdx + 1) * 20, total)}`,
+        total: lTotal,
+        learned: lLearned,
+        pct: lTotal > 0 ? Math.round((lLearned / lTotal) * 100) : 0,
+        status: lDone ? 'completed' : lLearned > 0 ? 'in_progress' : 'available',
+      };
+    });
+
     const isCompleted = total > 0 && learned >= total;
+    const isPerfect =
+      isCompleted &&
+      pronChallengeTotal > 0 &&
+      pronChallengeCompleted >= pronChallengeTotal;
     const pct = total > 0 ? Math.round((learned / total) * 100) : 0;
 
     const prevCompleted =
@@ -301,13 +330,17 @@ export function buildJourneyDays(
           dailyCollections[idx - 1].words.length);
 
     let status = 'available';
-    if (isCompleted) {
+    if (isPerfect) {
+      status = 'perfect';
+    } else if (isCompleted) {
       status = 'completed';
     } else if (sequentialUnlock && !prevCompleted) {
       status = 'locked';
     } else if (!foundCurrent) {
       status = 'current';
       foundCurrent = true;
+    } else if (learned > 0) {
+      status = 'in_progress';
     }
 
     const levelsPresent = [...new Set(col.words.map((w) => w.level))].sort();
@@ -320,6 +353,9 @@ export function buildJourneyDays(
       total,
       learned,
       pronunciationCompleted,
+      pronChallengeTotal,
+      pronChallengeCompleted,
+      lessons,
       speakingAvg,
       speakingAttempts: scoredWords.length,
       pct,

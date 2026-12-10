@@ -1,7 +1,8 @@
 import { Link } from 'react-router-dom';
-import { ArrowLeft, BookOpen, Mic, Play } from 'lucide-react';
+import { ArrowLeft, BookOpen, Mic, Play, Sparkles } from 'lucide-react';
 import SetuMascot from './SetuMascot';
 import CircularGoalRing from './CircularGoalRing';
+import LessonNode from './LessonNode';
 
 function MiniRing({ pct, colorClass = 'text-emerald-500' }) {
   const r = 20;
@@ -45,19 +46,24 @@ export default function DayOverview({
   dailyTarget,
   onStartMeaning,
   onStartPronunciation,
+  onStartLesson,
 }) {
   const {
     day,
     title,
     total,
     learned,
-    pronunciationCompleted,
+    pronChallengeTotal = 30,
+    pronChallengeCompleted = 0,
+    lessons = [],
     speakingAvg,
     pct,
   } = dayMeta;
 
   const pronPct =
-    total > 0 ? Math.round((pronunciationCompleted / total) * 100) : 0;
+    pronChallengeTotal > 0
+      ? Math.round((pronChallengeCompleted / pronChallengeTotal) * 100)
+      : 0;
 
   return (
     <div className="mx-auto max-w-2xl space-y-6">
@@ -124,7 +130,7 @@ export default function DayOverview({
           </button>
         </div>
 
-        {/* MODE B — PRONUNCIATION PRACTICE */}
+        {/* MODE B — 30-WORD PRONUNCIATION CHALLENGE */}
         <div className="card-elevated card-hover-lift flex flex-col justify-between rounded-3xl border border-teal-200/80 bg-white p-6 dark:border-teal-500/25 dark:bg-slate-900">
           <div>
             <div className="flex items-start justify-between gap-3">
@@ -135,13 +141,13 @@ export default function DayOverview({
             </div>
 
             <p className="mt-4 text-[11px] font-extrabold uppercase tracking-wider text-teal-600 dark:text-teal-400">
-              Mode B
+              Mode B • 30 Difficult Words
             </p>
             <h2 className="mt-0.5 text-xl font-extrabold text-slate-900 dark:text-white">
-              Pronunciation Practice
+              Pronunciation Challenge
             </h2>
             <p className="tabular-nums mt-1.5 text-xs font-semibold text-slate-500 dark:text-slate-400">
-              {pronunciationCompleted} / {total} words •{' '}
+              {pronChallengeCompleted} / {pronChallengeTotal} words •{' '}
               {speakingAvg !== null ? `${speakingAvg}% match avg` : 'Not attempted'}
             </p>
           </div>
@@ -152,10 +158,40 @@ export default function DayOverview({
             className="btn-tactile mt-6 flex min-h-[48px] w-full items-center justify-center gap-2 rounded-2xl border-b-4 border-teal-700 bg-teal-600 px-4 py-3 text-sm font-extrabold text-white hover:bg-teal-500"
           >
             <Mic className="h-4 w-4" />
-            <span>{pronunciationCompleted > 0 ? 'Continue' : 'Start'}</span>
+            <span>{pronChallengeCompleted > 0 ? 'Continue' : 'Start Challenge'}</span>
           </button>
         </div>
       </div>
+
+      {/* 5-Lesson Curved Daily Path (20 words per lesson) */}
+      {lessons.length > 0 && (
+        <section className="rounded-3xl border border-slate-200/80 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900 sm:p-6">
+          <div className="mb-4 flex items-center justify-between gap-2">
+            <div className="flex items-center gap-2">
+              <Sparkles className="h-4 w-4 text-emerald-500" />
+              <h2 className="text-sm font-extrabold uppercase tracking-wider text-slate-800 dark:text-slate-100">
+                5 Daily Lessons • 20 Words Each
+              </h2>
+            </div>
+            <span className="tabular-nums text-xs font-bold text-emerald-600 dark:text-emerald-400">
+              {lessons.filter((l) => l.status === 'completed').length}/5 Done
+            </span>
+          </div>
+
+          <div className="relative space-y-3 overflow-hidden pr-8 sm:pr-10">
+            {lessons.map((lesson, idx) => (
+              <LessonNode
+                key={lesson.lessonNumber}
+                lesson={lesson}
+                index={idx}
+                onSelect={(lessonNum) =>
+                  onStartLesson ? onStartLesson(lessonNum) : onStartMeaning()
+                }
+              />
+            ))}
+          </div>
+        </section>
+      )}
     </div>
   );
 }

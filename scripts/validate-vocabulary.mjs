@@ -19,6 +19,12 @@ export const REQUIRED_FIELDS = [
   'level',
   'category',
   'dateAdded',
+  'hindiPronunciation',
+  'syllables',
+  'englishDefinition',
+  'difficulty',
+  'pronunciationTip',
+  'usageContext',
 ];
 
 export const VALID_LEVELS = new Set(['A1', 'A2', 'B1', 'B2', 'C1']);
@@ -119,7 +125,9 @@ export function validateVocabularyDirectory(
   const cefrCounts = {};
   const categoryCounts = {};
   const wordsPerDay = [];
+  const pronunciationPerDay = [];
   let totalWords = 0;
+  let totalPronunciation = 0;
   let duplicateCount = 0;
 
   for (const file of files) {
@@ -142,6 +150,18 @@ export function validateVocabularyDirectory(
     if (parsed.length !== 100) {
       errors.push(
         `${file}: Expected exactly 100 words per daily collection, found ${parsed.length}.`
+      );
+    }
+
+    const dayPronCount = parsed.filter(
+      (item) => item && item.isPronunciationChallenge === true
+    ).length;
+    pronunciationPerDay.push({ file, count: dayPronCount });
+    totalPronunciation += dayPronCount;
+
+    if (dayPronCount !== 30) {
+      errors.push(
+        `${file}: Expected exactly 30 pronunciation challenge words, found ${dayPronCount}.`
       );
     }
 
@@ -240,6 +260,8 @@ export function validateVocabularyDirectory(
       totalWords,
       uniqueWords: seenWords.size,
       duplicateCount,
+      totalPronunciation,
+      pronunciationPerDay,
       cefrCounts,
       categoryCounts,
       wordsPerDay,
@@ -256,7 +278,7 @@ if (isDirectRun) {
   const result = validateVocabularyDirectory(VOCAB_DIR, { require100Days });
 
   console.log(
-    `\nVocabulary Validation: ${result.stats.files} file(s), ${result.stats.totalWords} total word(s), ${result.stats.uniqueWords} unique word(s), ${result.stats.duplicateCount} duplicate(s).`
+    `\nVocabulary Validation: ${result.stats.files} file(s), ${result.stats.totalWords} total word(s), ${result.stats.uniqueWords} unique word(s), ${result.stats.duplicateCount} duplicate(s), ${result.stats.totalPronunciation} pronunciation entry/entries.`
   );
   console.log('CEFR Distribution:', result.stats.cefrCounts);
   console.log('Category Distribution:', result.stats.categoryCounts);
