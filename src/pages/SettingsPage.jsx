@@ -294,7 +294,7 @@ export default function SettingsPage() {
               <p className="text-[11px] text-slate-400">
                 {clerkConfigured
                   ? 'Manage your ShabdSetu account securely with Clerk. Your local progress stays intact.'
-                  : 'Add VITE_CLERK_PUBLISHABLE_KEY to .env to activate Clerk authentication.'}
+                  : 'Add VITE_CLERK_PUBLISHABLE_KEY to .env.local (or GitHub Actions variables) to activate Clerk login.'}
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-2">

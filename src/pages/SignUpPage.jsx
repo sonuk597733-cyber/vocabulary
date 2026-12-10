@@ -72,7 +72,7 @@ export default function SignUpPage() {
               Clerk Publishable Key Required
             </h2>
             <p className="mt-2 text-xs leading-relaxed text-slate-400">
-              Add <code className="rounded bg-slate-800 px-1.5 py-0.5 text-emerald-300">VITE_CLERK_PUBLISHABLE_KEY</code> to your <code className="rounded bg-slate-800 px-1.5 py-0.5 text-slate-200">.env</code> file from the Clerk Dashboard to enable sign-up.
+              Add <code className="rounded bg-slate-800 px-1.5 py-0.5 text-emerald-300">VITE_CLERK_PUBLISHABLE_KEY</code> to <code className="rounded bg-slate-800 px-1.5 py-0.5 text-slate-200">.env.local</code> locally (or as a GitHub Actions variable for deployment) to enable sign-up.
             </p>
             <Link
               to="/daily"

@@ -11,32 +11,42 @@ export const isClerkConfigured = Boolean(
 );
 
 export const clerkAppearance = {
+  cssLayerName: 'clerk',
   variables: {
     colorPrimary: '#10b981',
+    colorPrimaryForeground: '#ffffff',
+    colorNeutral: '#e2e8f0',
     colorBackground: '#0b1324',
-    colorInputBackground: '#111c33',
-    colorInputText: '#f8fafc',
-    colorText: '#f8fafc',
-    colorTextSecondary: '#94a3b8',
+    colorForeground: '#f8fafc',
+    colorMuted: '#111c33',
+    colorMutedForeground: '#94a3b8',
+    colorInput: '#111c33',
+    colorInputForeground: '#f8fafc',
+    colorBorder: 'rgba(148, 163, 184, 0.22)',
+    colorRing: 'rgba(16, 185, 129, 0.35)',
     colorDanger: '#fb7185',
-    borderRadius: '0.9rem',
+    borderRadius: '0.85rem',
     fontFamily: 'inherit',
   },
   elements: {
     rootBox: 'w-full flex justify-center',
-    card: 'w-full max-w-md bg-[#0B1324] border border-slate-800/90 shadow-2xl shadow-black/50 rounded-3xl',
+    cardBox:
+      'w-full max-w-md border border-slate-800/90 shadow-2xl shadow-black/50 rounded-3xl overflow-hidden bg-[#0B1324]',
+    card: 'w-full bg-[#0B1324] shadow-none',
     headerTitle: 'text-white font-extrabold tracking-tight',
     headerSubtitle: 'text-slate-400',
     socialButtonsBlockButton:
-      'bg-slate-900 border border-slate-700/80 text-white hover:bg-slate-800 transition rounded-xl min-h-[44px]',
-    socialButtonsBlockButtonText: 'text-slate-100 font-semibold',
+      'bg-[#162033] border border-slate-700/80 text-white hover:bg-slate-800 transition rounded-xl min-h-[44px]',
+    socialButtonsBlockButtonText: 'text-white font-semibold',
     dividerLine: 'bg-slate-800',
-    dividerText: 'text-slate-500 text-xs font-semibold uppercase',
-    formFieldLabel: 'text-slate-300 text-xs font-bold',
+    dividerText: 'text-slate-400 text-xs font-semibold uppercase',
+    formFieldLabel: 'text-slate-200 text-xs font-bold',
     formFieldInput:
-      'bg-[#111C33] border border-slate-700/80 text-white rounded-xl focus:border-emerald-500 focus:ring-emerald-500/30 min-h-[44px]',
+      'bg-[#111C33] border border-slate-700/80 text-white placeholder:text-slate-500 rounded-xl focus:border-emerald-500 focus:ring-emerald-500/30 min-h-[44px]',
+    formFieldInputShowPasswordButton: 'text-slate-300 hover:text-white',
     formButtonPrimary:
       'bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl min-h-[44px] shadow-lg shadow-emerald-600/25 transition',
+    footer: 'bg-[#081020] border-t border-slate-800/80',
     footerActionText: 'text-slate-400',
     footerActionLink: 'text-emerald-400 hover:text-emerald-300 font-bold',
     identityPreviewText: 'text-slate-200',
