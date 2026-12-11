@@ -21,6 +21,7 @@ import { useVocab } from '../context/VocabContext';
 import { useSpeech } from '../hooks/useSpeech';
 import { computeSpeechMatchScore } from '../utils/speechMatch';
 import { getTodayDateString } from '../utils/vocabularyUtils';
+import { generateNextTongueTwister } from '../utils/generators/tongueTwisterGenerator';
 
 const CHALLENGE_MODES = [
   { id: 'accuracy', label: 'Accuracy', desc: 'Slow & clear' },
@@ -34,7 +35,9 @@ const CHALLENGE_MODES = [
 
 export default function TongueTwisterPage() {
   const { settings } = useVocab();
-  const { fluency, recordTongueTwister } = useFluency();
+  const { fluency, recordTongueTwister, getSkillState, recordUnlimitedSkillAttempt } = useFluency();
+  const ttSkillState = getSkillState('tongueTwister');
+  const [generatedItem, setGeneratedItem] = useState(null);
   const { supported: ttsSupported, isSpeaking, speak, stop } = useSpeech({
     voiceURI: settings.voiceURI,
     rate: settings.speechRate,
@@ -71,13 +74,14 @@ export default function TongueTwisterPage() {
   }, [mode, levelFilter, categoryFilter]);
 
   const activeItem = useMemo(() => {
+    if (generatedItem) return generatedItem;
     if (mode === 'daily') return getDailyTongueTwister(getTodayDateString());
     return (
       filteredList.find((t) => t.id === selectedId) ||
       filteredList[0] ||
       TONGUE_TWISTERS[0]
     );
-  }, [mode, filteredList, selectedId]);
+  }, [generatedItem, mode, filteredList, selectedId]);
 
   const ttStats = fluency.tongueTwisters;
   const bestScore = ttStats.bestScores?.[activeItem.id] ?? null;
@@ -86,6 +90,7 @@ export default function TongueTwisterPage() {
 
   const handleModeSwitch = (nextMode) => {
     setMode(nextMode);
+    setGeneratedItem(null);
     setTranscript('');
     setMatchScore(null);
     setElapsedMs(null);
@@ -96,9 +101,18 @@ export default function TongueTwisterPage() {
     else setSpeedRate(0.92);
 
     if (nextMode === 'random') {
-      const pool = filteredList.length > 0 ? filteredList : TONGUE_TWISTERS;
-      const pick = pool[Math.floor(Math.random() * pool.length)];
-      if (pick) setSelectedId(pick.id);
+      const nextGenerated = generateNextTongueTwister(ttSkillState);
+      if (nextGenerated) {
+        setGeneratedItem(nextGenerated);
+        recordUnlimitedSkillAttempt('tongueTwister', {
+          id: nextGenerated.id,
+          questionText: nextGenerated.text,
+          topic: nextGenerated.category,
+          difficulty: nextGenerated.level,
+          generatorType: nextGenerated.generatorType,
+          isCorrect: true,
+        });
+      }
     }
   };
 

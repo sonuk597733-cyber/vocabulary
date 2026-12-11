@@ -1,5 +1,11 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
 import { getTodayDateString } from '../utils/vocabularyUtils';
+import {
+  createInitialSkillState,
+  loadUnlimitedState,
+  recordUnlimitedAttempt,
+  saveUnlimitedState,
+} from '../utils/unlimitedEngine';
 
 const FLUENCY_STORAGE_KEY = 'shabdsetu_fluency_v1';
 
@@ -86,6 +92,7 @@ const FluencyContext = createContext(null);
 
 export function FluencyProvider({ children }) {
   const [fluency, setFluency] = useState(loadFluency);
+  const [unlimitedState, setUnlimitedState] = useState(loadUnlimitedState);
 
   useEffect(() => {
     try {
@@ -94,6 +101,42 @@ export function FluencyProvider({ children }) {
       // Ignore quota errors
     }
   }, [fluency]);
+
+  useEffect(() => {
+    saveUnlimitedState(unlimitedState);
+  }, [unlimitedState]);
+
+  const getSkillState = useCallback(
+    (skill) => unlimitedState[skill] || createInitialSkillState(),
+    [unlimitedState]
+  );
+
+  const recordUnlimitedSkillAttempt = useCallback((skill, entry) => {
+    setUnlimitedState((prev) => ({
+      ...prev,
+      [skill]: recordUnlimitedAttempt(prev[skill] || createInitialSkillState(), entry),
+    }));
+  }, []);
+
+  const toggleSkillRevisionMode = useCallback((skill) => {
+    setUnlimitedState((prev) => {
+      const curr = prev[skill] || createInitialSkillState();
+      return {
+        ...prev,
+        [skill]: { ...curr, allowRevisionRepeat: !curr.allowRevisionRepeat },
+      };
+    });
+  }, []);
+
+  const setSkillDifficulty = useCallback((skill, difficulty) => {
+    setUnlimitedState((prev) => {
+      const curr = prev[skill] || createInitialSkillState();
+      return {
+        ...prev,
+        [skill]: { ...curr, difficulty },
+      };
+    });
+  }, []);
 
   const markRoutineDone = useCallback((skillId) => {
     const today = getTodayDateString();
@@ -337,7 +380,12 @@ export function FluencyProvider({ children }) {
   const value = useMemo(
     () => ({
       fluency,
+      unlimitedState,
       todayRoutineIds,
+      getSkillState,
+      recordUnlimitedSkillAttempt,
+      toggleSkillRevisionMode,
+      setSkillDifficulty,
       recordTongueTwister,
       recordPronunciationMaster,
       recordSpeaking,
@@ -351,7 +399,12 @@ export function FluencyProvider({ children }) {
     }),
     [
       fluency,
+      unlimitedState,
       todayRoutineIds,
+      getSkillState,
+      recordUnlimitedSkillAttempt,
+      toggleSkillRevisionMode,
+      setSkillDifficulty,
       recordTongueTwister,
       recordPronunciationMaster,
       recordSpeaking,

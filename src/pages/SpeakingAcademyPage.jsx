@@ -18,11 +18,12 @@ import {
   ENCOURAGING_REACTIONS,
   POSITIVE_REACTIONS,
   TEACHER_GREETINGS,
-  TEACHER_GUIDED_LESSONS,
 } from '../data/fluency/teacherLessonsData';
 import { useFluency } from '../context/FluencyContext';
 import { useTeacherSpeech } from '../hooks/useTeacherSpeech';
 import { computeSpeechMatchScore } from '../utils/speechMatch';
+import { generateNextSpeakingExercise } from '../utils/generators/speakingGenerator';
+import { DIFFICULTY_TIERS } from '../utils/unlimitedEngine';
 import AlexTeacher from '../components/speaking/AlexTeacher';
 
 const TEACHER_SETTINGS_KEY = 'shabdsetu_teacher_settings_v1';
@@ -47,14 +48,25 @@ function loadTeacherSettings() {
 }
 
 export default function SpeakingAcademyPage() {
-  const { fluency, recordSpeaking } = useFluency();
+  const {
+    fluency,
+    recordSpeaking,
+    getSkillState,
+    recordUnlimitedSkillAttempt,
+    toggleSkillRevisionMode,
+    setSkillDifficulty,
+  } = useFluency();
 
+  const speakingSkill = getSkillState('speaking');
   const [tab, setTab] = useState('alex'); // 'alex' | 'studio'
   const [teacherSettings, setTeacherSettings] = useState(loadTeacherSettings);
   const [showSettings, setShowSettings] = useState(false);
 
-  // Teacher Alex guided state
+  // Teacher Alex unlimited guided state
   const [lessonIdx, setLessonIdx] = useState(0);
+  const [activeLesson, setActiveLesson] = useState(() =>
+    generateNextSpeakingExercise(getSkillState('speaking'))
+  );
   const [alexState, setAlexState] = useState('idle'); // idle | talking | listening | thinking | happy | correcting | celebrating
   const [alexSpeechText, setAlexSpeechText] = useState('');
   const [learnerInput, setLearnerInput] = useState('');
@@ -109,7 +121,6 @@ export default function SpeakingAcademyPage() {
     (window.SpeechRecognition || window.webkitSpeechRecognition);
   const recognitionSupported = Boolean(SpeechRecognition);
 
-  const activeLesson = TEACHER_GUIDED_LESSONS[lessonIdx];
   const topic = SPEAKING_TOPICS.find((t) => t.id === selectedId) || SPEAKING_TOPICS[0];
 
   const updateTeacherSetting = (patch) => {
@@ -217,6 +228,14 @@ export default function SpeakingAcademyPage() {
       setAlexSpeechText(reaction);
       setAlexState('celebrating');
       recordSpeaking(activeLesson.id, 12);
+      recordUnlimitedSkillAttempt('speaking', {
+        id: activeLesson.id,
+        questionText: activeLesson.questionText,
+        topic: activeLesson.topic,
+        difficulty: activeLesson.difficulty,
+        generatorType: activeLesson.generatorType,
+        isCorrect: true,
+      });
 
       if (teacherSettings.soundEnabled && ttsSupported) {
         setAlexState('talking');
@@ -230,6 +249,14 @@ export default function SpeakingAcademyPage() {
       setAlexSpeechText(`${reaction} ${activeLesson.explanationHindi}`);
       setAlexState('correcting');
       recordSpeaking(activeLesson.id, 8);
+      recordUnlimitedSkillAttempt('speaking', {
+        id: activeLesson.id,
+        questionText: activeLesson.questionText,
+        topic: activeLesson.topic,
+        difficulty: activeLesson.difficulty,
+        generatorType: activeLesson.generatorType,
+        isCorrect: false,
+      });
 
       if (teacherSettings.soundEnabled && ttsSupported) {
         setAlexState('talking');
@@ -534,12 +561,36 @@ export default function SpeakingAcademyPage() {
         <section className="space-y-5 rounded-3xl border border-slate-200/80 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-6">
           {/* Exercise Progress & Topic */}
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="rounded-full bg-emerald-50 px-3 py-1 text-[11px] font-extrabold text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300">
-              {activeLesson.topic} • {activeLesson.level}
-            </span>
-            <span className="tabular-nums text-xs font-extrabold text-slate-500">
-              Exercise {lessonIdx + 1} / {TEACHER_GUIDED_LESSONS.length}
-            </span>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="rounded-full bg-emerald-50 px-3 py-1 text-[11px] font-extrabold text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300">
+                {activeLesson.topic} • {activeLesson.difficulty}
+              </span>
+              <span className="tabular-nums text-xs font-extrabold text-slate-500">
+                Attempt #{speakingSkill.totalAttempted + 1} • Practice continues!
+              </span>
+            </div>
+
+            <div className="flex items-center gap-2">
+              <select
+                value={speakingSkill.difficulty}
+                onChange={(e) => setSkillDifficulty('speaking', e.target.value)}
+                aria-label="Speaking difficulty"
+                className="rounded-xl border border-slate-200 bg-white px-2.5 py-1 text-xs font-bold dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+              >
+                {DIFFICULTY_TIERS.map((d) => (
+                  <option key={d} value={d}>
+                    {d}
+                  </option>
+                ))}
+              </select>
+              <button
+                type="button"
+                onClick={() => toggleSkillRevisionMode('speaking')}
+                className="rounded-xl bg-slate-100 px-2.5 py-1 text-[11px] font-bold text-slate-700 dark:bg-slate-800 dark:text-slate-200"
+              >
+                {speakingSkill.allowRevisionRepeat ? 'Revision: ON' : 'No-Repeat: ON'}
+              </button>
+            </div>
           </div>
 
           {/* Center Character + Speech Bubble */}
@@ -700,9 +751,10 @@ export default function SpeakingAcademyPage() {
                 </button>
                 <button
                   type="button"
-                  onClick={() =>
-                    setLessonIdx((prev) => (prev + 1) % TEACHER_GUIDED_LESSONS.length)
-                  }
+                  onClick={() => {
+                    setActiveLesson(generateNextSpeakingExercise(getSkillState('speaking')));
+                    setLessonIdx((prev) => prev + 1);
+                  }}
                   className="rounded-xl bg-[#0B1324] px-4 py-1.5 text-xs font-extrabold text-white dark:bg-emerald-500 dark:text-slate-950"
                 >
                   Next Question →

@@ -12,9 +12,11 @@ import {
   XCircle,
 } from 'lucide-react';
 import { useVocab } from '../context/VocabContext';
+import { useFluency } from '../context/FluencyContext';
 import { useSpeech } from '../hooks/useSpeech';
 import { soundService } from '../services/soundService';
 import { QUIZ_MODES, generateQuizQuestions } from '../utils/vocabularyUtils';
+import { generateNextVocabExercise } from '../utils/generators/vocabExerciseGenerator';
 
 const OPTION_KEYS = ['A', 'B', 'C', 'D'];
 
@@ -31,6 +33,9 @@ export default function PracticeQuizPage() {
     recordMistakes,
     clearMistake,
   } = useVocab();
+  const { getSkillState, recordUnlimitedSkillAttempt } = useFluency();
+  const vocabSkill = getSkillState('vocabulary');
+  const [unlimitedQ, setUnlimitedQ] = useState(null);
   const { supported, speak } = useSpeech({
     voiceURI: settings.voiceURI,
     rate: settings.speechRate,
@@ -54,6 +59,119 @@ export default function PracticeQuizPage() {
     if (poolType === 'mistakes') return allWords.filter((w) => mistakeSet.has(w.id));
     return allWords;
   }, [poolType, allWords, todayWords, learnedSet, favoriteSet, mistakeSet]);
+
+  const startUnlimitedPractice = () => {
+    const first = generateNextVocabExercise(pool, getSkillState('vocabulary'));
+    if (!first) return;
+    setUnlimitedQ(first);
+    setSelectedOption(null);
+    setCombo(0);
+    setQuizState('unlimited');
+  };
+
+  if (quizState === 'unlimited' && unlimitedQ) {
+    const isAnswered = selectedOption !== null;
+    const isCorrect = selectedOption === unlimitedQ.answer;
+    return (
+      <div className="mx-auto max-w-2xl space-y-5">
+        <div className="flex items-center justify-between gap-2">
+          <div>
+            <span className="text-xs font-extrabold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
+              Unlimited Practice • {unlimitedQ.difficulty}
+            </span>
+            <p className="text-xs font-semibold text-slate-500">
+              Attempt #{vocabSkill.totalAttempted + 1} • Practice continues — Keep learning!
+            </p>
+          </div>
+          <button
+            type="button"
+            onClick={() => setQuizState('setup')}
+            className="rounded-xl border border-slate-200 px-3 py-1.5 text-xs font-bold text-slate-600 dark:border-slate-700 dark:text-slate-300"
+          >
+            Exit
+          </button>
+        </div>
+
+        <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <div className="flex items-start justify-between gap-3">
+            <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
+              {unlimitedQ.questionText}
+            </h2>
+            {supported && (
+              <button
+                type="button"
+                onClick={() => speak(unlimitedQ.wordObj.word, 'word')}
+                aria-label="Listen"
+                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-50 text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300"
+              >
+                <Volume2 className="h-4 w-4" />
+              </button>
+            )}
+          </div>
+
+          <div className="mt-4 space-y-2.5">
+            {unlimitedQ.options.map((opt, idx) => (
+              <button
+                key={`${unlimitedQ.id}-${idx}`}
+                type="button"
+                disabled={isAnswered}
+                onClick={() => {
+                  setSelectedOption(opt);
+                  const ok = opt === unlimitedQ.answer;
+                  if (ok) {
+                    soundService.playCorrect(settings.soundEffects !== false);
+                    setCombo((c) => c + 1);
+                  } else {
+                    soundService.playIncorrect(settings.soundEffects !== false);
+                    setCombo(0);
+                    recordMistakes([unlimitedQ.wordObj.id]);
+                  }
+                  recordUnlimitedSkillAttempt('vocabulary', {
+                    id: unlimitedQ.id,
+                    questionText: unlimitedQ.questionText,
+                    topic: unlimitedQ.topic,
+                    difficulty: unlimitedQ.difficulty,
+                    generatorType: unlimitedQ.generatorType,
+                    isCorrect: ok,
+                  });
+                }}
+                className={`flex min-h-[50px] w-full items-center justify-between rounded-2xl border px-4 py-3 text-left text-sm font-bold transition ${
+                  isAnswered && opt === unlimitedQ.answer
+                    ? 'border-emerald-500 bg-emerald-50 text-emerald-900 dark:bg-emerald-500/20 dark:text-emerald-200'
+                    : isAnswered && opt === selectedOption
+                    ? 'border-rose-500 bg-rose-50 text-rose-900 dark:bg-rose-500/20 dark:text-rose-200'
+                    : 'border-slate-200 bg-white text-slate-800 hover:border-emerald-400 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100'
+                }`}
+              >
+                <span>{opt}</span>
+              </button>
+            ))}
+          </div>
+
+          {isAnswered && (
+            <div className="animate-pop-in mt-4 space-y-3 rounded-2xl bg-slate-50 p-4 dark:bg-slate-800/70">
+              <p className={`text-sm font-extrabold ${isCorrect ? 'text-emerald-600' : 'text-rose-600'}`}>
+                {isCorrect ? 'Excellent!' : `Correct answer: ${unlimitedQ.answer}`}
+              </p>
+              <p className="text-xs text-slate-600 dark:text-slate-300">
+                {unlimitedQ.explanationHindi}
+              </p>
+              <button
+                type="button"
+                onClick={() => {
+                  setSelectedOption(null);
+                  setUnlimitedQ(generateNextVocabExercise(pool, getSkillState('vocabulary')));
+                }}
+                className="btn-tactile rounded-xl bg-emerald-600 px-5 py-2.5 text-xs font-extrabold text-white"
+              >
+                Next Question →
+              </button>
+            </div>
+          )}
+        </div>
+      </div>
+    );
+  }
 
   const startQuiz = () => {
     const generated = generateQuizQuestions(pool, selectedMode, questionCount);
@@ -428,7 +546,7 @@ export default function PracticeQuizPage() {
           </div>
         </div>
 
-        <div className="flex items-center gap-3">
+        <div className="flex flex-wrap items-center gap-3">
           {pool.length < 4 && (
             <span className="text-xs font-semibold text-amber-600 dark:text-amber-400">
               Need at least 4 words in this pool.
@@ -442,6 +560,15 @@ export default function PracticeQuizPage() {
           >
             <Play className="h-4 w-4 fill-current" />
             <span>Start Quiz</span>
+          </button>
+
+          <button
+            type="button"
+            disabled={pool.length < 4}
+            onClick={startUnlimitedPractice}
+            className="btn-tactile inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-2xl border-b-4 border-slate-900 bg-[#0B1324] px-5 py-3 text-sm font-extrabold text-white shadow-sm transition hover:bg-slate-800 disabled:cursor-not-allowed disabled:opacity-40 sm:w-auto dark:border-emerald-700 dark:bg-emerald-500 dark:text-slate-950"
+          >
+            <span>Continuous Unlimited Mode</span>
           </button>
         </div>
       </div>

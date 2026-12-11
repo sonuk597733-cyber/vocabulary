@@ -1,6 +1,10 @@
 import { useState } from 'react';
 import { MessageSquare, Mic, Send, Volume2 } from 'lucide-react';
 import { CONVERSATION_SCENARIOS } from '../data/fluency/speakingConversationData';
+import {
+  CONVERSATION_CONTEXTS,
+  generateNextConversationTurn,
+} from '../utils/generators/conversationGenerator';
 import { useFluency } from '../context/FluencyContext';
 import { useVocab } from '../context/VocabContext';
 import { useSpeech } from '../hooks/useSpeech';
@@ -21,8 +25,25 @@ export default function ConversationPage() {
 
   const scenario =
     CONVERSATION_SCENARIOS.find((s) => s.id === scenarioId) || CONVERSATION_SCENARIOS[0];
-  const currentTurn = scenario.turns[turnIdx];
-  const isFinished = turnIdx >= scenario.turns.length;
+  const lastUserMsg = [...messages].reverse().find((m) => m.role === 'user')?.text || '';
+  const dynamicContext =
+    CONVERSATION_CONTEXTS[turnIdx % CONVERSATION_CONTEXTS.length] || 'Friends';
+  const currentTurn =
+    scenario.turns[turnIdx] ||
+    (() => {
+      const gen = generateNextConversationTurn({
+        context: dynamicContext,
+        turnNumber: turnIdx,
+        lastUserReply: lastUserMsg,
+      });
+      return {
+        partner: gen.partnerText,
+        hindi: gen.hindi,
+        hints: [gen.suggestedReply],
+        naturalUpgrade: gen.naturalUpgrade,
+      };
+    })();
+  const isFinished = false; // Continuous conversation never hits a hard stop
 
   const SpeechRecognition =
     typeof window !== 'undefined' &&
