@@ -119,6 +119,16 @@ fbState.allowRevisionRepeat = true;
 const rev = selectUniqueWithFallback({ skillState: fbState, generators: [tinyGen] });
 assert.equal(rev.isFallback, false, 'Revision mode allows repeating completed questions');
 
+// ID-based repeat prevention even when display text differs
+let idState = createInitialSkillState('Beginner');
+idState = recordUnlimitedAttempt(idState, { id: 'same-id', questionText: 'Old prompt text', isCorrect: true });
+const idGen = ({ attempt }) =>
+  attempt === 0
+    ? { id: 'same-id', questionText: 'Different display text', topic: 'Test' }
+    : { id: 'fresh-id', questionText: 'Brand new prompt', topic: 'Test' };
+const pickedById = selectUniqueWithFallback({ skillState: idState, generators: [idGen] });
+assert.equal(pickedById.id, 'fresh-id', 'Repeat questions OFF must skip IDs already in history');
+
 // Vocabulary unlimited generator (150+ generations from Day 1 words)
 let vocState = createInitialSkillState('Beginner');
 const vocSeen = new Set();
