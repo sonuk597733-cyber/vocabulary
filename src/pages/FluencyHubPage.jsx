@@ -1,14 +1,17 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
+  AudioLines,
   BookOpen,
-  CheckCircle2,
-  Compass,
+  ChartNoAxesCombined,
+  Check,
+  ChevronRight,
+  Clock,
   Flame,
   GraduationCap,
-  Headphones,
-  MessageSquare,
-  Mic,
+  Languages,
+  MessageCircle,
+  Mic2,
   Settings2,
   Sparkles,
   Volume2,
@@ -31,248 +34,506 @@ import {
 import { GRAMMAR_TOPICS } from '../data/fluency/grammarData';
 
 export default function FluencyHubPage() {
-  const { stats } = useVocab();
-  const { fluency, todayRoutineIds, toggleRoutineSkill, toggleTodayRoutineDone } =
-    useFluency();
+  const { stats, gamification } = useVocab();
+  const {
+    fluency,
+    todayRoutineIds,
+    toggleRoutineSkill,
+    toggleTodayRoutineDone,
+    getSkillState,
+  } = useFluency();
   const [configuring, setConfiguring] = useState(false);
 
-  const skillMetrics = useMemo(() => {
-    const vocabPct = Math.min(
-      100,
-      Math.round((stats.totalLearned / Math.max(1, stats.totalWords)) * 100)
-    );
-    const pronPct = Math.min(
-      100,
-      Math.round(
-        (fluency.pronunciationMaster.masteredIds.length / MINIMAL_PAIRS.length) * 100
-      )
-    );
-    const ttPct = Math.min(
-      100,
-      Math.round((fluency.tongueTwisters.completedIds.length / TONGUE_TWISTERS.length) * 100)
-    );
-    const speakingPct = Math.min(
-      100,
-      Math.round((fluency.speaking.completedIds.length / SPEAKING_TOPICS.length) * 100)
-    );
-    const convPct = Math.min(
-      100,
-      Math.round(
-        (fluency.conversation.completedIds.length / CONVERSATION_SCENARIOS.length) * 100
-      )
-    );
-    const listenPct = Math.min(
-      100,
-      Math.round((fluency.listening.completedIds.length / LISTENING_EXERCISES.length) * 100)
-    );
-    const readPct = Math.min(
-      100,
-      Math.round((fluency.reading.completedIds.length / READING_PASSAGES.length) * 100)
-    );
-    const grammarPct = Math.min(
-      100,
-      Math.round((fluency.grammar.completedIds.length / GRAMMAR_TOPICS.length) * 100)
-    );
+  const speakingSkill = getSkillState('speaking');
+  const practiceMinutes = Math.round((fluency.speaking?.totalSeconds || 0) / 60);
+  const completedSessions =
+    (fluency.speaking?.completedIds?.length || 0) +
+    (fluency.conversation?.completedIds?.length || 0);
 
-    const list = [
-      { id: 'vocab', label: 'Vocabulary', pct: vocabPct, to: '/daily', icon: Compass, detail: `${stats.totalLearned}/${stats.totalWords} words` },
-      { id: 'pronunciation', label: 'Pronunciation Master', pct: pronPct, to: '/pronunciation', icon: Volume2, detail: `${fluency.pronunciationMaster.masteredIds.length} sounds/pairs` },
-      { id: 'tongueTwister', label: 'Tongue Twisters', pct: ttPct, to: '/tongue-twisters', icon: Flame, detail: `${fluency.tongueTwisters.completedIds.length}/${TONGUE_TWISTERS.length} mastered` },
-      { id: 'speaking', label: 'Speaking Academy', pct: speakingPct, to: '/speaking', icon: Mic, detail: `${fluency.speaking.completedIds.length}/${SPEAKING_TOPICS.length} topics` },
-      { id: 'conversation', label: 'Conversation', pct: convPct, to: '/conversation', icon: MessageSquare, detail: `${fluency.conversation.completedIds.length}/${CONVERSATION_SCENARIOS.length} dialogues` },
-      { id: 'listening', label: 'Listening', pct: listenPct, to: '/listening', icon: Headphones, detail: `${fluency.listening.completedIds.length}/${LISTENING_EXERCISES.length} completed` },
-      { id: 'reading', label: 'Reading', pct: readPct, to: '/reading', icon: BookOpen, detail: `${fluency.reading.completedIds.length}/${READING_PASSAGES.length} passages` },
-      { id: 'grammar', label: 'Grammar', pct: grammarPct, to: '/grammar', icon: GraduationCap, detail: `${fluency.grammar.completedIds.length}/${GRAMMAR_TOPICS.length} topics` },
-    ];
+  const enabledRoutine = useMemo(
+    () =>
+      DEFAULT_ROUTINE_ITEMS.filter((item) => {
+        const cfg = fluency.routineConfig?.find((c) => c.id === item.id);
+        return cfg ? cfg.enabled : true;
+      }),
+    [fluency.routineConfig]
+  );
 
-    const weakest = [...list].sort((a, b) => a.pct - b.pct)[0];
-    return { list, weakest };
-  }, [stats, fluency]);
+  const dailyPct = useMemo(() => {
+    if (enabledRoutine.length === 0) return 0;
+    return Math.min(
+      100,
+      Math.round((todayRoutineIds.length / enabledRoutine.length) * 100)
+    );
+  }, [todayRoutineIds.length, enabledRoutine.length]);
 
-  const enabledRoutine = DEFAULT_ROUTINE_ITEMS.filter((item) => {
-    const cfg = fluency.routineConfig?.find((c) => c.id === item.id);
-    return cfg ? cfg.enabled : true;
-  });
+  const experiences = useMemo(
+    () => [
+      {
+        id: 'speaking',
+        title: 'Speaking Academy',
+        subtitle: 'Guided practice with Emma',
+        to: '/speaking',
+        icon: Mic2,
+        pct: Math.min(
+          100,
+          Math.round(
+            ((fluency.speaking?.completedIds?.length || 0) /
+              Math.max(1, SPEAKING_TOPICS.length)) *
+              100
+          )
+        ),
+        accent: 'text-emerald-600 dark:text-emerald-400',
+      },
+      {
+        id: 'free-speaking',
+        title: 'Free Speaking',
+        subtitle: 'Natural open conversation',
+        to: '/speaking?tab=studio',
+        icon: Sparkles,
+        pct: fluency.speaking?.completedIds?.includes('free-speaking') ? 100 : 0,
+        accent: 'text-emerald-600 dark:text-emerald-400',
+      },
+      {
+        id: 'conversation',
+        title: 'Daily Conversations',
+        subtitle: 'Real-life dialogues',
+        to: '/conversation',
+        icon: MessageCircle,
+        pct: Math.min(
+          100,
+          Math.round(
+            ((fluency.conversation?.completedIds?.length || 0) /
+              Math.max(1, CONVERSATION_SCENARIOS.length)) *
+              100
+          )
+        ),
+        accent: 'text-sky-600 dark:text-sky-400',
+      },
+      {
+        id: 'pronunciation',
+        title: 'Pronunciation',
+        subtitle: 'Sound & clarity drills',
+        to: '/pronunciation',
+        icon: Volume2,
+        pct: Math.min(
+          100,
+          Math.round(
+            ((fluency.pronunciationMaster?.masteredIds?.length || 0) /
+              Math.max(1, MINIMAL_PAIRS.length)) *
+              100
+          )
+        ),
+        accent: 'text-teal-600 dark:text-teal-400',
+      },
+      {
+        id: 'listening',
+        title: 'Listening Practice',
+        subtitle: 'Audio comprehension',
+        to: '/listening',
+        icon: AudioLines,
+        pct: Math.min(
+          100,
+          Math.round(
+            ((fluency.listening?.completedIds?.length || 0) /
+              Math.max(1, LISTENING_EXERCISES.length)) *
+              100
+          )
+        ),
+        accent: 'text-indigo-600 dark:text-indigo-400',
+      },
+      {
+        id: 'reading',
+        title: 'Reading Practice',
+        subtitle: 'Short fluent passages',
+        to: '/reading',
+        icon: BookOpen,
+        pct: Math.min(
+          100,
+          Math.round(
+            ((fluency.reading?.completedIds?.length || 0) /
+              Math.max(1, READING_PASSAGES.length)) *
+              100
+          )
+        ),
+        accent: 'text-amber-600 dark:text-amber-400',
+      },
+      {
+        id: 'grammar',
+        title: 'Grammar Practice',
+        subtitle: 'Clear sentence rules',
+        to: '/grammar',
+        icon: GraduationCap,
+        pct: Math.min(
+          100,
+          Math.round(
+            ((fluency.grammar?.completedIds?.length || 0) /
+              Math.max(1, GRAMMAR_TOPICS.length)) *
+              100
+          )
+        ),
+        accent: 'text-slate-700 dark:text-slate-300',
+      },
+      {
+        id: 'vocab',
+        title: 'Vocabulary in Context',
+        subtitle: 'Daily word mastery',
+        to: '/daily',
+        icon: Languages,
+        pct: Math.min(
+          100,
+          Math.round(
+            ((stats.totalLearned || 0) / Math.max(1, stats.totalWords || 1)) * 100
+          )
+        ),
+        accent: 'text-emerald-600 dark:text-emerald-400',
+      },
+      {
+        id: 'tongue-twisters',
+        title: 'Tongue Twisters',
+        subtitle: 'Speed & articulation',
+        to: '/tongue-twisters',
+        icon: Flame,
+        pct: Math.min(
+          100,
+          Math.round(
+            ((fluency.tongueTwisters?.completedIds?.length || 0) /
+              Math.max(1, TONGUE_TWISTERS.length)) *
+              100
+          )
+        ),
+        accent: 'text-rose-600 dark:text-rose-400',
+      },
+    ],
+    [fluency, stats.totalLearned, stats.totalWords]
+  );
+
+  const weeklyBars = stats.weeklyProgress || [];
+  const totalWeeklyActivity = weeklyBars.reduce((acc, d) => acc + (d.count || 0), 0);
+  const maxWeekly = Math.max(5, ...weeklyBars.map((d) => d.count || 0));
+
+  const ringRadius = 32;
+  const ringCircumference = 2 * Math.PI * ringRadius;
+  const ringOffset = ringCircumference * (1 - dailyPct / 100);
 
   return (
-    <div className="mx-auto max-w-4xl space-y-6 pb-8">
-      {/* Top Ready-to-Learn Header */}
-      <div className="animate-rise-in flex flex-wrap items-center justify-between gap-3 px-1">
+    <div className="mx-auto max-w-4xl space-y-5 pb-24 sm:space-y-6 sm:pb-10">
+      {/* Top Minimal Header */}
+      <header className="animate-rise-in flex items-center justify-between gap-3 px-0.5">
         <div>
-          <span className="inline-flex items-center gap-1 text-xs font-extrabold text-emerald-600 dark:text-emerald-400">
-            <Sparkles className="h-3.5 w-3.5" />
-            ShabdSetu Fluency Ecosystem
-          </span>
-          <h1 className="mt-0.5 text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white">
-            Ready to learn?
+          <h1 className="text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-3xl">
+            Fluency
           </h1>
-          <p className="text-xs font-semibold text-slate-500 dark:text-slate-400">
-            Recommended focus: <strong className="text-emerald-600 dark:text-emerald-400">{skillMetrics.weakest.label}</strong> ({skillMetrics.weakest.pct}%)
+          <p className="mt-0.5 text-xs font-medium text-slate-500 dark:text-slate-400 sm:text-sm">
+            Build confidence. Speak naturally.
           </p>
         </div>
 
         <Link
-          to={skillMetrics.weakest.to}
-          className="btn-tactile rounded-2xl border-b-4 border-[#15803D] bg-[#22C55E] px-4 py-2.5 text-xs font-extrabold text-white"
+          to="/progress"
+          className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-slate-200/90 bg-white px-3 py-1.5 text-xs font-bold text-slate-700 shadow-2xs transition hover:border-emerald-300 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200"
         >
-          Practice {skillMetrics.weakest.label}
+          <span className="h-2 w-2 rounded-full bg-emerald-500" />
+          <span>Lv. {gamification?.level || 1}</span>
         </Link>
-      </div>
+      </header>
 
-      {/* Featured 2 Hero Pastel Cards (Reference Design) */}
-      <div className="grid grid-cols-2 gap-3.5">
-        <Link
-          to="/reading"
-          className="btn-tactile card-hover-lift animate-rise-in flex flex-col justify-between rounded-3xl border-b-4 border-orange-600 bg-gradient-to-br from-orange-400 to-orange-500 p-4 text-white shadow-md sm:p-5"
-        >
-          <div className="flex items-start justify-between">
-            <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-white/20">
-              <BookOpen className="h-6 w-6" />
+      {/* Featured Speaking Journey Hero Card */}
+      <section className="animate-rise-in relative overflow-hidden rounded-3xl border border-slate-800/80 bg-gradient-to-br from-[#0B1324] via-[#101C36] to-[#0D2129] p-5 text-white shadow-xl sm:p-6">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-12 -top-12 h-44 w-44 rounded-full bg-emerald-500/15 blur-2xl"
+        />
+
+        <div className="relative flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+          <div className="space-y-4">
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-400">
+              <Mic2 className="h-4 w-4" />
+              <span>Speaking Journey</span>
             </div>
-            <span className="tabular-nums rounded-full bg-white/20 px-2.5 py-0.5 text-xs font-extrabold">
-              {skillMetrics.list[6].pct}%
-            </span>
-          </div>
-          <div className="mt-5">
-            <h2 className="text-lg font-extrabold">Reading</h2>
-            <p className="text-[11px] font-semibold text-orange-50">
-              {skillMetrics.list[6].detail}
-            </p>
-          </div>
-        </Link>
 
-        <Link
-          to="/grammar"
-          className="btn-tactile card-hover-lift animate-rise-in flex flex-col justify-between rounded-3xl border-b-4 border-indigo-700 bg-gradient-to-br from-indigo-500 to-violet-600 p-4 text-white shadow-md sm:p-5"
-        >
-          <div className="flex items-start justify-between">
-            <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-white/20">
-              <GraduationCap className="h-6 w-6" />
-            </div>
-            <span className="tabular-nums rounded-full bg-white/20 px-2.5 py-0.5 text-xs font-extrabold">
-              {skillMetrics.list[7].pct}%
-            </span>
-          </div>
-          <div className="mt-5">
-            <h2 className="text-lg font-extrabold">Grammar</h2>
-            <p className="text-[11px] font-semibold text-indigo-100">
-              {skillMetrics.list[7].detail}
-            </p>
-          </div>
-        </Link>
-      </div>
-
-      {/* Practise Academies (Emerald Horizontal Bars matching Reference) */}
-      <section className="space-y-3">
-        <h2 className="px-1 text-sm font-extrabold uppercase tracking-wider text-slate-700 dark:text-slate-200">
-          Practise Academies
-        </h2>
-
-        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-          {skillMetrics.list
-            .filter((s) => s.id !== 'reading' && s.id !== 'grammar')
-            .map(({ id, label, pct, to, icon: Icon, detail }, i) => (
-              <Link
-                key={id}
-                to={to}
-                style={{ animationDelay: `${i * 45}ms` }}
-                className="btn-tactile animate-rise-in flex items-center justify-between gap-3 rounded-2xl border-b-4 border-[#15803D] bg-[#22C55E] px-4 py-3.5 text-white shadow-sm transition hover:bg-emerald-500"
-              >
-                <div className="flex min-w-0 items-center gap-3">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/20">
-                    <Icon className="h-5 w-5" />
-                  </div>
-                  <div className="min-w-0">
-                    <p className="truncate text-sm font-extrabold">{label}</p>
-                    <p className="truncate text-[11px] font-semibold text-emerald-50">
-                      {detail}
-                    </p>
-                  </div>
+            <div className="grid grid-cols-2 gap-3 sm:flex sm:flex-wrap sm:items-center sm:gap-5">
+              <div className="flex items-center gap-2">
+                <Flame className="h-4 w-4 shrink-0 text-amber-400" />
+                <div>
+                  <p className="tabular-nums text-base font-extrabold leading-none">
+                    {stats.streak || 0}d
+                  </p>
+                  <p className="mt-0.5 text-[11px] text-slate-400">Streak</p>
                 </div>
+              </div>
 
-                <span className="tabular-nums flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 border-white/60 text-xs font-extrabold">
+              <div className="flex items-center gap-2">
+                <Clock className="h-4 w-4 shrink-0 text-emerald-400" />
+                <div>
+                  <p className="tabular-nums text-base font-extrabold leading-none">
+                    {practiceMinutes}m
+                  </p>
+                  <p className="mt-0.5 text-[11px] text-slate-400">Practiced</p>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-2">
+                <MessageCircle className="h-4 w-4 shrink-0 text-sky-400" />
+                <div>
+                  <p className="tabular-nums text-base font-extrabold leading-none">
+                    {completedSessions}
+                  </p>
+                  <p className="mt-0.5 text-[11px] text-slate-400">Sessions</p>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-2">
+                <GraduationCap className="h-4 w-4 shrink-0 text-emerald-300" />
+                <div>
+                  <p className="text-base font-extrabold leading-none">
+                    {speakingSkill.difficulty}
+                  </p>
+                  <p className="mt-0.5 text-[11px] text-slate-400">Level</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-2.5 pt-1">
+              <Link
+                to="/speaking"
+                className="btn-tactile inline-flex items-center gap-2 rounded-2xl bg-emerald-500 px-5 py-2.5 text-xs font-extrabold text-slate-950 shadow-[0_0_24px_rgba(16,185,129,0.35)] transition hover:bg-emerald-400 focus:outline-none focus:ring-2 focus:ring-emerald-300"
+              >
+                <Mic2 className="h-4 w-4" />
+                <span>Start Speaking</span>
+                <ChevronRight className="h-4 w-4" />
+              </Link>
+
+              <Link
+                to="/speaking?tab=studio"
+                className="inline-flex items-center gap-1.5 rounded-2xl border border-white/15 bg-white/5 px-4 py-2.5 text-xs font-bold text-slate-200 transition hover:bg-white/10"
+              >
+                <span>Free Speaking</span>
+              </Link>
+            </div>
+          </div>
+
+          {/* Daily Goal Progress Ring */}
+          <div className="flex items-center gap-3 self-start rounded-2xl border border-white/10 bg-white/5 px-4 py-3 sm:flex-col sm:self-center sm:px-5 sm:py-4">
+            <div className="relative flex h-20 w-20 items-center justify-center">
+              <svg className="h-20 w-20 -rotate-90" viewBox="0 0 80 80" aria-hidden="true">
+                <circle
+                  cx="40"
+                  cy="40"
+                  r={ringRadius}
+                  stroke="rgba(255,255,255,0.12)"
+                  strokeWidth="6"
+                  fill="none"
+                />
+                <circle
+                  cx="40"
+                  cy="40"
+                  r={ringRadius}
+                  stroke="#10B981"
+                  strokeWidth="6"
+                  strokeLinecap="round"
+                  fill="none"
+                  strokeDasharray={ringCircumference}
+                  strokeDashoffset={ringOffset}
+                  className="transition-all duration-700"
+                />
+              </svg>
+              <span className="tabular-nums absolute text-sm font-extrabold text-white">
+                {dailyPct}%
+              </span>
+            </div>
+            <div className="sm:text-center">
+              <p className="text-xs font-bold text-white">Daily Goal</p>
+              <p className="tabular-nums text-[11px] text-slate-400">
+                {todayRoutineIds.length}/{enabledRoutine.length} done
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Practice Experiences Grid */}
+      <section className="space-y-3">
+        <div className="flex items-center justify-between px-0.5">
+          <h2 className="text-sm font-extrabold text-slate-900 dark:text-white">
+            Practice Studios
+          </h2>
+          <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+            Choose a focus
+          </span>
+        </div>
+
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {experiences.map(({ id, title, subtitle, to, icon: Icon, pct, accent }, idx) => (
+            <Link
+              key={id}
+              to={to}
+              style={{ animationDelay: `${idx * 35}ms` }}
+              className="group animate-rise-in flex flex-col justify-between rounded-2xl border border-slate-200/85 bg-white p-4 shadow-2xs transition-all duration-200 hover:-translate-y-0.5 hover:border-emerald-300 hover:shadow-md focus:outline-none focus:ring-2 focus:ring-emerald-400 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-emerald-500/40"
+            >
+              <div className="flex items-start justify-between gap-3">
+                <Icon className={`h-5 w-5 shrink-0 ${accent}`} strokeWidth={2} />
+                <ChevronRight className="h-4 w-4 text-slate-300 transition-transform group-hover:translate-x-0.5 group-hover:text-emerald-500 dark:text-slate-600" />
+              </div>
+
+              <div className="mt-3.5">
+                <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">
+                  {title}
+                </h3>
+                <p className="mt-0.5 text-xs text-slate-500 dark:text-slate-400">
+                  {subtitle}
+                </p>
+              </div>
+
+              <div className="mt-3.5 flex items-center gap-2">
+                <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
+                  <div
+                    className="h-full rounded-full bg-emerald-500 transition-all duration-500"
+                    style={{ width: `${pct}%` }}
+                  />
+                </div>
+                <span className="tabular-nums text-[11px] font-bold text-slate-500 dark:text-slate-400">
                   {pct}%
                 </span>
-              </Link>
-            ))}
+              </div>
+            </Link>
+          ))}
         </div>
       </section>
 
-      {/* Configurable Daily Fluency Routine */}
-      <section className="rounded-3xl border border-slate-200/80 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900">
-        <div className="flex items-center justify-between gap-2">
-          <div>
-            <h2 className="text-base font-extrabold text-slate-900 dark:text-white">
-              Daily Fluency Routine
-            </h2>
-            <p className="text-xs text-slate-500 dark:text-slate-400">
-              {todayRoutineIds.length}/{enabledRoutine.length} completed today • Practice at your own pace
-            </p>
+      {/* Progress Visualization + Daily Routine */}
+      <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
+        {/* Weekly Practice Chart */}
+        <section className="rounded-3xl border border-slate-200/85 bg-white p-5 shadow-2xs dark:border-slate-800 dark:bg-slate-900">
+          <div className="flex items-center justify-between gap-2">
+            <div className="flex items-center gap-2">
+              <ChartNoAxesCombined className="h-4 w-4 text-emerald-500" />
+              <h2 className="text-sm font-extrabold text-slate-900 dark:text-white">
+                Your Progress
+              </h2>
+            </div>
+            <Link
+              to="/progress"
+              className="text-xs font-bold text-emerald-600 hover:underline dark:text-emerald-400"
+            >
+              Details
+            </Link>
           </div>
-          <button
-            type="button"
-            onClick={() => setConfiguring((c) => !c)}
-            className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 px-3 py-1.5 text-xs font-bold text-slate-700 dark:border-slate-700 dark:text-slate-200"
-          >
-            <Settings2 className="h-3.5 w-3.5" />
-            <span>{configuring ? 'Done' : 'Customize'}</span>
-          </button>
-        </div>
 
-        <div className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
-          {(configuring ? DEFAULT_ROUTINE_ITEMS : enabledRoutine).map((item) => {
-            const isEnabled =
-              fluency.routineConfig?.find((c) => c.id === item.id)?.enabled ?? true;
-            const isDone = todayRoutineIds.includes(item.id);
-            return (
-              <div
-                key={item.id}
-                className="flex items-center justify-between gap-2 rounded-2xl border border-slate-200/80 bg-[#FAF8F5] px-3.5 py-2.5 dark:border-slate-800 dark:bg-slate-950"
+          {totalWeeklyActivity === 0 ? (
+            <div className="mt-5 flex flex-col items-center justify-center rounded-2xl border border-dashed border-slate-200 bg-slate-50/70 px-4 py-6 text-center dark:border-slate-800 dark:bg-slate-950/60">
+              <Mic2 className="h-6 w-6 text-emerald-500" />
+              <p className="mt-2 text-xs font-bold text-slate-700 dark:text-slate-200">
+                No activity recorded this week yet
+              </p>
+              <Link
+                to="/speaking"
+                className="mt-3 rounded-xl bg-emerald-600 px-3.5 py-1.5 text-xs font-extrabold text-white hover:bg-emerald-500"
               >
-                <div className="flex min-w-0 items-center gap-2.5">
-                  <button
-                    type="button"
-                    onClick={() =>
-                      configuring
-                        ? toggleRoutineSkill(item.id)
-                        : toggleTodayRoutineDone(item.id)
-                    }
-                    aria-label={`Toggle ${item.label}`}
-                    className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-lg border transition ${
-                      configuring
-                        ? isEnabled
+                Practice Today
+              </Link>
+            </div>
+          ) : (
+            <div className="mt-5 flex h-32 items-end justify-between gap-2 pt-2">
+              {weeklyBars.map((day) => {
+                const heightPct = Math.max(8, Math.round(((day.count || 0) / maxWeekly) * 100));
+                return (
+                  <div key={day.date} className="flex flex-1 flex-col items-center gap-1.5">
+                    <span className="tabular-nums text-[10px] font-bold text-slate-500 dark:text-slate-400">
+                      {day.count || 0}
+                    </span>
+                    <div className="flex h-20 w-full items-end justify-center">
+                      <div
+                        className={`w-full max-w-[26px] rounded-t-lg transition-all duration-500 ${
+                          day.count > 0
+                            ? 'bg-emerald-500'
+                            : 'bg-slate-100 dark:bg-slate-800'
+                        }`}
+                        style={{ height: `${heightPct}%` }}
+                      />
+                    </div>
+                    <span className="text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+                      {day.label}
+                    </span>
+                  </div>
+                );
+              })}
+            </div>
+          )}
+        </section>
+
+        {/* Daily Routine Checklist */}
+        <section className="rounded-3xl border border-slate-200/85 bg-white p-5 shadow-2xs dark:border-slate-800 dark:bg-slate-900">
+          <div className="flex items-center justify-between gap-2">
+            <div>
+              <h2 className="text-sm font-extrabold text-slate-900 dark:text-white">
+                Daily Goal
+              </h2>
+              <p className="text-xs text-slate-500 dark:text-slate-400">
+                {todayRoutineIds.length}/{enabledRoutine.length} completed today
+              </p>
+            </div>
+            <button
+              type="button"
+              onClick={() => setConfiguring((c) => !c)}
+              className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 px-2.5 py-1.5 text-xs font-bold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+            >
+              <Settings2 className="h-3.5 w-3.5" />
+              <span>{configuring ? 'Done' : 'Customize'}</span>
+            </button>
+          </div>
+
+          <div className="mt-3.5 space-y-2">
+            {(configuring ? DEFAULT_ROUTINE_ITEMS : enabledRoutine).map((item) => {
+              const isEnabled =
+                fluency.routineConfig?.find((c) => c.id === item.id)?.enabled ?? true;
+              const isDone = todayRoutineIds.includes(item.id);
+              return (
+                <div
+                  key={item.id}
+                  className="flex items-center justify-between gap-2 rounded-xl border border-slate-200/75 bg-slate-50/70 px-3 py-2 dark:border-slate-800 dark:bg-slate-950/60"
+                >
+                  <div className="flex min-w-0 items-center gap-2.5">
+                    <button
+                      type="button"
+                      onClick={() =>
+                        configuring
+                          ? toggleRoutineSkill(item.id)
+                          : toggleTodayRoutineDone(item.id)
+                      }
+                      aria-label={`Toggle ${item.label}`}
+                      className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-md border transition ${
+                        configuring
+                          ? isEnabled
+                            ? 'border-emerald-500 bg-emerald-500 text-white'
+                            : 'border-slate-300 bg-white dark:border-slate-700 dark:bg-slate-800'
+                          : isDone
                           ? 'border-emerald-500 bg-emerald-500 text-white'
                           : 'border-slate-300 bg-white dark:border-slate-700 dark:bg-slate-800'
-                        : isDone
-                        ? 'border-emerald-500 bg-emerald-500 text-white'
-                        : 'border-slate-300 bg-white dark:border-slate-700 dark:bg-slate-800'
-                    }`}
-                  >
-                    {(configuring ? isEnabled : isDone) && (
-                      <CheckCircle2 className="h-4 w-4" />
-                    )}
-                  </button>
-                  <div className="min-w-0">
-                    <p className="truncate text-xs font-extrabold text-slate-900 dark:text-white">
+                      }`}
+                    >
+                      {((configuring && isEnabled) || (!configuring && isDone)) && (
+                        <Check className="h-3.5 w-3.5 stroke-[3]" />
+                      )}
+                    </button>
+                    <span className="truncate text-xs font-bold text-slate-800 dark:text-slate-200">
                       {item.label}
-                    </p>
-                    <p className="truncate text-[10px] text-slate-500">{item.target}</p>
+                    </span>
                   </div>
-                </div>
 
-                {!configuring && (
                   <Link
                     to={item.to}
-                    className="shrink-0 rounded-lg bg-emerald-50 px-2.5 py-1 text-[11px] font-bold text-emerald-700 hover:bg-emerald-100 dark:bg-emerald-500/15 dark:text-emerald-300"
+                    className="inline-flex shrink-0 items-center gap-0.5 text-xs font-bold text-emerald-600 hover:text-emerald-500 dark:text-emerald-400"
                   >
-                    Open
+                    <span>Practice</span>
+                    <ChevronRight className="h-3.5 w-3.5" />
                   </Link>
-                )}
-              </div>
-            );
-          })}
-        </div>
-      </section>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+      </div>
     </div>
   );
 }

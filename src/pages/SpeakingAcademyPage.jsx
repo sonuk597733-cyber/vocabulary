@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import {
   AlertCircle,
   CheckCircle2,
@@ -61,8 +62,20 @@ export default function SpeakingAcademyPage() {
     setSkillDifficulty,
   } = useFluency();
 
+  const [searchParams, setSearchParams] = useSearchParams();
   const speakingSkill = getSkillState('speaking');
-  const [tab, setTab] = useState('alex'); // 'alex' | 'studio'
+  const [tab, setTab] = useState(() =>
+    searchParams.get('tab') === 'studio' ? 'studio' : 'alex'
+  ); // 'alex' | 'studio'
+
+  useEffect(() => {
+    const qp = searchParams.get('tab');
+    if (qp === 'studio' && tab !== 'studio') {
+      setTab('studio');
+    } else if (qp === 'guided' && tab !== 'alex') {
+      setTab('alex');
+    }
+  }, [searchParams]); // eslint-disable-line react-hooks/exhaustive-deps
   const [teacherSettings, setTeacherSettings] = useState(loadTeacherSettings);
   const [showSettings, setShowSettings] = useState(false);
 
@@ -588,13 +601,13 @@ export default function SpeakingAcademyPage() {
   return (
     <div className="mx-auto max-w-4xl space-y-3.5 pb-24 sm:space-y-4 sm:pb-8">
       {/* Compact Top Header */}
-      <section className="animate-rise-in rounded-2xl border-b-2 border-[#15803D] bg-gradient-to-r from-[#22C55E] to-[#16A34A] px-4 py-3 text-white shadow-md sm:px-5 sm:py-3.5">
+      <section className="animate-rise-in rounded-3xl border border-slate-800/80 bg-gradient-to-r from-[#0B1324] via-[#101C36] to-[#0D2129] px-4 py-3.5 text-white shadow-lg sm:px-5 sm:py-4">
         <div className="flex items-center justify-between gap-3">
           <div className="min-w-0">
-            <h1 className="truncate text-lg font-extrabold sm:text-xl">
+            <h1 className="truncate text-lg font-extrabold tracking-tight sm:text-xl">
               Speaking Academy
             </h1>
-            <p className="text-[11px] font-semibold text-emerald-50">
+            <p className="text-[11px] font-medium text-emerald-300/90">
               {fluency.speaking.completedIds.length} completed • {Math.round(fluency.speaking.totalSeconds / 60)} min practiced
             </p>
           </div>
@@ -604,21 +617,21 @@ export default function SpeakingAcademyPage() {
               type="button"
               onClick={() => updateTeacherSetting({ soundEnabled: !teacherSettings.soundEnabled })}
               aria-label="Toggle teacher sound"
-              className="flex h-9 w-9 items-center justify-center rounded-xl bg-white/20 text-white hover:bg-white/30"
+              className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/15 bg-white/10 text-white hover:bg-white/20"
             >
               {teacherSettings.soundEnabled ? (
-                <Volume2 className="h-4 w-4" />
+                <Volume2 className="h-4 w-4 text-emerald-400" />
               ) : (
-                <VolumeX className="h-4 w-4" />
+                <VolumeX className="h-4 w-4 text-slate-300" />
               )}
             </button>
             <button
               type="button"
               onClick={() => setShowSettings((s) => !s)}
               aria-label="Teacher voice and animation settings"
-              className="inline-flex h-9 items-center gap-1.5 rounded-xl bg-white/20 px-2.5 text-xs font-extrabold text-white hover:bg-white/30"
+              className="inline-flex h-9 items-center gap-1.5 rounded-xl border border-white/15 bg-white/10 px-2.5 text-xs font-extrabold text-white hover:bg-white/20"
             >
-              <Settings className="h-4 w-4" />
+              <Settings className="h-4 w-4 text-emerald-400" />
               <span className="hidden sm:inline">Settings</span>
             </button>
           </div>
@@ -632,6 +645,7 @@ export default function SpeakingAcademyPage() {
           onClick={() => {
             stopTeacherSpeech();
             setTab('alex');
+            setSearchParams({}, { replace: true });
           }}
           className={`flex items-center justify-center gap-2 rounded-xl py-2.5 text-xs font-extrabold transition ${
             tab === 'alex'
@@ -647,6 +661,7 @@ export default function SpeakingAcademyPage() {
           onClick={() => {
             stopTeacherSpeech();
             setTab('studio');
+            setSearchParams({ tab: 'studio' }, { replace: true });
           }}
           className={`flex items-center justify-center gap-2 rounded-xl py-2.5 text-xs font-extrabold transition ${
             tab === 'studio'
@@ -1115,7 +1130,7 @@ export default function SpeakingAcademyPage() {
                           await speakSequence([{ text: msg.text, lang: 'en-US' }]);
                           setAlexState('idle');
                         }}
-                        aria-label="Play Alex response"
+                        aria-label="Play Emma response"
                         className="shrink-0 rounded-lg bg-white/10 p-1.5 text-emerald-300 transition hover:bg-white/20 disabled:opacity-40"
                       >
                         <Volume2 className="h-4 w-4" />
