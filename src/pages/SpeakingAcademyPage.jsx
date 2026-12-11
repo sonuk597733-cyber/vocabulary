@@ -28,9 +28,9 @@ import {
   generateFreeSpeakingTurn,
   WELCOME_MESSAGE_TEXT,
 } from '../utils/freeSpeakingEngine';
-import AlexTeacher from '../components/speaking/AlexTeacher';
+import EmmaTeacher from '../components/speaking/EmmaTeacher';
 
-const TEACHER_SETTINGS_KEY = 'shabdsetu_teacher_settings_v1';
+const TEACHER_SETTINGS_KEY = 'shabdsetu_teacher_settings_v2';
 
 const DEFAULT_TEACHER_SETTINGS = {
   englishVoiceURI: '',
@@ -39,7 +39,7 @@ const DEFAULT_TEACHER_SETTINGS = {
   soundEnabled: true,
   autoSpeak: false,
   animationsEnabled: true,
-  gender: 'all',
+  gender: 'female',
 };
 
 function loadTeacherSettings() {
@@ -180,9 +180,9 @@ export default function SpeakingAcademyPage() {
 
   // One-time natural human greeting when opening Speaking Academy
   useEffect(() => {
-    const GREETING_KEY = 'shabdsetu_alex_greeted_v1';
+    const GREETING_KEY = 'shabdsetu_emma_greeted_v1';
     const GREETING_TEXT =
-      "Hi! I'm Alex. It's great to see you. Let's practice English together!";
+      "Hi! I'm Emma. It's great to see you. Let's practice English together!";
     let alreadyGreeted = false;
     try {
       alreadyGreeted = window.sessionStorage.getItem(GREETING_KEY) === '1';
@@ -640,7 +640,7 @@ export default function SpeakingAcademyPage() {
           }`}
         >
           <Mic className="h-4 w-4" />
-          <span>Teacher Alex (Guided)</span>
+          <span>Teacher Emma (Guided)</span>
         </button>
         <button
           type="button"
@@ -665,7 +665,7 @@ export default function SpeakingAcademyPage() {
           <div className="flex items-center justify-between">
             <h2 className="flex items-center gap-2 text-sm font-extrabold text-slate-900 dark:text-white">
               <SlidersHorizontal className="h-4 w-4 text-emerald-500" />
-              Alex Voice &amp; Character Settings
+              Emma Voice &amp; Character Settings
             </h2>
             <button
               type="button"
@@ -831,14 +831,14 @@ export default function SpeakingAcademyPage() {
             </div>
           </div>
 
-          {/* Teacher Alex + Single Hindi Prompt */}
+          {/* Teacher Emma + Single Hindi Prompt (uncropped object-contain portrait) */}
           <div className="flex flex-col items-center gap-4 rounded-2xl bg-[#FAF8F5] p-4 dark:bg-slate-950/70 sm:flex-row sm:items-center sm:p-5">
-            <AlexTeacher
+            <EmmaTeacher
               state={effectiveAlexState}
               mouthShape={mouthShape}
               isVoiceActive={isSpeaking}
               animationsEnabled={teacherSettings.animationsEnabled}
-              className="h-32 w-32 shrink-0 sm:h-40 sm:w-40"
+              className="w-40 sm:w-48"
             />
 
             <div className="flex-1 space-y-3 text-center sm:text-left">
@@ -902,7 +902,7 @@ export default function SpeakingAcademyPage() {
               {!recognitionSupported
                 ? 'Speech recognition unavailable — type your English answer below'
                 : isMicActive
-                ? 'Alex is listening... speak in English'
+                ? 'Emma is listening... speak in English'
                 : 'Tap mic or type your English response'}
             </p>
 
@@ -1036,19 +1036,17 @@ export default function SpeakingAcademyPage() {
           {/* Studio Header with Animated Alex */}
           <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 bg-gradient-to-r from-[#0F1B33] to-[#0B1324] px-4 py-3.5 sm:px-6">
             <div className="flex items-center gap-3">
-              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-emerald-500/10 ring-1 ring-emerald-400/30">
-                <AlexTeacher
-                  state={effectiveAlexState}
-                  mouthShape={mouthShape}
-                  isVoiceActive={isSpeaking}
-                  animationsEnabled={teacherSettings.animationsEnabled}
-                  className="h-14 w-14"
-                />
-              </div>
+              <EmmaTeacher
+                state={effectiveAlexState}
+                mouthShape={mouthShape}
+                isVoiceActive={isSpeaking}
+                animationsEnabled={teacherSettings.animationsEnabled}
+                className="w-16 sm:w-20"
+              />
               <div>
                 <div className="flex items-center gap-2">
                   <h2 className="text-sm font-extrabold text-white sm:text-base">
-                    Alex — Free Speaking Studio
+                    Emma — Free Speaking Studio
                   </h2>
                   <span
                     className={`h-2 w-2 rounded-full ${

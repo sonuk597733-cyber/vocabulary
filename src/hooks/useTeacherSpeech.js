@@ -109,7 +109,7 @@ export function useTeacherSpeech({
         } else {
           const pickedEn =
             englishVoices.find((v) => v.voiceURI === englishVoiceURI) ||
-            englishVoices.find((v) => v.lang === 'en-US' && v.name.toLowerCase().includes('natural')) ||
+            englishVoices.find((v) => v.lang === 'en-US' && /natural|samantha|aria|jenny|zira|google us english/i.test(v.name)) ||
             englishVoices.find((v) => v.lang === 'en-US') ||
             englishVoices[0];
           if (pickedEn) utterance.voice = pickedEn;
