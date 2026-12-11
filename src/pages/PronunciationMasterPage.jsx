@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { CheckCircle2, Mic, Volume2, XCircle } from 'lucide-react';
+import { BookOpen, Ear, Mic, Volume2 } from 'lucide-react';
 import {
   IPA_SOUNDS,
   MINIMAL_PAIRS,
@@ -9,20 +9,29 @@ import { useFluency } from '../context/FluencyContext';
 import { useVocab } from '../context/VocabContext';
 import { useSpeech } from '../hooks/useSpeech';
 import { computeSpeechMatchScore } from '../utils/speechMatch';
+import FluencyShell from '../components/fluency/FluencyShell';
+import {
+  AudioControlBar,
+  FeedbackBanner,
+  PracticeOptionButton,
+  SegmentedTabs,
+  StudioCard,
+} from '../components/fluency/StudioPrimitives';
 
 export default function PronunciationMasterPage() {
   const { settings } = useVocab();
   const { fluency, recordPronunciationMaster } = useFluency();
-  const { supported: ttsSupported, speak } = useSpeech({
+  const { supported: ttsSupported, isSpeaking, speak, stop } = useSpeech({
     voiceURI: settings.voiceURI,
     rate: settings.speechRate,
   });
 
-  const [tab, setTab] = useState('ipa'); // 'ipa' | 'pairs' | 'guides'
+  const [tab, setTab] = useState('ipa');
   const [pairIdx, setPairIdx] = useState(0);
-  const [quizTarget, setQuizTarget] = useState('A'); // 'A' or 'B'
+  const [quizTarget, setQuizTarget] = useState('A');
   const [quizFeedback, setQuizFeedback] = useState(null);
   const [spokenResult, setSpokenResult] = useState(null);
+  const [micError, setMicError] = useState('');
 
   const activePair = MINIMAL_PAIRS[pairIdx];
   const masteredIds = fluency.pronunciationMaster.masteredIds;
@@ -40,104 +49,106 @@ export default function PronunciationMasterPage() {
 
   const handlePairAnswer = (choice) => {
     const correct = choice === quizTarget;
-    setQuizFeedback({ correct, expected: quizTarget === 'A' ? activePair.wordA : activePair.wordB });
+    setQuizFeedback({
+      choice,
+      correct,
+      expected: quizTarget === 'A' ? activePair.wordA : activePair.wordB,
+    });
     recordPronunciationMaster(activePair.id, { pairScore: correct ? 100 : 40 });
   };
 
   const handleSpeakTarget = (word) => {
-    if (!SpeechRecognition) return;
-    const rec = new SpeechRecognition();
-    rec.lang = 'en-US';
-    rec.onresult = (ev) => {
-      const spoken = ev.results?.[0]?.[0]?.transcript || '';
-      const res = computeSpeechMatchScore(word, spoken);
-      setSpokenResult({ word, spoken, score: res?.score ?? 0 });
-      recordPronunciationMaster(activePair.id, { pairScore: res?.score ?? 0 });
-    };
-    rec.start();
+    if (!SpeechRecognition) {
+      setMicError('Speech recognition is unavailable in this browser.');
+      return;
+    }
+    setMicError('');
+    try {
+      const rec = new SpeechRecognition();
+      rec.lang = 'en-US';
+      rec.onresult = (ev) => {
+        const spoken = ev.results?.[0]?.[0]?.transcript || '';
+        const res = computeSpeechMatchScore(word, spoken);
+        setSpokenResult({ word, spoken, score: res?.score ?? 0 });
+        recordPronunciationMaster(activePair.id, { pairScore: res?.score ?? 0 });
+      };
+      rec.onerror = () => {
+        setMicError('Could not capture audio. Please check microphone permissions.');
+      };
+      rec.start();
+    } catch {
+      setMicError('Unable to start microphone.');
+    }
   };
 
   return (
-    <div className="mx-auto max-w-4xl space-y-6 pb-8">
-      <section className="animate-rise-in rounded-3xl border-b-4 border-teal-700 bg-gradient-to-br from-teal-500 to-emerald-600 p-5 text-white shadow-lg sm:p-6">
-        <span className="inline-block rounded-full bg-white/20 px-3 py-0.5 text-[11px] font-extrabold uppercase tracking-wider">
-          Pronunciation Master
-        </span>
-        <h1 className="mt-2 text-2xl font-extrabold sm:text-3xl">
-          IPA, Minimal Pairs &amp; Stress Lab
-        </h1>
-        <p className="mt-1 text-xs font-semibold text-teal-50">
-          {masteredIds.length} sounds/pairs practiced • {fluency.pronunciationMaster.attempts} total attempts
-        </p>
-      </section>
-
-      <div className="grid grid-cols-3 gap-2 rounded-2xl border border-slate-200 bg-white p-1.5 dark:border-slate-800 dark:bg-slate-900">
-        {[
-          { id: 'ipa', label: 'IPA Sounds' },
-          { id: 'pairs', label: 'Minimal Pairs' },
-          { id: 'guides', label: 'Stress & Rules' },
-        ].map((t) => (
-          <button
-            key={t.id}
-            type="button"
-            onClick={() => setTab(t.id)}
-            className={`rounded-xl py-2.5 text-xs font-extrabold transition ${
-              tab === t.id
-                ? 'bg-[#0B1324] text-white dark:bg-emerald-500 dark:text-slate-950'
-                : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800'
-            }`}
-          >
-            {t.label}
-          </button>
-        ))}
-      </div>
+    <FluencyShell
+      title="Pronunciation"
+      subtitle="Sound clarity & minimal pairs"
+      icon={Volume2}
+      statLabel={`${masteredIds.length} practiced`}
+    >
+      <SegmentedTabs
+        activeId={tab}
+        onChange={setTab}
+        tabs={[
+          { id: 'ipa', label: 'IPA Sounds', icon: Volume2 },
+          { id: 'pairs', label: 'Minimal Pairs', icon: Ear },
+          { id: 'guides', label: 'Stress Rules', icon: BookOpen },
+        ]}
+      />
 
       {tab === 'ipa' && (
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-          {IPA_SOUNDS.map((s) => (
-            <div
-              key={s.id}
-              className="rounded-3xl border border-slate-200/80 bg-white p-4 shadow-xs dark:border-slate-800 dark:bg-slate-900"
-            >
-              <div className="flex items-start justify-between gap-2">
-                <div>
-                  <span className="text-[10px] font-extrabold uppercase tracking-wider text-teal-600 dark:text-teal-400">
-                    {s.type}
-                  </span>
-                  <div className="mt-1 flex items-baseline gap-2.5">
-                    <span className="text-2xl font-extrabold text-slate-900 dark:text-white">
-                      {s.symbol}
+          {IPA_SOUNDS.map((s) => {
+            const practiced = masteredIds.includes(s.id);
+            return (
+              <StudioCard
+                key={s.id}
+                className="flex flex-col justify-between transition hover:border-emerald-300 dark:hover:border-emerald-500/40"
+              >
+                <div className="flex items-start justify-between gap-3">
+                  <div>
+                    <span className="text-[10px] font-extrabold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
+                      {s.type} {practiced ? '• Practiced' : ''}
                     </span>
-                    <span className="text-base font-bold text-emerald-600 dark:text-emerald-400">
-                      {s.example}
-                    </span>
+                    <div className="mt-1 flex items-baseline gap-2.5">
+                      <span className="text-2xl font-extrabold text-slate-900 dark:text-white">
+                        {s.symbol}
+                      </span>
+                      <span className="text-base font-bold text-emerald-600 dark:text-emerald-400">
+                        {s.example}
+                      </span>
+                    </div>
                   </div>
+                  <button
+                    type="button"
+                    disabled={!ttsSupported}
+                    onClick={() => {
+                      speak(s.example, 'word');
+                      recordPronunciationMaster(s.id);
+                    }}
+                    aria-label={`Listen to ${s.example}`}
+                    className="btn-tactile flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-50 text-emerald-700 hover:bg-emerald-100 disabled:opacity-40 dark:bg-emerald-500/15 dark:text-emerald-300"
+                  >
+                    <Volume2 className="h-4 w-4" />
+                  </button>
                 </div>
-                <button
-                  type="button"
-                  disabled={!ttsSupported}
-                  onClick={() => {
-                    speak(s.example, 'word');
-                    recordPronunciationMaster(s.id);
-                  }}
-                  aria-label={`Listen to ${s.example}`}
-                  className="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-50 text-emerald-700 hover:bg-emerald-100 dark:bg-emerald-500/15 dark:text-emerald-300"
-                >
-                  <Volume2 className="h-4 w-4" />
-                </button>
-              </div>
-              <p className="mt-2 text-xs font-bold text-slate-700 dark:text-slate-200">
-                {s.hindi}
-              </p>
-              <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">{s.tip}</p>
-            </div>
-          ))}
+                <div className="mt-3 space-y-1 border-t border-slate-100 pt-2.5 dark:border-slate-800">
+                  <p className="text-xs font-bold text-slate-800 dark:text-slate-200">
+                    {s.hindi}
+                  </p>
+                  <p className="text-xs text-slate-500 dark:text-slate-400">{s.tip}</p>
+                </div>
+              </StudioCard>
+            );
+          })}
         </div>
       )}
 
       {tab === 'pairs' && (
         <div className="space-y-4">
-          <div className="flex flex-wrap gap-2">
+          <div className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1 no-scrollbar">
             {MINIMAL_PAIRS.map((p, idx) => (
               <button
                 key={p.id}
@@ -146,10 +157,11 @@ export default function PronunciationMasterPage() {
                   setPairIdx(idx);
                   setQuizFeedback(null);
                   setSpokenResult(null);
+                  setMicError('');
                 }}
-                className={`rounded-xl px-3 py-1.5 text-xs font-bold ${
+                className={`shrink-0 rounded-xl px-3.5 py-2 text-xs font-bold transition ${
                   idx === pairIdx
-                    ? 'bg-emerald-600 text-white'
+                    ? 'bg-[#0B1324] text-white dark:bg-emerald-500 dark:text-slate-950'
                     : 'border border-slate-200 bg-white text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200'
                 }`}
               >
@@ -158,7 +170,7 @@ export default function PronunciationMasterPage() {
             ))}
           </div>
 
-          <div className="rounded-3xl border border-slate-200/80 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <StudioCard className="space-y-5">
             <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
               {[
                 { key: 'A', word: activePair.wordA, ipa: activePair.ipaA, hindi: activePair.hindiA },
@@ -166,23 +178,23 @@ export default function PronunciationMasterPage() {
               ].map((item) => (
                 <div
                   key={item.key}
-                  className="flex items-center justify-between rounded-2xl border border-slate-200 bg-[#FAF8F5] p-4 dark:border-slate-800 dark:bg-slate-950"
+                  className="flex items-center justify-between gap-3 rounded-2xl border border-slate-200/80 bg-slate-50/70 p-4 dark:border-slate-800 dark:bg-slate-950/60"
                 >
-                  <div>
+                  <div className="min-w-0">
                     <p className="text-xl font-extrabold text-slate-900 dark:text-white">
                       {item.word}
                     </p>
-                    <p className="text-xs font-semibold text-slate-500">
+                    <p className="mt-0.5 text-xs font-semibold text-slate-500 dark:text-slate-400">
                       {item.ipa} • {item.hindi}
                     </p>
                   </div>
-                  <div className="flex gap-1.5">
+                  <div className="flex shrink-0 gap-1.5">
                     <button
                       type="button"
                       disabled={!ttsSupported}
                       onClick={() => speak(item.word, 'word')}
                       aria-label={`Listen to ${item.word}`}
-                      className="flex h-10 w-10 items-center justify-center rounded-xl bg-white text-emerald-700 shadow-2xs dark:bg-slate-800 dark:text-emerald-300"
+                      className="btn-tactile flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-white text-emerald-700 dark:border-slate-700 dark:bg-slate-800 dark:text-emerald-300"
                     >
                       <Volume2 className="h-4 w-4" />
                     </button>
@@ -191,7 +203,7 @@ export default function PronunciationMasterPage() {
                         type="button"
                         onClick={() => handleSpeakTarget(item.word)}
                         aria-label={`Speak ${item.word}`}
-                        className="flex h-10 w-10 items-center justify-center rounded-xl bg-teal-600 text-white"
+                        className="btn-tactile flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-600 text-white hover:bg-emerald-500"
                       >
                         <Mic className="h-4 w-4" />
                       </button>
@@ -201,93 +213,101 @@ export default function PronunciationMasterPage() {
               ))}
             </div>
 
-            <p className="mt-3 text-xs font-semibold text-amber-700 dark:text-amber-300">
+            <p className="rounded-xl bg-amber-50/80 px-3.5 py-2 text-xs font-semibold text-amber-800 dark:bg-amber-500/10 dark:text-amber-200">
               Tip: {activePair.tip}
             </p>
 
-            {spokenResult && (
-              <p className="mt-2 text-xs font-bold text-emerald-700 dark:text-emerald-300">
-                Target: {spokenResult.word} • Recognized: &ldquo;{spokenResult.spoken}&rdquo; • Est. Match: {spokenResult.score}%
+            {micError && (
+              <p className="text-xs font-semibold text-rose-600 dark:text-rose-400">
+                {micError}
               </p>
             )}
 
-            <div className="mt-5 border-t border-slate-200 pt-4 dark:border-slate-800">
+            {spokenResult && (
+              <FeedbackBanner
+                isCorrect={spokenResult.score >= 70}
+                title={`Recognized "${spokenResult.spoken}" for "${spokenResult.word}"`}
+                explanation={`Browser speech similarity: ${spokenResult.score}% (approximate recognition, not phonetic scoring).`}
+              />
+            )}
+
+            <div className="space-y-3 border-t border-slate-200/80 pt-4 dark:border-slate-800">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <p className="text-xs font-extrabold uppercase tracking-wider text-slate-600 dark:text-slate-300">
-                  Listen &amp; Identify Quiz
+                  Listen &amp; Identify
                 </p>
-                <button
-                  type="button"
-                  disabled={!ttsSupported}
-                  onClick={playQuizSound}
-                  className="btn-tactile inline-flex items-center gap-1.5 rounded-xl bg-emerald-600 px-3.5 py-2 text-xs font-bold text-white"
-                >
-                  <Volume2 className="h-4 w-4" />
-                  <span>Play Mystery Word</span>
-                </button>
+                <AudioControlBar
+                  supported={ttsSupported}
+                  isSpeaking={isSpeaking}
+                  onPlayNormal={playQuizSound}
+                  onStop={stop}
+                />
               </div>
 
-              <div className="mt-3 grid grid-cols-2 gap-3">
-                <button
-                  type="button"
+              <div className="grid grid-cols-2 gap-3">
+                <PracticeOptionButton
+                  label={activePair.wordA}
+                  selected={quizFeedback?.choice === 'A'}
+                  status={
+                    quizFeedback
+                      ? quizTarget === 'A'
+                        ? 'correct'
+                        : quizFeedback.choice === 'A'
+                        ? 'wrong'
+                        : 'default'
+                      : 'default'
+                  }
                   onClick={() => handlePairAnswer('A')}
-                  className="rounded-2xl border border-slate-200 bg-white py-3 text-sm font-extrabold text-slate-800 hover:border-emerald-400 dark:border-slate-700 dark:bg-slate-800 dark:text-white"
-                >
-                  {activePair.wordA}
-                </button>
-                <button
-                  type="button"
+                />
+                <PracticeOptionButton
+                  label={activePair.wordB}
+                  selected={quizFeedback?.choice === 'B'}
+                  status={
+                    quizFeedback
+                      ? quizTarget === 'B'
+                        ? 'correct'
+                        : quizFeedback.choice === 'B'
+                        ? 'wrong'
+                        : 'default'
+                      : 'default'
+                  }
                   onClick={() => handlePairAnswer('B')}
-                  className="rounded-2xl border border-slate-200 bg-white py-3 text-sm font-extrabold text-slate-800 hover:border-emerald-400 dark:border-slate-700 dark:bg-slate-800 dark:text-white"
-                >
-                  {activePair.wordB}
-                </button>
+                />
               </div>
 
               {quizFeedback && (
-                <p
-                  className={`mt-3 flex items-center gap-1.5 text-xs font-bold ${
-                    quizFeedback.correct ? 'text-emerald-600' : 'text-rose-600'
-                  }`}
-                >
-                  {quizFeedback.correct ? (
-                    <CheckCircle2 className="h-4 w-4" />
-                  ) : (
-                    <XCircle className="h-4 w-4" />
-                  )}
-                  <span>
-                    {quizFeedback.correct
+                <FeedbackBanner
+                  isCorrect={quizFeedback.correct}
+                  title={
+                    quizFeedback.correct
                       ? `Correct! That was "${quizFeedback.expected}".`
-                      : `Incorrect — the word was "${quizFeedback.expected}".`}
-                  </span>
-                </p>
+                      : `Not quite — that was "${quizFeedback.expected}".`
+                  }
+                />
               )}
             </div>
-          </div>
+          </StudioCard>
         </div>
       )}
 
       {tab === 'guides' && (
         <div className="space-y-3">
           {PRONUNCIATION_GUIDES.map((g) => (
-            <div
-              key={g.id}
-              className="rounded-3xl border border-slate-200/80 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900"
-            >
+            <StudioCard key={g.id} className="space-y-2">
               <h2 className="text-base font-extrabold text-slate-900 dark:text-white">
                 {g.title}
               </h2>
-              <p className="mt-1 text-xs font-bold text-emerald-600 dark:text-emerald-400">
+              <p className="text-xs font-bold text-emerald-600 dark:text-emerald-400">
                 {g.hindi}
               </p>
-              <p className="mt-2 rounded-xl bg-slate-50 p-3 text-xs font-semibold text-slate-800 dark:bg-slate-800 dark:text-slate-200">
+              <p className="rounded-xl bg-slate-50 px-3.5 py-2.5 text-xs font-semibold text-slate-800 dark:bg-slate-800/80 dark:text-slate-200">
                 {g.example}
               </p>
-              <p className="mt-2 text-xs text-slate-600 dark:text-slate-300">{g.tip}</p>
-            </div>
+              <p className="text-xs text-slate-600 dark:text-slate-300">{g.tip}</p>
+            </StudioCard>
           ))}
         </div>
       )}
-    </div>
+    </FluencyShell>
   );
 }

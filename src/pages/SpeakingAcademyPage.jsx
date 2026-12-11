@@ -30,6 +30,7 @@ import {
   WELCOME_MESSAGE_TEXT,
 } from '../utils/freeSpeakingEngine';
 import EmmaTeacher from '../components/speaking/EmmaTeacher';
+import FluencyShell from '../components/fluency/FluencyShell';
 
 const TEACHER_SETTINGS_KEY = 'shabdsetu_teacher_settings_v2';
 
@@ -599,44 +600,36 @@ export default function SpeakingAcademyPage() {
       : alexState;
 
   return (
-    <div className="mx-auto max-w-4xl space-y-3.5 pb-24 sm:space-y-4 sm:pb-8">
-      {/* Compact Top Header */}
-      <section className="animate-rise-in rounded-3xl border border-slate-800/80 bg-gradient-to-r from-[#0B1324] via-[#101C36] to-[#0D2129] px-4 py-3.5 text-white shadow-lg sm:px-5 sm:py-4">
-        <div className="flex items-center justify-between gap-3">
-          <div className="min-w-0">
-            <h1 className="truncate text-lg font-extrabold tracking-tight sm:text-xl">
-              Speaking Academy
-            </h1>
-            <p className="text-[11px] font-medium text-emerald-300/90">
-              {fluency.speaking.completedIds.length} completed • {Math.round(fluency.speaking.totalSeconds / 60)} min practiced
-            </p>
-          </div>
-
-          <div className="flex shrink-0 items-center gap-2">
-            <button
-              type="button"
-              onClick={() => updateTeacherSetting({ soundEnabled: !teacherSettings.soundEnabled })}
-              aria-label="Toggle teacher sound"
-              className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/15 bg-white/10 text-white hover:bg-white/20"
-            >
-              {teacherSettings.soundEnabled ? (
-                <Volume2 className="h-4 w-4 text-emerald-400" />
-              ) : (
-                <VolumeX className="h-4 w-4 text-slate-300" />
-              )}
-            </button>
-            <button
-              type="button"
-              onClick={() => setShowSettings((s) => !s)}
-              aria-label="Teacher voice and animation settings"
-              className="inline-flex h-9 items-center gap-1.5 rounded-xl border border-white/15 bg-white/10 px-2.5 text-xs font-extrabold text-white hover:bg-white/20"
-            >
-              <Settings className="h-4 w-4 text-emerald-400" />
-              <span className="hidden sm:inline">Settings</span>
-            </button>
-          </div>
+    <FluencyShell
+      title="Speaking Academy"
+      subtitle={`${fluency.speaking.completedIds.length} completed • ${Math.round(fluency.speaking.totalSeconds / 60)} min practiced`}
+      icon={Mic}
+      headerActions={
+        <div className="flex shrink-0 items-center gap-2">
+          <button
+            type="button"
+            onClick={() => updateTeacherSetting({ soundEnabled: !teacherSettings.soundEnabled })}
+            aria-label="Toggle teacher sound"
+            className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/15 bg-white/10 text-white hover:bg-white/20"
+          >
+            {teacherSettings.soundEnabled ? (
+              <Volume2 className="h-4 w-4 text-emerald-400" />
+            ) : (
+              <VolumeX className="h-4 w-4 text-slate-300" />
+            )}
+          </button>
+          <button
+            type="button"
+            onClick={() => setShowSettings((s) => !s)}
+            aria-label="Teacher voice and animation settings"
+            className="inline-flex h-9 items-center gap-1.5 rounded-xl border border-white/15 bg-white/10 px-2.5 text-xs font-extrabold text-white hover:bg-white/20"
+          >
+            <Settings className="h-4 w-4 text-emerald-400" />
+            <span className="hidden sm:inline">Settings</span>
+          </button>
         </div>
-      </section>
+      }
+    >
 
       {/* Mode Switcher Tabs */}
       <div className="grid grid-cols-2 gap-2 rounded-2xl border border-slate-200 bg-white p-1.5 shadow-xs dark:border-slate-800 dark:bg-slate-900">
@@ -1212,6 +1205,6 @@ export default function SpeakingAcademyPage() {
           </div>
         </section>
       )}
-    </div>
+    </FluencyShell>
   );
 }

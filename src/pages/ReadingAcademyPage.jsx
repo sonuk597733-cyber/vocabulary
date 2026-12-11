@@ -1,14 +1,21 @@
 import { useEffect, useRef, useState } from 'react';
-import { BookOpen, CheckCircle2, Timer, Volume2 } from 'lucide-react';
+import { BookOpen, Timer } from 'lucide-react';
 import { READING_PASSAGES } from '../data/fluency/listeningReadingData';
 import { useFluency } from '../context/FluencyContext';
 import { useVocab } from '../context/VocabContext';
 import { useSpeech } from '../hooks/useSpeech';
+import FluencyShell from '../components/fluency/FluencyShell';
+import {
+  AudioControlBar,
+  FeedbackBanner,
+  PracticeOptionButton,
+  StudioCard,
+} from '../components/fluency/StudioPrimitives';
 
 export default function ReadingAcademyPage() {
   const { settings } = useVocab();
   const { fluency, recordReading } = useFluency();
-  const { supported: ttsSupported, speak, stop } = useSpeech({
+  const { supported: ttsSupported, isSpeaking, speak, stop } = useSpeech({
     voiceURI: settings.voiceURI,
     rate: settings.speechRate,
   });
@@ -38,7 +45,7 @@ export default function ReadingAcademyPage() {
     const meaning = passage.wordGlossary?.[clean];
     setTappedWord({
       word: clean,
-      meaning: meaning || 'Tap highlighted emerald words for instant Hindi meaning.',
+      meaning: meaning || 'Tap highlighted emerald words for Hindi meaning.',
     });
     if (meaning) {
       recordReading(passage.id, { savedWord: { word: clean, meaning } });
@@ -56,25 +63,12 @@ export default function ReadingAcademyPage() {
   };
 
   return (
-    <div className="mx-auto max-w-4xl space-y-6 pb-8">
-      <section className="animate-rise-in rounded-3xl border-b-4 border-orange-600 bg-gradient-to-br from-amber-500 to-orange-500 p-5 text-white shadow-lg sm:p-6">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <div>
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-white/20 px-3 py-0.5 text-[11px] font-extrabold uppercase tracking-wider">
-              <BookOpen className="h-3.5 w-3.5" />
-              Reading Academy
-            </span>
-            <h1 className="mt-2 text-2xl font-extrabold sm:text-3xl">
-              Graded Stories &amp; Tap-to-Translate
-            </h1>
-          </div>
-          <span className="rounded-2xl bg-white/15 px-3.5 py-2 text-xs font-extrabold">
-            {fluency.reading.completedIds.length}/{READING_PASSAGES.length} Read
-            {fluency.reading.bestWpm > 0 ? ` • ${fluency.reading.bestWpm} WPM` : ''}
-          </span>
-        </div>
-      </section>
-
+    <FluencyShell
+      title="Reading Practice"
+      subtitle="Short passages & tap-to-translate"
+      icon={BookOpen}
+      statLabel={`${fluency.reading.completedIds.length}/${READING_PASSAGES.length} read`}
+    >
       <div className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1 no-scrollbar">
         {READING_PASSAGES.map((p) => (
           <button
@@ -84,7 +78,7 @@ export default function ReadingAcademyPage() {
             className={`shrink-0 rounded-xl px-3.5 py-2 text-xs font-extrabold transition ${
               p.id === passage.id
                 ? 'bg-[#0B1324] text-white dark:bg-emerald-500 dark:text-slate-950'
-                : 'border border-slate-200 bg-white text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200'
+                : 'border border-slate-200 bg-white text-slate-700 hover:border-emerald-300 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200'
             }`}
           >
             {p.level}: {p.category}
@@ -92,28 +86,27 @@ export default function ReadingAcademyPage() {
         ))}
       </div>
 
-      <article className="rounded-3xl border border-slate-200/80 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-6">
-        <div className="flex flex-wrap items-center justify-between gap-2">
+      <StudioCard className="space-y-5">
+        <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <span className="text-[11px] font-extrabold uppercase tracking-wider text-orange-600 dark:text-orange-400">
+            <span className="text-[11px] font-extrabold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
               {passage.level} • {passage.category} • {wordCount} words
             </span>
             <h2 className="mt-1 text-xl font-extrabold text-slate-900 dark:text-white">
               {passage.title}
             </h2>
           </div>
-          <button
-            type="button"
-            disabled={!ttsSupported}
-            onClick={() => speak(passage.text, 'example')}
-            className="btn-tactile inline-flex items-center gap-1.5 rounded-xl bg-emerald-600 px-3.5 py-2 text-xs font-bold text-white disabled:opacity-40"
-          >
-            <Volume2 className="h-4 w-4" />
-            <span>Read Aloud</span>
-          </button>
+
+          <AudioControlBar
+            supported={ttsSupported}
+            isSpeaking={isSpeaking}
+            onPlayNormal={() => speak(passage.text, 'example')}
+            onPlaySlow={() => speak(passage.text, 'example', { rate: 0.78 })}
+            onStop={stop}
+          />
         </div>
 
-        <p className="mt-4 text-base leading-relaxed text-slate-800 dark:text-slate-200">
+        <p className="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-4 text-base leading-relaxed text-slate-800 dark:border-slate-800 dark:bg-slate-950/60 dark:text-slate-200">
           {passage.text.split(' ').map((tok, i) => {
             const clean = tok.replace(/[^a-zA-Z’']/g, '').toLowerCase();
             const hasGlossary = Boolean(passage.wordGlossary?.[clean]);
@@ -125,7 +118,7 @@ export default function ReadingAcademyPage() {
                 className={`mr-1.5 inline rounded px-0.5 text-left transition ${
                   hasGlossary
                     ? 'bg-emerald-50 font-bold text-emerald-800 underline decoration-emerald-400 decoration-dotted underline-offset-4 hover:bg-emerald-100 dark:bg-emerald-500/15 dark:text-emerald-300'
-                    : 'hover:bg-slate-100 dark:hover:bg-slate-800'
+                    : 'hover:bg-slate-200/60 dark:hover:bg-slate-800'
                 }`}
               >
                 {tok}
@@ -135,8 +128,8 @@ export default function ReadingAcademyPage() {
         </p>
 
         {tappedWord && (
-          <div className="animate-pop-in mt-4 rounded-2xl border border-amber-200 bg-amber-50/80 p-3 text-xs dark:border-amber-500/20 dark:bg-amber-500/10">
-            <strong className="uppercase text-amber-900 dark:text-amber-200">
+          <div className="animate-pop-in rounded-2xl border border-emerald-200 bg-emerald-50/70 px-4 py-3 text-xs dark:border-emerald-500/25 dark:bg-emerald-500/10">
+            <strong className="uppercase text-emerald-800 dark:text-emerald-300">
               {tappedWord.word}:
             </strong>{' '}
             <span className="font-semibold text-slate-800 dark:text-slate-200">
@@ -145,26 +138,37 @@ export default function ReadingAcademyPage() {
           </div>
         )}
 
-        {/* Comprehension Quiz */}
-        <div className="mt-6 border-t border-slate-100 pt-5 dark:border-slate-800">
-          <p className="text-sm font-extrabold text-slate-900 dark:text-white">
-            Comprehension Check: {passage.quiz.question}
-          </p>
-          <div className="mt-3 space-y-2">
+        <div className="space-y-3 border-t border-slate-200/80 pt-5 dark:border-slate-800">
+          <div className="flex items-center justify-between gap-2">
+            <p className="text-sm font-extrabold text-slate-900 dark:text-white">
+              {passage.quiz.question}
+            </p>
+            {wpm && (
+              <span className="tabular-nums inline-flex items-center gap-1 rounded-full bg-slate-100 px-2.5 py-1 text-[11px] font-bold text-slate-700 dark:bg-slate-800 dark:text-slate-300">
+                <Timer className="h-3 w-3 text-emerald-500" />
+                {wpm} WPM
+              </span>
+            )}
+          </div>
+
+          <div className="space-y-2">
             {passage.quiz.options.map((opt) => (
-              <button
+              <PracticeOptionButton
                 key={opt}
-                type="button"
+                label={opt}
                 disabled={quizDone}
+                selected={selectedOpt === opt}
+                status={
+                  quizDone
+                    ? opt === passage.quiz.answer
+                      ? 'correct'
+                      : selectedOpt === opt
+                      ? 'wrong'
+                      : 'default'
+                    : 'default'
+                }
                 onClick={() => setSelectedOpt(opt)}
-                className={`flex w-full rounded-2xl border px-4 py-2.5 text-left text-xs font-bold transition sm:text-sm ${
-                  selectedOpt === opt
-                    ? 'border-emerald-500 bg-emerald-50 text-emerald-900 dark:bg-emerald-500/20 dark:text-emerald-200'
-                    : 'border-slate-200 bg-white text-slate-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200'
-                }`}
-              >
-                {opt}
-              </button>
+              />
             ))}
           </div>
 
@@ -173,27 +177,22 @@ export default function ReadingAcademyPage() {
               type="button"
               disabled={!selectedOpt}
               onClick={handleSubmitQuiz}
-              className="btn-tactile mt-4 rounded-2xl border-b-4 border-[#15803D] bg-[#22C55E] px-5 py-2.5 text-xs font-extrabold text-white disabled:opacity-40"
+              className="btn-tactile rounded-2xl bg-emerald-600 px-5 py-2.5 text-xs font-extrabold text-white transition hover:bg-emerald-500 disabled:opacity-40"
             >
               Submit Answer
             </button>
           ) : (
-            <div className="mt-4 flex flex-wrap items-center gap-3 rounded-2xl bg-emerald-50 p-3.5 text-xs font-bold text-emerald-900 dark:bg-emerald-500/15 dark:text-emerald-200">
-              <CheckCircle2 className="h-4 w-4 text-emerald-600" />
-              <span>
-                {selectedOpt === passage.quiz.answer
-                  ? 'Correct!'
-                  : `Correct answer: ${passage.quiz.answer}`}
-              </span>
-              {wpm && (
-                <span className="inline-flex items-center gap-1 rounded-full bg-white px-2.5 py-0.5 text-slate-700">
-                  <Timer className="h-3 w-3" /> {wpm} WPM
-                </span>
-              )}
-            </div>
+            <FeedbackBanner
+              isCorrect={selectedOpt === passage.quiz.answer}
+              title={
+                selectedOpt === passage.quiz.answer
+                  ? 'Correct! Great reading comprehension.'
+                  : `Correct answer: ${passage.quiz.answer}`
+              }
+            />
           )}
         </div>
-      </article>
-    </div>
+      </StudioCard>
+    </FluencyShell>
   );
 }

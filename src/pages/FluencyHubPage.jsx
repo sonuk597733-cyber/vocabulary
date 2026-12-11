@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import {
   AudioLines,
   BookOpen,
-  ChartNoAxesCombined,
   Check,
   ChevronRight,
   Clock,
@@ -16,6 +15,11 @@ import {
   Sparkles,
   Volume2,
 } from 'lucide-react';
+import {
+  CircularProgressRing,
+  MilestoneStrip,
+  WeeklyPracticeChart,
+} from '../components/fluency/FluencyProgressCharts';
 import {
   DEFAULT_ROUTINE_ITEMS,
   useFluency,
@@ -209,12 +213,6 @@ export default function FluencyHubPage() {
   );
 
   const weeklyBars = stats.weeklyProgress || [];
-  const totalWeeklyActivity = weeklyBars.reduce((acc, d) => acc + (d.count || 0), 0);
-  const maxWeekly = Math.max(5, ...weeklyBars.map((d) => d.count || 0));
-
-  const ringRadius = 32;
-  const ringCircumference = 2 * Math.PI * ringRadius;
-  const ringOffset = ringCircumference * (1 - dailyPct / 100);
 
   return (
     <div className="mx-auto max-w-4xl space-y-5 pb-24 sm:space-y-6 sm:pb-10">
@@ -314,43 +312,16 @@ export default function FluencyHubPage() {
           </div>
 
           {/* Daily Goal Progress Ring */}
-          <div className="flex items-center gap-3 self-start rounded-2xl border border-white/10 bg-white/5 px-4 py-3 sm:flex-col sm:self-center sm:px-5 sm:py-4">
-            <div className="relative flex h-20 w-20 items-center justify-center">
-              <svg className="h-20 w-20 -rotate-90" viewBox="0 0 80 80" aria-hidden="true">
-                <circle
-                  cx="40"
-                  cy="40"
-                  r={ringRadius}
-                  stroke="rgba(255,255,255,0.12)"
-                  strokeWidth="6"
-                  fill="none"
-                />
-                <circle
-                  cx="40"
-                  cy="40"
-                  r={ringRadius}
-                  stroke="#10B981"
-                  strokeWidth="6"
-                  strokeLinecap="round"
-                  fill="none"
-                  strokeDasharray={ringCircumference}
-                  strokeDashoffset={ringOffset}
-                  className="transition-all duration-700"
-                />
-              </svg>
-              <span className="tabular-nums absolute text-sm font-extrabold text-white">
-                {dailyPct}%
-              </span>
-            </div>
-            <div className="sm:text-center">
-              <p className="text-xs font-bold text-white">Daily Goal</p>
-              <p className="tabular-nums text-[11px] text-slate-400">
-                {todayRoutineIds.length}/{enabledRoutine.length} done
-              </p>
-            </div>
-          </div>
+          <CircularProgressRing
+            pct={dailyPct}
+            label="Daily Goal"
+            caption={`${todayRoutineIds.length}/${enabledRoutine.length} done`}
+          />
         </div>
       </section>
+
+      {/* Skill Milestones Strip */}
+      <MilestoneStrip fluency={fluency} stats={stats} />
 
       {/* Practice Experiences Grid */}
       <section className="space-y-3">
@@ -403,64 +374,7 @@ export default function FluencyHubPage() {
 
       {/* Progress Visualization + Daily Routine */}
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
-        {/* Weekly Practice Chart */}
-        <section className="rounded-3xl border border-slate-200/85 bg-white p-5 shadow-2xs dark:border-slate-800 dark:bg-slate-900">
-          <div className="flex items-center justify-between gap-2">
-            <div className="flex items-center gap-2">
-              <ChartNoAxesCombined className="h-4 w-4 text-emerald-500" />
-              <h2 className="text-sm font-extrabold text-slate-900 dark:text-white">
-                Your Progress
-              </h2>
-            </div>
-            <Link
-              to="/progress"
-              className="text-xs font-bold text-emerald-600 hover:underline dark:text-emerald-400"
-            >
-              Details
-            </Link>
-          </div>
-
-          {totalWeeklyActivity === 0 ? (
-            <div className="mt-5 flex flex-col items-center justify-center rounded-2xl border border-dashed border-slate-200 bg-slate-50/70 px-4 py-6 text-center dark:border-slate-800 dark:bg-slate-950/60">
-              <Mic2 className="h-6 w-6 text-emerald-500" />
-              <p className="mt-2 text-xs font-bold text-slate-700 dark:text-slate-200">
-                No activity recorded this week yet
-              </p>
-              <Link
-                to="/speaking"
-                className="mt-3 rounded-xl bg-emerald-600 px-3.5 py-1.5 text-xs font-extrabold text-white hover:bg-emerald-500"
-              >
-                Practice Today
-              </Link>
-            </div>
-          ) : (
-            <div className="mt-5 flex h-32 items-end justify-between gap-2 pt-2">
-              {weeklyBars.map((day) => {
-                const heightPct = Math.max(8, Math.round(((day.count || 0) / maxWeekly) * 100));
-                return (
-                  <div key={day.date} className="flex flex-1 flex-col items-center gap-1.5">
-                    <span className="tabular-nums text-[10px] font-bold text-slate-500 dark:text-slate-400">
-                      {day.count || 0}
-                    </span>
-                    <div className="flex h-20 w-full items-end justify-center">
-                      <div
-                        className={`w-full max-w-[26px] rounded-t-lg transition-all duration-500 ${
-                          day.count > 0
-                            ? 'bg-emerald-500'
-                            : 'bg-slate-100 dark:bg-slate-800'
-                        }`}
-                        style={{ height: `${heightPct}%` }}
-                      />
-                    </div>
-                    <span className="text-[11px] font-semibold text-slate-500 dark:text-slate-400">
-                      {day.label}
-                    </span>
-                  </div>
-                );
-              })}
-            </div>
-          )}
-        </section>
+        <WeeklyPracticeChart weeklyBars={weeklyBars} />
 
         {/* Daily Routine Checklist */}
         <section className="rounded-3xl border border-slate-200/85 bg-white p-5 shadow-2xs dark:border-slate-800 dark:bg-slate-900">
