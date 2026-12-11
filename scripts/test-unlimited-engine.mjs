@@ -21,6 +21,10 @@ import {
   CONVERSATION_CONTEXTS,
   generateNextConversationTurn,
 } from '../src/utils/generators/conversationGenerator.js';
+import {
+  generateFreeSpeakingTurn,
+  WELCOME_MESSAGE_TEXT,
+} from '../src/utils/freeSpeakingEngine.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -142,4 +146,27 @@ for (let t = 0; t < 12; t += 1) {
   assert.ok(turn.partnerText && turn.hindi && turn.suggestedReply);
 }
 
-console.log('✔ All 10 Unlimited Learning Engine tests passed (300+ dynamic generations verified).');
+// Free Speaking Studio engine checks
+assert.equal(WELCOME_MESSAGE_TEXT, 'Hi! What would you like to talk about today?');
+const fsTurn1 = generateFreeSpeakingTurn({
+  userText: 'i am agree with my boss yesterday i go to office',
+  speechConfidence: null,
+  usedFollowUps: [],
+  turnIndex: 0,
+});
+assert.ok(fsTurn1 && !fsTurn1.alexReplyText.includes('undefined'));
+assert.equal(fsTurn1.pronunciationScore, null, 'Must never invent pronunciation score for text input');
+assert.ok(fsTurn1.correctedSentence.includes('I agree'), 'Grammar correction must fix "i am agree"');
+assert.ok(fsTurn1.correctedSentence.includes('went'), 'Grammar correction must fix "yesterday i go"');
+assert.equal(fsTurn1.topicId, 'work', 'Follow-up must detect work context');
+
+const fsTurn2 = generateFreeSpeakingTurn({
+  userText: 'My job interview went well because I prepared.',
+  speechConfidence: 0.91,
+  usedFollowUps: [fsTurn1.followUp],
+  turnIndex: 1,
+});
+assert.equal(fsTurn2.pronunciationScore, 91, 'Real confidence > 0 maps to pronunciationScore');
+assert.notEqual(fsTurn2.followUp, fsTurn1.followUp, 'Follow-up must not repeat');
+
+console.log('✔ All Unlimited Learning & Free Speaking Studio tests passed.');
