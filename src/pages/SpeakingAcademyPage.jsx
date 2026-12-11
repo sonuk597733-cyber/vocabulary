@@ -80,7 +80,8 @@ export default function SpeakingAcademyPage() {
     }
     return generateNextSpeakingExercise(getSkillState('speaking'));
   });
-  const [alexState, setAlexState] = useState('idle'); // idle | talking | listening | thinking | happy | correcting | celebrating
+  const [alexState, setAlexState] = useState('idle'); // idle | greeting | speaking | listening | thinking | happy | encouraging | celebrating
+  const [greetingBanner, setGreetingBanner] = useState('');
   const [learnerInput, setLearnerInput] = useState('');
   const [isMicActive, setIsMicActive] = useState(false);
   const [isChecking, setIsChecking] = useState(false);
@@ -88,6 +89,8 @@ export default function SpeakingAcademyPage() {
   const [alexMicError, setAlexMicError] = useState('');
   const [sessionStats, setSessionStats] = useState({ attempted: 0, correct: 0 });
   const [sessionSeconds, setSessionSeconds] = useState(0);
+
+  const alexRecRef = useRef(null);
 
   // Free Speaking Studio state (persisted locally)
   const FREE_SESSION_KEY = 'shabdsetu_free_speaking_session_v1';
@@ -175,6 +178,48 @@ export default function SpeakingAcademyPage() {
     return `${m}:${String(s).padStart(2, '0')}`;
   };
 
+  // One-time natural human greeting when opening Speaking Academy
+  useEffect(() => {
+    const GREETING_KEY = 'shabdsetu_alex_greeted_v1';
+    const GREETING_TEXT =
+      "Hi! I'm Alex. It's great to see you. Let's practice English together!";
+    let alreadyGreeted = false;
+    try {
+      alreadyGreeted = window.sessionStorage.getItem(GREETING_KEY) === '1';
+    } catch {
+      // ignore
+    }
+    if (alreadyGreeted) return undefined;
+
+    try {
+      window.sessionStorage.setItem(GREETING_KEY, '1');
+    } catch {
+      // ignore
+    }
+
+    let cancelled = false;
+    const runGreeting = async () => {
+      setAlexState('greeting');
+      setGreetingBanner(GREETING_TEXT);
+      if (ttsSupported && teacherSettings.soundEnabled) {
+        await speakSequence([{ text: GREETING_TEXT, lang: 'en-US' }]);
+      }
+      if (!cancelled) {
+        setTimeout(() => {
+          if (!cancelled) {
+            setAlexState((prev) => (prev === 'greeting' ? 'idle' : prev));
+            setGreetingBanner('');
+          }
+        }, 1600);
+      }
+    };
+    runGreeting();
+
+    return () => {
+      cancelled = true;
+    };
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+
   // Speak only the Hindi prompt cleanly (no repetitive teacher intro)
   const playLessonPrompt = async () => {
     if (!ttsSupported || !teacherSettings.soundEnabled || !isValidSpeakingExercise(activeLesson)) {
@@ -182,9 +227,10 @@ export default function SpeakingAcademyPage() {
     }
     const hindiPrompt = safeText(activeLesson.hindi);
     if (!hindiPrompt) return;
-    setAlexState('talking');
+    setGreetingBanner('');
+    setAlexState('speaking');
     await speakSequence([{ text: hindiPrompt, lang: 'hi-IN' }]);
-    setAlexState((prev) => (prev === 'talking' ? 'idle' : prev));
+    setAlexState((prev) => (prev === 'speaking' ? 'idle' : prev));
   };
 
   useEffect(() => {
@@ -222,6 +268,7 @@ export default function SpeakingAcademyPage() {
       return;
     }
     stopTeacherSpeech();
+    setGreetingBanner('');
     setAlexMicError('');
     setFeedback(null);
 
@@ -230,6 +277,7 @@ export default function SpeakingAcademyPage() {
       rec.lang = 'en-US';
       rec.interimResults = false;
       rec.maxAlternatives = 1;
+      alexRecRef.current = rec;
       setIsMicActive(true);
       setAlexState('listening');
 
@@ -238,7 +286,8 @@ export default function SpeakingAcademyPage() {
         setIsMicActive(false);
         setLearnerInput(spoken);
         if (spoken) {
-          evaluateAnswer(spoken);
+          setAlexState('thinking');
+          setTimeout(() => evaluateAnswer(spoken), 180);
         } else {
           setAlexState('idle');
           setAlexMicError('No speech detected. Please try again.');
@@ -270,6 +319,7 @@ export default function SpeakingAcademyPage() {
   const evaluateAnswer = async (rawText) => {
     const clean = (rawText ?? learnerInput).trim();
     if (!clean || isChecking) return;
+    setGreetingBanner('');
     setIsChecking(true);
     setAlexState('thinking');
 
@@ -303,7 +353,7 @@ export default function SpeakingAcademyPage() {
       });
 
       if (teacherSettings.soundEnabled && ttsSupported) {
-        setAlexState('talking');
+        setAlexState('speaking');
         await speakSequence([{ text: reaction, lang: 'en-US' }]);
         setAlexState('happy');
       }
@@ -311,7 +361,7 @@ export default function SpeakingAcademyPage() {
       const reaction =
         ENCOURAGING_REACTIONS[(lessonIdx + clean.length) % ENCOURAGING_REACTIONS.length];
       setFeedback({ isCorrect: false, reaction });
-      setAlexState('correcting');
+      setAlexState('encouraging');
       setIsChecking(false);
       recordSpeaking(activeLesson.id, 8);
       recordUnlimitedSkillAttempt('speaking', {
@@ -324,11 +374,11 @@ export default function SpeakingAcademyPage() {
       });
 
       if (teacherSettings.soundEnabled && ttsSupported) {
-        setAlexState('talking');
+        setAlexState('speaking');
         await speakSequence([
           { text: activeLesson.expectedEnglish, lang: 'en-US' },
         ]);
-        setAlexState('correcting');
+        setAlexState('encouraging');
       }
     }
   };
@@ -350,6 +400,14 @@ export default function SpeakingAcademyPage() {
 
   useEffect(() => {
     return () => {
+      stopTeacherSpeech();
+      if (alexRecRef.current) {
+        try {
+          alexRecRef.current.stop();
+        } catch {
+          // ignore
+        }
+      }
       if (studioRecRef.current) {
         try {
           studioRecRef.current.stop();
@@ -358,7 +416,7 @@ export default function SpeakingAcademyPage() {
         }
       }
     };
-  }, []);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   const submitStudioMessage = async (rawText, speechConfidence = null) => {
     const clean = safeText(rawText ?? studioInput);
@@ -408,9 +466,9 @@ export default function SpeakingAcademyPage() {
     const wordCount = clean.split(/\s+/).filter(Boolean).length;
     recordSpeaking('free-speaking', Math.max(6, wordCount * 2));
 
-    const endState = reply.hasMistake ? 'correcting' : 'happy';
+    const endState = reply.hasMistake ? 'encouraging' : 'happy';
     if (teacherSettings.soundEnabled && ttsSupported) {
-      setAlexState('talking');
+      setAlexState('speaking');
       const speechQueue = reply.hasMistake
         ? [
             { text: reply.correctedSentence, lang: 'en-US' },
@@ -419,8 +477,14 @@ export default function SpeakingAcademyPage() {
         : [{ text: reply.alexReplyText, lang: 'en-US' }];
       await speakSequence(speechQueue);
       setAlexState(endState);
+      setTimeout(() => {
+        setAlexState((prev) => (prev === endState ? 'idle' : prev));
+      }, 1800);
     } else {
       setAlexState(endState);
+      setTimeout(() => {
+        setAlexState((prev) => (prev === endState ? 'idle' : prev));
+      }, 1800);
     }
   };
 
@@ -512,7 +576,14 @@ export default function SpeakingAcademyPage() {
     setStudioSession(createWelcomeSession());
   };
 
-  const effectiveAlexState = isSpeaking ? 'talking' : alexState;
+  const effectiveAlexState =
+    isMicActive || studioListening
+      ? 'listening'
+      : isSpeaking
+      ? alexState === 'greeting'
+        ? 'greeting'
+        : 'speaking'
+      : alexState;
 
   return (
     <div className="mx-auto max-w-4xl space-y-3.5 pb-24 sm:space-y-4 sm:pb-8">
@@ -765,11 +836,17 @@ export default function SpeakingAcademyPage() {
             <AlexTeacher
               state={effectiveAlexState}
               mouthShape={mouthShape}
+              isVoiceActive={isSpeaking}
               animationsEnabled={teacherSettings.animationsEnabled}
               className="h-32 w-32 shrink-0 sm:h-40 sm:w-40"
             />
 
             <div className="flex-1 space-y-3 text-center sm:text-left">
+              {greetingBanner && (
+                <p className="animate-pop-in rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-1.5 text-xs font-semibold text-emerald-800 dark:border-emerald-500/25 dark:bg-emerald-500/10 dark:text-emerald-200">
+                  {greetingBanner}
+                </p>
+              )}
               <p className="text-lg font-extrabold leading-snug text-slate-900 dark:text-white sm:text-xl">
                 {safeText(activeLesson?.hindi, 'कृपया नया प्रश्न लोड करें।')}
               </p>
@@ -963,6 +1040,7 @@ export default function SpeakingAcademyPage() {
                 <AlexTeacher
                   state={effectiveAlexState}
                   mouthShape={mouthShape}
+                  isVoiceActive={isSpeaking}
                   animationsEnabled={teacherSettings.animationsEnabled}
                   className="h-14 w-14"
                 />

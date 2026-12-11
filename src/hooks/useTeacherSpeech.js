@@ -28,11 +28,11 @@ export function useTeacherSpeech({
   const [voices, setVoices] = useState([]);
   const [isSpeaking, setIsSpeaking] = useState(false);
   const [speakingLang, setSpeakingLang] = useState(null);
-  const [mouthShape, setMouthShape] = useState('smile');
+  const [mouthShape, setMouthShape] = useState('closed');
 
   const mouthTimerRef = useRef(null);
   const mouthIndexRef = useRef(0);
-  const cancelledRef = useRef(false);
+  const sequenceTokenRef = useRef(0);
 
   useEffect(() => {
     if (!supported) return undefined;
@@ -42,6 +42,7 @@ export function useTeacherSpeech({
     loadVoices();
     window.speechSynthesis.addEventListener('voiceschanged', loadVoices);
     return () => {
+      sequenceTokenRef.current += 1;
       window.speechSynthesis.removeEventListener('voiceschanged', loadVoices);
       window.speechSynthesis.cancel();
       if (mouthTimerRef.current) clearInterval(mouthTimerRef.current);
@@ -63,21 +64,23 @@ export function useTeacherSpeech({
       clearInterval(mouthTimerRef.current);
       mouthTimerRef.current = null;
     }
-    setMouthShape('smile');
+    setMouthShape('closed');
   }, []);
 
   const startMouthAnimation = useCallback(() => {
-    stopMouthAnimation();
+    if (mouthTimerRef.current) {
+      clearInterval(mouthTimerRef.current);
+    }
     mouthIndexRef.current = 0;
     setMouthShape('slightly-open');
     mouthTimerRef.current = setInterval(() => {
       mouthIndexRef.current = (mouthIndexRef.current + 1) % MOUTH_CYCLE.length;
       setMouthShape(MOUTH_CYCLE[mouthIndexRef.current]);
-    }, 135);
-  }, [stopMouthAnimation]);
+    }, 115);
+  }, []);
 
   const stop = useCallback(() => {
-    cancelledRef.current = true;
+    sequenceTokenRef.current += 1;
     if (supported) {
       window.speechSynthesis.cancel();
     }
@@ -87,12 +90,13 @@ export function useTeacherSpeech({
   }, [supported, stopMouthAnimation]);
 
   const speakUtterance = useCallback(
-    (text, lang = 'en-US') =>
+    (text, lang = 'en-US', token) =>
       new Promise((resolve) => {
-        if (!supported || !soundEnabled || !text) {
+        if (!supported || !soundEnabled || !text || sequenceTokenRef.current !== token) {
           resolve(false);
           return;
         }
+
         const utterance = new SpeechSynthesisUtterance(text);
         utterance.lang = lang;
         utterance.rate = rate;
@@ -105,30 +109,60 @@ export function useTeacherSpeech({
         } else {
           const pickedEn =
             englishVoices.find((v) => v.voiceURI === englishVoiceURI) ||
+            englishVoices.find((v) => v.lang === 'en-US' && v.name.toLowerCase().includes('natural')) ||
             englishVoices.find((v) => v.lang === 'en-US') ||
             englishVoices[0];
           if (pickedEn) utterance.voice = pickedEn;
         }
 
+        let settled = false;
+        const finish = (ok) => {
+          if (settled) return;
+          settled = true;
+          clearTimeout(watchdog);
+          resolve(ok);
+        };
+
+        // Safety watchdog in case a browser drops onend
+        const maxDurationMs = Math.max(4500, text.length * 140);
+        const watchdog = setTimeout(() => {
+          finish(false);
+        }, maxDurationMs);
+
         utterance.onstart = () => {
+          if (sequenceTokenRef.current !== token) return;
           setIsSpeaking(true);
           setSpeakingLang(lang);
           startMouthAnimation();
         };
 
         utterance.onboundary = () => {
+          if (sequenceTokenRef.current !== token) return;
           mouthIndexRef.current = (mouthIndexRef.current + 1) % MOUTH_CYCLE.length;
           setMouthShape(MOUTH_CYCLE[mouthIndexRef.current]);
         };
 
+        utterance.onpause = () => {
+          stopMouthAnimation();
+        };
+
+        utterance.onresume = () => {
+          if (sequenceTokenRef.current === token) {
+            startMouthAnimation();
+          }
+        };
+
         utterance.onend = () => {
-          resolve(true);
+          finish(true);
         };
 
         utterance.onerror = () => {
-          resolve(false);
+          finish(false);
         };
 
+        if (window.speechSynthesis.paused) {
+          window.speechSynthesis.resume();
+        }
         window.speechSynthesis.speak(utterance);
       }),
     [
@@ -140,28 +174,43 @@ export function useTeacherSpeech({
       englishVoices,
       englishVoiceURI,
       startMouthAnimation,
+      stopMouthAnimation,
     ]
   );
 
   const speakSequence = useCallback(
     async (segments = []) => {
       if (!supported || !soundEnabled) return false;
-      cancelledRef.current = false;
+
+      // Cancel any previous playback immediately and claim a new sequence token
+      const token = sequenceTokenRef.current + 1;
+      sequenceTokenRef.current = token;
       window.speechSynthesis.cancel();
 
+      let spokeAny = false;
       for (const seg of segments) {
-        if (cancelledRef.current) break;
+        if (sequenceTokenRef.current !== token) break;
         if (!seg?.text) continue;
-        await speakUtterance(seg.text, seg.lang || 'en-US');
+        const ok = await speakUtterance(seg.text, seg.lang || 'en-US', token);
+        if (ok) spokeAny = true;
       }
 
-      setIsSpeaking(false);
-      setSpeakingLang(null);
-      stopMouthAnimation();
-      return true;
+      if (sequenceTokenRef.current === token) {
+        setIsSpeaking(false);
+        setSpeakingLang(null);
+        stopMouthAnimation();
+      }
+      return spokeAny;
     },
     [supported, soundEnabled, speakUtterance, stopMouthAnimation]
   );
+
+  // Stop playback immediately if sound is muted
+  useEffect(() => {
+    if (!soundEnabled) {
+      stop();
+    }
+  }, [soundEnabled, stop]);
 
   return {
     supported,
@@ -171,7 +220,6 @@ export function useTeacherSpeech({
     englishVoices,
     hindiVoices,
     hasHindiVoice: hindiVoices.length > 0,
-    hasEnglishVoice: englishVoices.length > 0,
     speakSequence,
     stop,
   };
