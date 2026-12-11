@@ -146,9 +146,9 @@ export function selectUniqueWithFallback({
   generators = [],
   maxAttemptsPerGenerator = 64,
 }) {
-  const seenSet = new Set(
-    (skillState?.recentHistory || []).map((h) => h.normalizedText)
-  );
+  const history = skillState?.recentHistory || [];
+  const seenIds = new Set(history.map((h) => h.id).filter(Boolean));
+  const seenSet = new Set(history.map((h) => h.normalizedText).filter(Boolean));
   const allowRepeat = Boolean(skillState?.allowRevisionRepeat);
   const weakestTopic = getWeakestTopic(skillState);
 
@@ -163,7 +163,9 @@ export function selectUniqueWithFallback({
       if (!candidate) continue;
       const norm = normalizeQuestionText(candidate.questionText);
       if (!norm) continue;
-      if (allowRepeat || !seenSet.has(norm)) {
+      const alreadySeen =
+        (candidate.id && seenIds.has(candidate.id)) || seenSet.has(norm);
+      if (allowRepeat || !alreadySeen) {
         return {
           ...candidate,
           normalizedText: norm,

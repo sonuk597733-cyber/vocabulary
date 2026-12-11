@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import {
   AlertCircle,
   CheckCircle2,
+  Loader2,
   MessageCircle,
   Mic,
   RotateCcw,
@@ -16,7 +17,6 @@ import {
 import {
   ENCOURAGING_REACTIONS,
   POSITIVE_REACTIONS,
-  TEACHER_GREETINGS,
 } from '../data/fluency/teacherLessonsData';
 import { useFluency } from '../context/FluencyContext';
 import { useTeacherSpeech } from '../hooks/useTeacherSpeech';
@@ -81,11 +81,13 @@ export default function SpeakingAcademyPage() {
     return generateNextSpeakingExercise(getSkillState('speaking'));
   });
   const [alexState, setAlexState] = useState('idle'); // idle | talking | listening | thinking | happy | correcting | celebrating
-  const [alexSpeechText, setAlexSpeechText] = useState('');
   const [learnerInput, setLearnerInput] = useState('');
   const [isMicActive, setIsMicActive] = useState(false);
-  const [feedback, setFeedback] = useState(null); // { isCorrect, score, reaction }
+  const [isChecking, setIsChecking] = useState(false);
+  const [feedback, setFeedback] = useState(null); // { isCorrect, reaction }
   const [alexMicError, setAlexMicError] = useState('');
+  const [sessionStats, setSessionStats] = useState({ attempted: 0, correct: 0 });
+  const [sessionSeconds, setSessionSeconds] = useState(0);
 
   // Free Speaking Studio state (persisted locally)
   const FREE_SESSION_KEY = 'shabdsetu_free_speaking_session_v1';
@@ -159,19 +161,29 @@ export default function SpeakingAcademyPage() {
     setTeacherSettings((prev) => ({ ...prev, ...patch }));
   };
 
-  // Speak lesson prompt when requested or autoSpeak enabled (no grammar topic leaked before answering)
+  // Track active session duration in seconds
+  useEffect(() => {
+    const id = setInterval(() => {
+      setSessionSeconds((s) => s + 1);
+    }, 1000);
+    return () => clearInterval(id);
+  }, []);
+
+  const formatSessionTime = (secs) => {
+    const m = Math.floor(secs / 60);
+    const s = secs % 60;
+    return `${m}:${String(s).padStart(2, '0')}`;
+  };
+
+  // Speak only the Hindi prompt cleanly (no repetitive teacher intro)
   const playLessonPrompt = async () => {
     if (!ttsSupported || !teacherSettings.soundEnabled || !isValidSpeakingExercise(activeLesson)) {
       return;
     }
-    const greeting = TEACHER_GREETINGS[lessonIdx % TEACHER_GREETINGS.length];
     const hindiPrompt = safeText(activeLesson.hindi);
-    setAlexSpeechText(hindiPrompt ? `${greeting} "${hindiPrompt}"` : greeting);
+    if (!hindiPrompt) return;
     setAlexState('talking');
-    await speakSequence([
-      { text: greeting, lang: 'hi-IN' },
-      { text: hindiPrompt, lang: 'hi-IN' },
-    ]);
+    await speakSequence([{ text: hindiPrompt, lang: 'hi-IN' }]);
     setAlexState((prev) => (prev === 'talking' ? 'idle' : prev));
   };
 
@@ -192,9 +204,7 @@ export default function SpeakingAcademyPage() {
     setFeedback(null);
     setLearnerInput('');
     setAlexMicError('');
-    const hindiPrompt = safeText(activeLesson?.hindi);
-    const greeting = TEACHER_GREETINGS[lessonIdx % TEACHER_GREETINGS.length];
-    setAlexSpeechText(hindiPrompt ? `${greeting} "${hindiPrompt}"` : greeting);
+    setIsChecking(false);
     if (teacherSettings.autoSpeak && teacherSettings.soundEnabled && tab === 'alex') {
       playLessonPrompt();
     } else {
@@ -259,7 +269,8 @@ export default function SpeakingAcademyPage() {
 
   const evaluateAnswer = async (rawText) => {
     const clean = (rawText ?? learnerInput).trim();
-    if (!clean) return;
+    if (!clean || isChecking) return;
+    setIsChecking(true);
     setAlexState('thinking');
 
     const normalized = clean.toLowerCase().replace(/[.,!?']/g, '').trim();
@@ -270,12 +281,17 @@ export default function SpeakingAcademyPage() {
     const score = variantMatch ? 100 : matchObj?.score ?? 0;
     const isCorrect = variantMatch || score >= 82;
 
+    setSessionStats((prev) => ({
+      attempted: prev.attempted + 1,
+      correct: prev.correct + (isCorrect ? 1 : 0),
+    }));
+
     if (isCorrect) {
       const reaction =
         POSITIVE_REACTIONS[(lessonIdx + clean.length) % POSITIVE_REACTIONS.length];
-      setFeedback({ isCorrect: true, score, reaction });
-      setAlexSpeechText(reaction);
-      setAlexState('celebrating');
+      setFeedback({ isCorrect: true, reaction });
+      setAlexState('happy');
+      setIsChecking(false);
       recordSpeaking(activeLesson.id, 12);
       recordUnlimitedSkillAttempt('speaking', {
         id: activeLesson.id,
@@ -289,14 +305,14 @@ export default function SpeakingAcademyPage() {
       if (teacherSettings.soundEnabled && ttsSupported) {
         setAlexState('talking');
         await speakSequence([{ text: reaction, lang: 'en-US' }]);
-        setAlexState('celebrating');
+        setAlexState('happy');
       }
     } else {
       const reaction =
         ENCOURAGING_REACTIONS[(lessonIdx + clean.length) % ENCOURAGING_REACTIONS.length];
-      setFeedback({ isCorrect: false, score, reaction });
-      setAlexSpeechText(`${reaction} ${activeLesson.explanationHindi}`);
+      setFeedback({ isCorrect: false, reaction });
       setAlexState('correcting');
+      setIsChecking(false);
       recordSpeaking(activeLesson.id, 8);
       recordUnlimitedSkillAttempt('speaking', {
         id: activeLesson.id,
@@ -310,8 +326,6 @@ export default function SpeakingAcademyPage() {
       if (teacherSettings.soundEnabled && ttsSupported) {
         setAlexState('talking');
         await speakSequence([
-          { text: reaction, lang: 'en-US' },
-          { text: activeLesson.explanationHindi, lang: 'hi-IN' },
           { text: activeLesson.expectedEnglish, lang: 'en-US' },
         ]);
         setAlexState('correcting');
@@ -501,28 +515,25 @@ export default function SpeakingAcademyPage() {
   const effectiveAlexState = isSpeaking ? 'talking' : alexState;
 
   return (
-    <div className="mx-auto max-w-4xl space-y-5 pb-8">
-      {/* Top Header */}
-      <section className="animate-rise-in rounded-3xl border-b-4 border-[#15803D] bg-gradient-to-br from-[#22C55E] to-[#16A34A] p-5 text-white shadow-lg sm:p-6">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <span className="inline-block rounded-full bg-white/20 px-3 py-0.5 text-[11px] font-extrabold uppercase tracking-wider">
-              Speaking Academy • Teacher Alex
-            </span>
-            <h1 className="mt-1.5 text-2xl font-extrabold sm:text-3xl">
-              Speak English With Alex
+    <div className="mx-auto max-w-4xl space-y-3.5 pb-24 sm:space-y-4 sm:pb-8">
+      {/* Compact Top Header */}
+      <section className="animate-rise-in rounded-2xl border-b-2 border-[#15803D] bg-gradient-to-r from-[#22C55E] to-[#16A34A] px-4 py-3 text-white shadow-md sm:px-5 sm:py-3.5">
+        <div className="flex items-center justify-between gap-3">
+          <div className="min-w-0">
+            <h1 className="truncate text-lg font-extrabold sm:text-xl">
+              Speaking Academy
             </h1>
-            <p className="mt-0.5 text-xs font-semibold text-emerald-50">
-              {fluency.speaking.completedIds.length} exercises • {Math.round(fluency.speaking.totalSeconds / 60)} min practiced
+            <p className="text-[11px] font-semibold text-emerald-50">
+              {fluency.speaking.completedIds.length} completed • {Math.round(fluency.speaking.totalSeconds / 60)} min practiced
             </p>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex shrink-0 items-center gap-2">
             <button
               type="button"
               onClick={() => updateTeacherSetting({ soundEnabled: !teacherSettings.soundEnabled })}
               aria-label="Toggle teacher sound"
-              className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/20 text-white hover:bg-white/30"
+              className="flex h-9 w-9 items-center justify-center rounded-xl bg-white/20 text-white hover:bg-white/30"
             >
               {teacherSettings.soundEnabled ? (
                 <Volume2 className="h-4 w-4" />
@@ -534,10 +545,10 @@ export default function SpeakingAcademyPage() {
               type="button"
               onClick={() => setShowSettings((s) => !s)}
               aria-label="Teacher voice and animation settings"
-              className="inline-flex h-10 items-center gap-1.5 rounded-xl bg-white/20 px-3 text-xs font-extrabold text-white hover:bg-white/30"
+              className="inline-flex h-9 items-center gap-1.5 rounded-xl bg-white/20 px-2.5 text-xs font-extrabold text-white hover:bg-white/30"
             >
               <Settings className="h-4 w-4" />
-              <span>Settings</span>
+              <span className="hidden sm:inline">Settings</span>
             </button>
           </div>
         </div>
@@ -708,14 +719,22 @@ export default function SpeakingAcademyPage() {
 
       {/* TAB A — TEACHER ALEX GUIDED SPEAKING */}
       {tab === 'alex' && (
-        <section className="space-y-5 rounded-3xl border border-slate-200/80 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-6">
-          {/* Exercise Controls (No grammar topic/tense label leaked before answering) */}
+        <section className="space-y-4 rounded-3xl border border-slate-200/80 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-5">
+          {/* Session Stats & Settings Bar (No grammar topic/tense label leaked before answering) */}
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="tabular-nums text-xs font-extrabold text-slate-500 dark:text-slate-400">
-              Question #{speakingSkill.totalAttempted + 1}
-            </span>
+            <div className="flex flex-wrap items-center gap-1.5 text-[11px] font-bold text-slate-600 dark:text-slate-300">
+              <span className="tabular-nums rounded-lg bg-slate-100 px-2 py-1 dark:bg-slate-800">
+                Attempted: {sessionStats.attempted}
+              </span>
+              <span className="tabular-nums rounded-lg bg-emerald-50 px-2 py-1 text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300">
+                Correct: {sessionStats.correct}
+              </span>
+              <span className="tabular-nums rounded-lg bg-slate-100 px-2 py-1 dark:bg-slate-800">
+                {formatSessionTime(sessionSeconds)}
+              </span>
+            </div>
 
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-1.5">
               <select
                 value={speakingSkill.difficulty}
                 onChange={(e) => setSkillDifficulty('speaking', e.target.value)}
@@ -731,41 +750,36 @@ export default function SpeakingAcademyPage() {
               <button
                 type="button"
                 onClick={() => toggleSkillRevisionMode('speaking')}
-                className="rounded-xl bg-slate-100 px-2.5 py-1 text-[11px] font-bold text-slate-700 dark:bg-slate-800 dark:text-slate-200"
+                title="When OFF, avoids repeating questions already attempted in your practice history"
+                className="rounded-xl bg-slate-100 px-2.5 py-1 text-[11px] font-bold text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
               >
-                {speakingSkill.allowRevisionRepeat ? 'Revision: ON' : 'No-Repeat: ON'}
+                {speakingSkill.allowRevisionRepeat
+                  ? 'Repeat questions: ON'
+                  : 'Repeat questions: OFF'}
               </button>
             </div>
           </div>
 
-          {/* Center Character + Speech Bubble */}
-          <div className="flex flex-col items-center gap-4 rounded-3xl bg-[#FAF8F5] p-5 dark:bg-slate-950/70 sm:flex-row sm:items-center">
+          {/* Teacher Alex + Single Hindi Prompt */}
+          <div className="flex flex-col items-center gap-4 rounded-2xl bg-[#FAF8F5] p-4 dark:bg-slate-950/70 sm:flex-row sm:items-center sm:p-5">
             <AlexTeacher
               state={effectiveAlexState}
               mouthShape={mouthShape}
               animationsEnabled={teacherSettings.animationsEnabled}
-              className="h-44 w-44 shrink-0"
+              className="h-32 w-32 shrink-0 sm:h-40 sm:w-40"
             />
 
             <div className="flex-1 space-y-3 text-center sm:text-left">
-              <div className="rounded-2xl border border-emerald-200/80 bg-white p-4 shadow-2xs dark:border-slate-800 dark:bg-slate-900">
-                <p className="text-xs font-bold text-emerald-600 dark:text-emerald-400">
-                  Alex says:
-                </p>
-                <p className="mt-1 text-sm font-semibold text-slate-700 dark:text-slate-200">
-                  {safeText(alexSpeechText, safeText(activeLesson?.introHindi))}
-                </p>
-                <p className="mt-2.5 text-lg font-extrabold text-slate-900 dark:text-white">
-                  &ldquo;{safeText(activeLesson?.hindi, 'कृपया नया प्रश्न लोड करें।')}&rdquo;
-                </p>
-              </div>
+              <p className="text-lg font-extrabold leading-snug text-slate-900 dark:text-white sm:text-xl">
+                {safeText(activeLesson?.hindi, 'कृपया नया प्रश्न लोड करें।')}
+              </p>
 
               <div className="flex flex-wrap items-center justify-center gap-2 sm:justify-start">
                 <button
                   type="button"
                   disabled={!ttsSupported || !teacherSettings.soundEnabled}
                   onClick={playLessonPrompt}
-                  className="btn-tactile inline-flex items-center gap-1.5 rounded-xl bg-emerald-600 px-3.5 py-2 text-xs font-bold text-white disabled:opacity-40"
+                  className="btn-tactile inline-flex items-center gap-1.5 rounded-xl bg-emerald-600 px-3.5 py-2 text-xs font-bold text-white hover:bg-emerald-500 disabled:opacity-40"
                 >
                   <Volume2 className="h-4 w-4" />
                   <span>{isSpeaking ? 'Speaking...' : 'Listen / Replay'}</span>
@@ -791,28 +805,28 @@ export default function SpeakingAcademyPage() {
             </div>
           </div>
 
-          {/* Microphone + Recognized Sentence Input */}
-          <div className="flex flex-col items-center gap-3 rounded-2xl border border-slate-200/80 p-4 dark:border-slate-800">
+          {/* Microphone + Enter-Submittable Input */}
+          <div className="flex flex-col items-center gap-3 rounded-2xl border border-slate-200/80 p-3.5 dark:border-slate-800 sm:p-4">
             <button
               type="button"
               disabled={!recognitionSupported || isMicActive}
               onClick={handleAlexMic}
               aria-label="Speak your English answer"
-              className={`btn-tactile flex h-16 w-16 items-center justify-center rounded-full border-b-4 text-white shadow-md transition disabled:opacity-45 ${
+              className={`btn-tactile flex h-14 w-14 items-center justify-center rounded-full border-b-4 text-white shadow-md transition disabled:opacity-45 sm:h-16 sm:w-16 ${
                 isMicActive
                   ? 'animate-pulse-ring border-rose-700 bg-rose-500'
                   : 'border-[#15803D] bg-[#22C55E] hover:bg-emerald-400'
               }`}
             >
-              <Mic className="h-7 w-7" />
+              <Mic className="h-6 w-6 sm:h-7 sm:w-7" />
             </button>
 
-            <p className="text-xs font-bold text-slate-600 dark:text-slate-300">
+            <p className="text-center text-xs font-bold text-slate-600 dark:text-slate-300">
               {!recognitionSupported
-                ? 'Speech recognition unavailable — type your English translation below'
+                ? 'Speech recognition unavailable — type your English answer below'
                 : isMicActive
                 ? 'Alex is listening... speak in English'
-                : 'Tap mic & speak the English sentence'}
+                : 'Tap mic or type your English response'}
             </p>
 
             {alexMicError && (
@@ -822,26 +836,45 @@ export default function SpeakingAcademyPage() {
               </p>
             )}
 
-            <div className="flex w-full min-w-0 gap-2">
+            <form
+              onSubmit={(e) => {
+                e.preventDefault();
+                if (!isChecking && learnerInput.trim()) {
+                  evaluateAnswer();
+                }
+              }}
+              className="flex w-full min-w-0 gap-2"
+            >
               <input
                 type="text"
                 value={learnerInput}
                 onChange={(e) => setLearnerInput(e.target.value)}
-                placeholder="Your English sentence..."
-                className="min-w-0 flex-1 rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+                placeholder="Say or type in English..."
+                aria-label="Your English answer"
+                className="min-w-0 flex-1 rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-emerald-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
               />
               <button
-                type="button"
-                disabled={!learnerInput.trim()}
-                onClick={() => evaluateAnswer()}
-                className="btn-tactile shrink-0 rounded-xl border-b-4 border-[#15803D] bg-[#22C55E] px-4 py-2 text-xs font-extrabold text-white disabled:opacity-40"
+                type="submit"
+                disabled={!learnerInput.trim() || isChecking}
+                className={`inline-flex shrink-0 items-center gap-1.5 rounded-xl px-4 py-2.5 text-xs font-extrabold transition ${
+                  !learnerInput.trim() || isChecking
+                    ? 'cursor-not-allowed bg-slate-200 text-slate-400 dark:bg-slate-800 dark:text-slate-500'
+                    : 'btn-tactile border-b-2 border-[#15803D] bg-[#22C55E] text-white shadow-sm hover:bg-emerald-500 focus:outline-none focus:ring-2 focus:ring-emerald-400'
+                }`}
               >
-                Check
+                {isChecking ? (
+                  <>
+                    <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                    <span>Checking...</span>
+                  </>
+                ) : (
+                  <span>Check</span>
+                )}
               </button>
-            </div>
+            </form>
           </div>
 
-          {/* Feedback Area */}
+          {/* Concise Honest Feedback Area */}
           {feedback && (
             <div
               className={`animate-pop-in space-y-2.5 rounded-2xl border p-4 ${
@@ -850,50 +883,56 @@ export default function SpeakingAcademyPage() {
                   : 'border-amber-200 bg-amber-50 text-amber-950 dark:border-amber-500/20 dark:bg-amber-500/10 dark:text-amber-100'
               }`}
             >
-              <div className="flex items-center justify-between gap-2">
-                <p className="flex items-center gap-1.5 text-sm font-extrabold">
-                  <CheckCircle2
-                    className={`h-4 w-4 ${
-                      feedback.isCorrect ? 'text-emerald-600' : 'text-amber-600'
-                    }`}
-                  />
-                  <span>{feedback.reaction}</span>
-                </p>
-                <span className="tabular-nums rounded-full bg-white/80 px-2.5 py-0.5 text-xs font-extrabold text-slate-800">
-                  {feedback.score}% match
-                </span>
-              </div>
-
-              <p className="text-xs font-semibold">
-                Correct English:{' '}
-                <strong className="text-sm">{activeLesson.expectedEnglish}</strong>
+              <p className="flex items-center gap-1.5 text-sm font-extrabold">
+                <CheckCircle2
+                  className={`h-4 w-4 ${
+                    feedback.isCorrect ? 'text-emerald-600' : 'text-amber-600'
+                  }`}
+                />
+                <span>{feedback.isCorrect ? feedback.reaction : 'Let’s refine that:'}</span>
               </p>
-              <p className="text-xs">{activeLesson.explanationHindi}</p>
+
+              {!feedback.isCorrect && (
+                <>
+                  <p className="text-xs font-semibold">
+                    Correct English:{' '}
+                    <strong className="text-sm">{activeLesson.expectedEnglish}</strong>
+                  </p>
+                  <p className="text-xs">
+                    <span className="font-bold">Hindi Tip: </span>
+                    {activeLesson.explanationHindi}
+                  </p>
+                </>
+              )}
 
               <div className="flex flex-wrap gap-2 pt-1">
-                <button
-                  type="button"
-                  disabled={!ttsSupported}
-                  onClick={() =>
-                    speakSequence([{ text: activeLesson.expectedEnglish, lang: 'en-US' }])
-                  }
-                  className="inline-flex items-center gap-1.5 rounded-xl bg-white px-3 py-1.5 text-xs font-bold text-slate-800 shadow-2xs"
-                >
-                  <Volume2 className="h-3.5 w-3.5 text-emerald-600" />
-                  <span>Hear Correct English</span>
-                </button>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setFeedback(null);
-                    setLearnerInput('');
-                    setAlexState('idle');
-                  }}
-                  className="inline-flex items-center gap-1 rounded-xl bg-white px-3 py-1.5 text-xs font-bold text-slate-800 shadow-2xs"
-                >
-                  <RotateCcw className="h-3.5 w-3.5" />
-                  <span>Repeat</span>
-                </button>
+                {!feedback.isCorrect && (
+                  <>
+                    <button
+                      type="button"
+                      disabled={!ttsSupported}
+                      onClick={() =>
+                        speakSequence([{ text: activeLesson.expectedEnglish, lang: 'en-US' }])
+                      }
+                      className="inline-flex items-center gap-1.5 rounded-xl bg-white px-3 py-1.5 text-xs font-bold text-slate-800 shadow-2xs"
+                    >
+                      <Volume2 className="h-3.5 w-3.5 text-emerald-600" />
+                      <span>Hear Correct English</span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setFeedback(null);
+                        setLearnerInput('');
+                        setAlexState('idle');
+                      }}
+                      className="inline-flex items-center gap-1 rounded-xl bg-white px-3 py-1.5 text-xs font-bold text-slate-800 shadow-2xs"
+                    >
+                      <RotateCcw className="h-3.5 w-3.5" />
+                      <span>Repeat</span>
+                    </button>
+                  </>
+                )}
                 <button
                   type="button"
                   onClick={() => {
@@ -1063,8 +1102,8 @@ export default function SpeakingAcademyPage() {
                 onChange={(e) => setStudioInput(e.target.value)}
                 placeholder={
                   recognitionSupported
-                    ? 'Speak or type anything in English...'
-                    : 'Type your English message here...'
+                    ? 'Speak or type in English...'
+                    : 'Type in English...'
                 }
                 className="min-w-0 flex-1 rounded-2xl border border-white/15 bg-slate-900 px-4 py-2.5 text-sm text-white placeholder-slate-400 focus:border-emerald-400 focus:outline-none"
               />

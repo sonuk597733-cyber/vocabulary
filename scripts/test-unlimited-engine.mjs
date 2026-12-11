@@ -44,6 +44,7 @@ for (let i = 0; i < 60; i += 1) {
   assert.ok(isValidSpeakingExercise(q), 'Speaking exercise must pass contract validation');
   assert.ok(q.hindi && q.questionHindi && q.questionText, 'Hindi fields must all be populated');
   assert.ok(!String(q.hindi).includes('undefined'), 'Hindi must never contain undefined');
+  assert.ok(!String(q.hindi).includes('/'), `Hindi must never contain gender slashes: ${q.hindi}`);
   assert.ok(!String(q.english).includes('undefined'), 'English must never contain undefined');
   assert.ok(q.english && q.expectedEnglish && q.explanation, 'English & explanation must exist');
   if (!q.isFallback) {
