@@ -69,8 +69,8 @@ export default function HomeQuickAccess({ stats, activeContinueDay }) {
   ];
 
   const EXTRA_LINKS = [
-    { to: '/words', label: 'All Words', icon: BookOpen },
-    { to: '/favorites', label: 'Favorites', icon: Heart },
+    { to: '/fluency', label: 'Fluency Hub', icon: BookOpen },
+    { to: '/tongue-twisters', label: 'Twisters', icon: RotateCcw },
     { to: '/achievements', label: 'Trophies', icon: Trophy },
     { to: '/statistics', label: 'Stats', icon: BarChart3 },
   ];

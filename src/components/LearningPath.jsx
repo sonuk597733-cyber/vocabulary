@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { ArrowUp, Lock } from 'lucide-react';
+import { Lock } from 'lucide-react';
 import { CURRICULUM_STAGES } from '../data/vocabulary';
 import StageSection from './learning/StageSection';
 
@@ -19,10 +19,6 @@ export default function LearningPath({ days = [] }) {
   const stageDays = days.filter(
     (d) => d.day >= stageMeta.startDay && d.day <= stageMeta.endDay
   );
-
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
 
   return (
     <div className="relative space-y-5 pb-8">
@@ -60,16 +56,6 @@ export default function LearningPath({ days = [] }) {
         stageDays={stageDays}
         currentNodeRef={currentNodeRef}
       />
-
-      {/* Floating Scroll-to-Top Action */}
-      <button
-        type="button"
-        onClick={scrollToTop}
-        aria-label="Scroll to top"
-        className="fixed bottom-24 right-4 z-30 flex h-11 w-11 items-center justify-center rounded-2xl border border-slate-200 bg-white text-sky-500 shadow-lg transition hover:bg-slate-50 active:scale-90 dark:border-slate-700 dark:bg-slate-900 dark:text-sky-400 lg:bottom-8 lg:right-8"
-      >
-        <ArrowUp className="h-5 w-5 stroke-[2.5]" />
-      </button>
     </div>
   );
 }

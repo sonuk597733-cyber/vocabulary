@@ -4,6 +4,7 @@ import LearningHeader from './LearningHeader';
 import MobileBottomNavigation from './MobileBottomNavigation';
 import XPToast from './XPToast';
 import AchievementUnlockModal from './AchievementUnlockModal';
+import ScrollToTopButton from './ScrollToTopButton';
 
 export default function Layout() {
   const { pathname } = useLocation();
@@ -24,6 +25,7 @@ export default function Layout() {
       </div>
 
       <MobileBottomNavigation />
+      <ScrollToTopButton />
       <XPToast />
       <AchievementUnlockModal />
     </div>

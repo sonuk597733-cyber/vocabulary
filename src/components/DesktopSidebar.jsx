@@ -3,14 +3,23 @@ import { UserButton } from '@clerk/react';
 import {
   BarChart3,
   BookOpen,
+  BookOpenText,
   Compass,
+  FileText,
+  Flame,
+  GraduationCap,
+  Headphones,
   Heart,
   HelpCircle,
   Home,
   LogIn,
+  MessageSquare,
+  Mic,
   RotateCcw,
+  Sparkles,
   Trophy,
   User,
+  Volume2,
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { useVocab } from '../context/VocabContext';
@@ -44,6 +53,17 @@ const SECONDARY_NAV = [
   { to: '/words', label: 'Words', icon: BookOpen },
   { to: '/favorites', label: 'Saved', icon: Heart },
   { to: '/revision', label: 'Revise', icon: RotateCcw },
+];
+
+const FLUENCY_NAV = [
+  { to: '/fluency', label: 'Fluency Hub', icon: Sparkles },
+  { to: '/tongue-twisters', label: 'Tongue Twisters', icon: Flame },
+  { to: '/pronunciation', label: 'Pronunciation', icon: Volume2 },
+  { to: '/speaking', label: 'Speaking', icon: Mic },
+  { to: '/conversation', label: 'Conversation', icon: MessageSquare },
+  { to: '/listening', label: 'Listening', icon: Headphones },
+  { to: '/reading', label: 'Reading', icon: FileText },
+  { to: '/grammar', label: 'Grammar', icon: GraduationCap },
 ];
 
 export default function DesktopSidebar() {
@@ -80,6 +100,30 @@ export default function DesktopSidebar() {
               </NavLink>
             );
           })}
+        </div>
+
+        <div>
+          <p className="px-3.5 text-[11px] font-bold uppercase tracking-wider text-slate-500">
+            Fluency Academies
+          </p>
+          <div className="mt-1.5 space-y-1">
+            {FLUENCY_NAV.map(({ to, label, icon: Icon }) => (
+              <NavLink
+                key={to}
+                to={to}
+                className={({ isActive }) =>
+                  `flex items-center gap-3 rounded-xl px-3.5 py-2 text-sm font-semibold transition ${
+                    isActive
+                      ? 'bg-slate-800 text-emerald-400'
+                      : 'text-slate-300 hover:bg-slate-800/80 hover:text-white'
+                  }`
+                }
+              >
+                <Icon className="h-4 w-4 shrink-0" />
+                <span className="truncate">{label}</span>
+              </NavLink>
+            ))}
+          </div>
         </div>
 
         <div>

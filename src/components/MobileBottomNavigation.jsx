@@ -1,5 +1,5 @@
 import { NavLink, useLocation } from 'react-router-dom';
-import { BookOpen, Compass, HelpCircle, Home, User } from 'lucide-react';
+import { BookOpen, Compass, Home, Sparkles, User } from 'lucide-react';
 
 const MOBILE_TABS = [
   {
@@ -15,19 +15,28 @@ const MOBILE_TABS = [
     match: (p) => p.startsWith('/daily') || p.startsWith('/learn'),
   },
   {
+    to: '/fluency',
+    label: 'Fluency',
+    icon: Sparkles,
+    match: (p) =>
+      p.startsWith('/fluency') ||
+      p.startsWith('/tongue-twisters') ||
+      p.startsWith('/pronunciation') ||
+      p.startsWith('/speaking') ||
+      p.startsWith('/conversation') ||
+      p.startsWith('/listening') ||
+      p.startsWith('/reading') ||
+      p.startsWith('/grammar'),
+  },
+  {
     to: '/words',
     label: 'Words',
     icon: BookOpen,
     match: (p) =>
       p.startsWith('/words') ||
       p.startsWith('/favorites') ||
-      p.startsWith('/revision'),
-  },
-  {
-    to: '/quiz',
-    label: 'Practice',
-    icon: HelpCircle,
-    match: (p) => p.startsWith('/quiz'),
+      p.startsWith('/revision') ||
+      p.startsWith('/quiz'),
   },
   {
     to: '/profile',

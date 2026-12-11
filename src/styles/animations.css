@@ -158,6 +158,21 @@
   animation: shake-x 320ms ease-in-out;
 }
 
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-rise-in {
+  animation: rise-in 320ms var(--ease-spring) both;
+}
+
 .wave-bar {
   transform-origin: bottom;
   animation: wave-bar 0.7s ease-in-out infinite;
