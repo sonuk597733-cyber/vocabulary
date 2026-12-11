@@ -1,47 +1,33 @@
 import { useEffect, useState } from 'react';
+import { Sparkles } from 'lucide-react';
+import alexPortrait from '../../assets/alex-teacher.jpg';
 
-const MOUTH_PATHS = {
-  closed: {
-    d: 'M78 103 Q90 105 102 103',
-    fill: 'none',
-    stroke: '#1E293B',
-    strokeWidth: '3',
-  },
-  'slightly-open': {
-    d: 'M79 102 Q90 100 101 102 Q101 109 90 109 Q79 109 79 102 Z',
-    fill: '#7F1D1D',
-    stroke: '#1E293B',
-    strokeWidth: '2',
-  },
-  open: {
-    d: 'M78 100 Q90 98 102 100 Q103 114 90 114 Q77 114 78 100 Z',
-    fill: '#7F1D1D',
-    stroke: '#1E293B',
-    strokeWidth: '2',
-  },
-  wide: {
-    d: 'M75 101 Q90 99 105 101 Q104 111 90 112 Q76 111 75 101 Z',
-    fill: '#7F1D1D',
-    stroke: '#1E293B',
-    strokeWidth: '2',
-  },
-  smile: {
-    d: 'M76 101 Q90 113 104 101',
-    fill: 'none',
-    stroke: '#0F172A',
-    strokeWidth: '3.2',
-  },
+const MOUTH_HEIGHT_CLASS = {
+  closed: 'h-1 w-4 opacity-50',
+  'slightly-open': 'h-2.5 w-4 opacity-85',
+  open: 'h-4 w-5 opacity-95',
+  wide: 'h-3 w-6 opacity-90',
+  smile: 'h-1.5 w-5 opacity-70',
+};
+
+const STATE_RING = {
+  idle: 'ring-emerald-400/35 shadow-[0_10px_28px_rgba(16,185,129,0.18)]',
+  talking: 'ring-emerald-400 shadow-[0_0_28px_rgba(16,185,129,0.45)]',
+  listening: 'ring-emerald-400 shadow-[0_0_28px_rgba(52,211,153,0.45)]',
+  thinking: 'ring-sky-400/60 shadow-[0_0_24px_rgba(56,189,248,0.28)]',
+  happy: 'ring-emerald-400 shadow-[0_0_26px_rgba(34,197,94,0.4)]',
+  correcting: 'ring-amber-400/75 shadow-[0_0_24px_rgba(251,191,36,0.3)]',
+  celebrating: 'ring-amber-300 shadow-[0_0_32px_rgba(251,191,36,0.45)]',
 };
 
 export default function AlexTeacher({
   state = 'idle', // 'idle' | 'talking' | 'listening' | 'thinking' | 'happy' | 'correcting' | 'celebrating'
   mouthShape = 'smile', // 'closed' | 'slightly-open' | 'open' | 'wide' | 'smile'
   animationsEnabled = true,
-  className = 'h-48 w-48',
+  className = 'h-44 w-44',
 }) {
   const [blinking, setBlinking] = useState(false);
 
-  // Natural blinking in all active states
   useEffect(() => {
     if (!animationsEnabled) {
       setBlinking(false);
@@ -50,199 +36,107 @@ export default function AlexTeacher({
     const interval = setInterval(() => {
       setBlinking(true);
       setTimeout(() => setBlinking(false), 140);
-    }, 3600);
+    }, 3800);
     return () => clearInterval(interval);
   }, [animationsEnabled]);
 
-  const activeMouth =
-    state === 'talking'
-      ? MOUTH_PATHS[mouthShape] || MOUTH_PATHS['slightly-open']
-      : state === 'happy' || state === 'celebrating'
-      ? MOUTH_PATHS.smile
-      : state === 'thinking' || state === 'correcting'
-      ? MOUTH_PATHS.closed
-      : MOUTH_PATHS.smile;
-
-  const headTransform = !animationsEnabled
+  const portraitMotion = !animationsEnabled
     ? ''
     : state === 'listening'
-    ? 'rotate(-4deg) translateY(-1px)'
+    ? '-rotate-2 scale-[1.03]'
     : state === 'thinking'
-    ? 'rotate(4deg) translateY(-2px)'
-    : state === 'celebrating'
-    ? 'translateY(-4px)'
+    ? 'rotate-2 scale-[1.02]'
     : state === 'talking'
-    ? 'translateY(-1px)'
-    : '';
-
-  const handTransform = !animationsEnabled
-    ? ''
+    ? 'scale-[1.03] -translate-y-0.5'
     : state === 'happy' || state === 'celebrating'
-    ? 'translateY(-10px) rotate(-14deg)'
-    : state === 'talking' || state === 'correcting'
-    ? 'translateY(-5px) rotate(-6deg)'
-    : '';
+    ? 'scale-[1.04] -translate-y-1'
+    : state === 'correcting'
+    ? '-rotate-1 scale-[1.01]'
+    : 'animate-float';
+
+  const voiceWaveHeight =
+    state === 'talking'
+      ? MOUTH_HEIGHT_CLASS[mouthShape] || MOUTH_HEIGHT_CLASS['slightly-open']
+      : 'h-1 w-3 opacity-0';
 
   return (
-    <div className={`relative inline-flex items-center justify-center ${className}`}>
-      {/* Listening Waves */}
+    <div
+      className={`relative inline-flex shrink-0 items-center justify-center select-none ${className}`}
+      role="img"
+      aria-label={`Alex English teacher (${state})`}
+    >
+      {/* Listening Sonar Rings */}
       {state === 'listening' && animationsEnabled && (
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 flex items-center justify-center"
+          className="pointer-events-none absolute -inset-2 flex items-center justify-center"
         >
-          <span className="h-36 w-36 animate-ping rounded-full border-2 border-emerald-400/35" />
-          <span className="absolute h-44 w-44 animate-pulse rounded-full border border-teal-400/25" />
+          <span className="h-full w-full animate-ping rounded-3xl border-2 border-emerald-400/40" />
+          <span className="absolute -inset-1 animate-pulse rounded-3xl border border-emerald-300/30" />
         </div>
       )}
 
-      {/* Celebrating Stars */}
-      {state === 'celebrating' && animationsEnabled && (
-        <div aria-hidden="true" className="pointer-events-none absolute inset-0">
-          <span className="animate-bounce absolute left-2 top-3 text-lg text-amber-400">★</span>
-          <span className="animate-bounce absolute right-2 top-4 text-base text-emerald-400">✦</span>
-          <span className="animate-pulse absolute right-6 bottom-10 text-sm text-amber-300">★</span>
-        </div>
-      )}
-
-      <svg
-        viewBox="0 0 180 190"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-        className={`h-full w-full ${animationsEnabled && state === 'idle' ? 'animate-float' : ''}`}
-        role="img"
-        aria-label={`Alex English teacher (${state})`}
-      >
-        {/* Ground Shadow */}
-        <ellipse cx="90" cy="180" rx="52" ry="7" className="fill-slate-900/10 dark:fill-black/35" />
-
-        {/* Torso / Emerald Educator Blazer */}
-        <path
-          d="M36 176 C36 138 56 124 90 124 C124 124 144 138 144 176 Z"
-          fill="#059669"
-        />
-        {/* Inner Crisp White Collar & Navy Tie/Accent */}
-        <path d="M74 124 L90 152 L106 124 Z" fill="#F8FAFC" />
-        <path d="M86 136 L90 164 L94 136 L90 130 Z" fill="#0B1324" />
-        {/* ShabdSetu Lapel Badge */}
-        <circle cx="115" cy="149" r="6.5" fill="#FBBF24" />
-        <path d="M111.5 149.5 Q115 145.5 118.5 149.5" stroke="#0B1324" strokeWidth="1.8" strokeLinecap="round" />
-
-        {/* Expressive Hand Gesture */}
-        <g
-          style={{
-            transform: handTransform,
-            transformOrigin: '138px 150px',
-            transition: 'transform 220ms ease',
-          }}
-        >
-          <circle cx="144" cy="144" r="11" fill="#F1C29B" />
-          <path d="M136 150 L146 156" stroke="#047857" strokeWidth="10" strokeLinecap="round" />
-        </g>
-
-        {/* Neck */}
-        <rect x="80" y="109" width="20" height="20" rx="8" fill="#E5B089" />
-
-        {/* Head Group */}
-        <g
-          style={{
-            transform: headTransform,
-            transformOrigin: '90px 82px',
-            transition: 'transform 240ms ease',
-          }}
-        >
-          {/* Ears */}
-          <circle cx="48" cy="82" r="8" fill="#E5B089" />
-          <circle cx="132" cy="82" r="8" fill="#E5B089" />
-
-          {/* Face */}
-          <rect x="50" y="34" width="80" height="86" rx="38" fill="#F4C7A1" />
-
-          {/* Hair */}
-          <path
-            d="M49 68 C47 36 66 20 92 20 C118 20 135 36 131 68 C124 50 112 44 90 44 C68 44 56 50 49 68 Z"
-            fill="#0F172A"
-          />
-
-          {/* Eyebrows */}
-          <path
-            d={
-              state === 'thinking'
-                ? 'M64 62 Q73 56 81 61'
-                : state === 'correcting'
-                ? 'M64 63 Q73 60 81 63'
-                : 'M64 62 Q73 58 81 62'
-            }
-            stroke="#1E293B"
-            strokeWidth="3"
-            strokeLinecap="round"
-          />
-          <path
-            d={
-              state === 'thinking'
-                ? 'M99 59 Q107 54 116 59'
-                : state === 'correcting'
-                ? 'M99 63 Q107 60 116 63'
-                : 'M99 62 Q107 58 116 62'
-            }
-            stroke="#1E293B"
-            strokeWidth="3"
-            strokeLinecap="round"
-          />
-
-          {/* Eyes */}
-          {blinking ? (
-            <>
-              <path d="M66 77 Q73 80 80 77" stroke="#0F172A" strokeWidth="3" strokeLinecap="round" />
-              <path d="M100 77 Q107 80 114 77" stroke="#0F172A" strokeWidth="3" strokeLinecap="round" />
-            </>
-          ) : (
-            <>
-              <ellipse cx="73" cy="77" rx="5.5" ry="6.2" fill="#0F172A" />
-              <ellipse cx="107" cy="77" rx="5.5" ry="6.2" fill="#0F172A" />
-              <circle cx="75" cy="75" r="2" fill="#FFFFFF" />
-              <circle cx="109" cy="75" r="2" fill="#FFFFFF" />
-            </>
+      {/* Celebrating Sparkles */}
+      {(state === 'celebrating' || state === 'happy') && animationsEnabled && (
+        <div aria-hidden="true" className="pointer-events-none absolute -inset-1 z-20">
+          <Sparkles className="absolute -right-1.5 -top-1.5 h-4 w-4 animate-bounce text-amber-300 drop-shadow" />
+          {state === 'celebrating' && (
+            <Sparkles className="absolute -left-1.5 top-2 h-3.5 w-3.5 animate-pulse text-emerald-300 drop-shadow" />
           )}
+        </div>
+      )}
 
-          {/* Subtle Glasses Frame for Educator Look */}
-          <rect
-            x="60"
-            y="67"
-            width="25"
-            height="19"
-            rx="7"
-            stroke="#0F172A"
-            strokeWidth="2.2"
-            fill="rgba(255,255,255,0.08)"
-          />
-          <rect
-            x="95"
-            y="67"
-            width="25"
-            height="19"
-            rx="7"
-            stroke="#0F172A"
-            strokeWidth="2.2"
-            fill="rgba(255,255,255,0.08)"
-          />
-          <line x1="85" y1="76" x2="95" y2="76" stroke="#0F172A" strokeWidth="2.2" />
+      {/* Thinking Dots */}
+      {state === 'thinking' && animationsEnabled && (
+        <div
+          aria-hidden="true"
+          className="absolute -right-1 -top-1 z-20 flex items-center gap-0.5 rounded-full border border-sky-400/40 bg-[#0B1324]/95 px-2 py-1 shadow-md"
+        >
+          <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-sky-300" />
+          <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-sky-300 [animation-delay:120ms]" />
+          <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-sky-300 [animation-delay:240ms]" />
+        </div>
+      )}
 
-          {/* Cheek Blush */}
-          <circle cx="62" cy="92" r="5" fill="rgba(244, 63, 94, 0.16)" />
-          <circle cx="118" cy="92" r="5" fill="rgba(244, 63, 94, 0.16)" />
+      {/* Main Anime Portrait Frame */}
+      <div
+        className={`relative h-full w-full overflow-hidden rounded-3xl bg-[#0B1324] ring-2 transition-all duration-300 ${
+          STATE_RING[state] || STATE_RING.idle
+        }`}
+      >
+        <img
+          src={alexPortrait}
+          alt="Alex, ShabdSetu English Teacher"
+          draggable={false}
+          className={`h-full w-full object-cover object-top transition-transform duration-300 ${portraitMotion}`}
+        />
 
-          {/* Dynamic Lip-Sync Mouth */}
-          <path
-            d={activeMouth.d}
-            fill={activeMouth.fill}
-            stroke={activeMouth.stroke}
-            strokeWidth={activeMouth.strokeWidth}
-            strokeLinecap="round"
-            strokeLinejoin="round"
+        {/* Subtle Eyelid Blink Vignette */}
+        {blinking && animationsEnabled && (
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-x-0 top-[34%] h-[8%] bg-gradient-to-b from-transparent via-[#0B1324]/15 to-transparent transition-opacity duration-75"
           />
-        </g>
-      </svg>
+        )}
+
+        {/* Cinematic Emerald Rim Gradient */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0B1324]/70 via-transparent to-emerald-500/5"
+        />
+
+        {/* Synchronized Speech Wave Bar (Speaking State) */}
+        {state === 'talking' && animationsEnabled && (
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute bottom-2 left-1/2 flex -translate-x-1/2 items-end gap-1 rounded-full bg-[#0B1324]/85 px-2.5 py-1 ring-1 ring-emerald-400/40 backdrop-blur-xs"
+          >
+            <span className="h-2 w-0.5 animate-pulse rounded-full bg-emerald-400" />
+            <span className={`rounded-full bg-emerald-300 transition-all duration-75 ${voiceWaveHeight}`} />
+            <span className="h-2.5 w-0.5 animate-pulse rounded-full bg-emerald-400 [animation-delay:100ms]" />
+          </div>
+        )}
+      </div>
     </div>
   );
 }

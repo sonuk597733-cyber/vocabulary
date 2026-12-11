@@ -358,7 +358,6 @@ export default function SpeakingAcademyPage() {
     const turnIndex = studioSession.messages.filter((m) => m.role === 'user').length;
     const reply = generateFreeSpeakingTurn({
       userText: clean,
-      speechConfidence,
       usedFollowUps: studioSession.usedFollowUps || [],
       turnIndex,
     });
@@ -378,14 +377,13 @@ export default function SpeakingAcademyPage() {
       id: reply.id,
       role: 'alex',
       text: reply.alexReplyText,
-      feedback: {
-        pronunciationScore: reply.pronunciationScore,
-        grammarScore: reply.grammarScore,
-        fluencyFeedback: reply.fluencyFeedback,
-        correctedSentence: reply.correctedSentence,
-        naturalAlternative: reply.naturalAlternative,
-        hindiExplanation: reply.hindiExplanation,
-      },
+      feedback: reply.hasMistake
+        ? {
+            hasMistake: true,
+            correctedSentence: reply.correctedSentence,
+            hindiTip: reply.hindiTip,
+          }
+        : null,
     };
 
     setStudioSession((prev) => ({
@@ -396,12 +394,19 @@ export default function SpeakingAcademyPage() {
     const wordCount = clean.split(/\s+/).filter(Boolean).length;
     recordSpeaking('free-speaking', Math.max(6, wordCount * 2));
 
+    const endState = reply.hasMistake ? 'correcting' : 'happy';
     if (teacherSettings.soundEnabled && ttsSupported) {
       setAlexState('talking');
-      await speakSequence([{ text: reply.alexReplyText, lang: 'en-US' }]);
-      setAlexState('happy');
+      const speechQueue = reply.hasMistake
+        ? [
+            { text: reply.correctedSentence, lang: 'en-US' },
+            { text: reply.followUp, lang: 'en-US' },
+          ]
+        : [{ text: reply.alexReplyText, lang: 'en-US' }];
+      await speakSequence(speechQueue);
+      setAlexState(endState);
     } else {
-      setAlexState('happy');
+      setAlexState(endState);
     }
   };
 
@@ -967,11 +972,25 @@ export default function SpeakingAcademyPage() {
                 </div>
               ) : (
                 <div key={msg.id} className="flex flex-col items-start gap-2.5">
-                  <div className="max-w-[92%] rounded-2xl rounded-tl-sm border border-white/10 bg-slate-900/90 p-4 shadow-md sm:max-w-[85%]">
+                  <div className="max-w-[92%] rounded-2xl rounded-tl-sm border border-white/10 bg-slate-900/90 px-4 py-3 shadow-md sm:max-w-[82%]">
                     <div className="flex items-start justify-between gap-3">
-                      <p className="text-sm font-semibold leading-relaxed text-slate-100">
-                        {safeText(msg.text, WELCOME_MESSAGE_TEXT)}
-                      </p>
+                      <div className="space-y-1.5 text-sm leading-relaxed text-slate-100">
+                        {msg.feedback?.hasMistake && (
+                          <>
+                            <p className="font-semibold text-emerald-300">
+                              <span className="text-xs font-bold text-slate-400">Correct sentence: </span>
+                              {msg.feedback.correctedSentence}
+                            </p>
+                            <p className="text-xs font-medium text-amber-200">
+                              <span className="font-bold text-amber-300">Hindi Tip: </span>
+                              {msg.feedback.hindiTip}
+                            </p>
+                          </>
+                        )}
+                        <p className="font-semibold text-white">
+                          {safeText(msg.text, WELCOME_MESSAGE_TEXT)}
+                        </p>
+                      </div>
                       <button
                         type="button"
                         disabled={!ttsSupported || !teacherSettings.soundEnabled}
@@ -987,67 +1006,6 @@ export default function SpeakingAcademyPage() {
                         <Volume2 className="h-4 w-4" />
                       </button>
                     </div>
-
-                    {msg.feedback && (
-                      <div className="mt-3.5 space-y-2.5 border-t border-white/10 pt-3 text-xs">
-                        {/* Metrics row */}
-                        <div className="flex flex-wrap items-center gap-2">
-                          <span className="tabular-nums rounded-full bg-emerald-500/15 px-2.5 py-0.5 font-extrabold text-emerald-300 ring-1 ring-emerald-500/30">
-                            Grammar: {msg.feedback.grammarScore}%
-                          </span>
-                          {typeof msg.feedback.pronunciationScore === 'number' && (
-                            <span className="tabular-nums rounded-full bg-sky-500/15 px-2.5 py-0.5 font-extrabold text-sky-300 ring-1 ring-sky-500/30">
-                              Speech Confidence: {msg.feedback.pronunciationScore}%
-                            </span>
-                          )}
-                          <span className="text-[11px] font-medium text-slate-300">
-                            {msg.feedback.fluencyFeedback}
-                          </span>
-                        </div>
-
-                        {/* Corrected & Natural American English */}
-                        <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                          <div className="rounded-xl border border-white/10 bg-slate-950/70 p-2.5">
-                            <p className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400">
-                              Corrected Sentence
-                            </p>
-                            <p className="mt-1 font-semibold text-white">
-                              {msg.feedback.correctedSentence}
-                            </p>
-                          </div>
-
-                          <div className="rounded-xl border border-emerald-500/25 bg-emerald-950/40 p-2.5">
-                            <div className="flex items-center justify-between gap-2">
-                              <p className="text-[10px] font-extrabold uppercase tracking-wider text-emerald-400">
-                                Natural American English
-                              </p>
-                              <button
-                                type="button"
-                                disabled={!ttsSupported}
-                                onClick={() =>
-                                  speakSequence([
-                                    { text: msg.feedback.naturalAlternative, lang: 'en-US' },
-                                  ])
-                                }
-                                aria-label="Hear natural alternative"
-                                className="rounded p-1 text-emerald-300 hover:bg-emerald-500/20 disabled:opacity-40"
-                              >
-                                <Volume2 className="h-3.5 w-3.5" />
-                              </button>
-                            </div>
-                            <p className="mt-1 font-semibold text-emerald-100">
-                              {msg.feedback.naturalAlternative}
-                            </p>
-                          </div>
-                        </div>
-
-                        {/* Short Hindi Explanation */}
-                        <p className="rounded-xl bg-white/5 px-3 py-2 text-[11px] font-medium text-amber-200/95">
-                          <span className="font-bold text-amber-300">Hindi Tip: </span>
-                          {msg.feedback.hindiExplanation}
-                        </p>
-                      </div>
-                    )}
                   </div>
                 </div>
               )

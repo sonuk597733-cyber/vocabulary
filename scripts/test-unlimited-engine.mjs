@@ -146,27 +146,30 @@ for (let t = 0; t < 12; t += 1) {
   assert.ok(turn.partnerText && turn.hindi && turn.suggestedReply);
 }
 
-// Free Speaking Studio engine checks
+// Free Speaking Studio engine checks (short & natural responses)
 assert.equal(WELCOME_MESSAGE_TEXT, 'Hi! What would you like to talk about today?');
-const fsTurn1 = generateFreeSpeakingTurn({
-  userText: 'i am agree with my boss yesterday i go to office',
-  speechConfidence: null,
+const fsCorrect = generateFreeSpeakingTurn({
+  userText: 'I wake up at 7 AM and go to college.',
   usedFollowUps: [],
   turnIndex: 0,
 });
-assert.ok(fsTurn1 && !fsTurn1.alexReplyText.includes('undefined'));
-assert.equal(fsTurn1.pronunciationScore, null, 'Must never invent pronunciation score for text input');
-assert.ok(fsTurn1.correctedSentence.includes('I agree'), 'Grammar correction must fix "i am agree"');
-assert.ok(fsTurn1.correctedSentence.includes('went'), 'Grammar correction must fix "yesterday i go"');
-assert.equal(fsTurn1.topicId, 'work', 'Follow-up must detect work context');
+assert.ok(fsCorrect && fsCorrect.hasMistake === false, 'Clean English must not trigger mistake mode');
+assert.equal(fsCorrect.correctedSentence, '', 'Correct sentence must NOT be shown when English is right');
+assert.equal(fsCorrect.hindiTip, '', 'Hindi tip must NOT be shown when English is right');
+assert.ok(
+  fsCorrect.alexReplyText.includes('?') && !fsCorrect.alexReplyText.includes('undefined'),
+  'Correct response must contain one short appreciation and one follow-up question'
+);
 
-const fsTurn2 = generateFreeSpeakingTurn({
-  userText: 'My job interview went well because I prepared.',
-  speechConfidence: 0.91,
-  usedFollowUps: [fsTurn1.followUp],
+const fsMistake = generateFreeSpeakingTurn({
+  userText: 'Yesterday I go to college.',
+  usedFollowUps: [fsCorrect.followUp],
   turnIndex: 1,
 });
-assert.equal(fsTurn2.pronunciationScore, 91, 'Real confidence > 0 maps to pronunciationScore');
-assert.notEqual(fsTurn2.followUp, fsTurn1.followUp, 'Follow-up must not repeat');
+assert.equal(fsMistake.hasMistake, true, 'Past-tense mistake must be detected');
+assert.equal(fsMistake.correctedSentence, 'Yesterday, I went to college.');
+assert.ok(fsMistake.hindiTip.length > 0, 'Short Hindi tip must be provided for mistake');
+assert.equal(fsMistake.topicId, 'college', 'Follow-up must detect college context');
+assert.notEqual(fsMistake.followUp, fsCorrect.followUp, 'Follow-up must not repeat');
 
 console.log('✔ All Unlimited Learning & Free Speaking Studio tests passed.');

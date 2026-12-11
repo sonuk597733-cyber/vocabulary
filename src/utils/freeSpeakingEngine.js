@@ -2,18 +2,9 @@ import { isCleanString, safeText } from './exerciseContract.js';
 
 export const WELCOME_MESSAGE_TEXT = 'Hi! What would you like to talk about today?';
 
-const ENCOURAGEMENTS = [
-  'Nice effort!',
-  'Great thought!',
-  'You expressed that clearly.',
-  'Good job keeping the conversation going!',
-  'I like how you explained that.',
-  'Solid sentence structure!',
-  'Keep going — you sound more confident.',
-  'Well said!',
-];
+const APPRECIATIONS = ['Great!', 'Nice!', 'Awesome!', 'Good!', 'Sounds good!', 'Love that!'];
 
-// Common ESL / Hindi-speaker grammar & usage rules
+// Targeted ESL / Hindi-speaker grammar & usage rules
 const GRAMMAR_RULES = [
   {
     regex: /\bi\s+am\s+agree\b/gi,
@@ -23,15 +14,15 @@ const GRAMMAR_RULES = [
   {
     regex: /\bi\s+am\s+having\b/gi,
     replace: 'I have',
-    hi: 'स्वामित्व या चीज़ें बताने के लिए "I am having" की जगह "I have" का उपयोग करें।',
+    hi: 'पास कोई चीज़ होने के लिए "I am having" की जगह "I have" बोलें।',
   },
   {
     regex: /\bmyself\s+([A-Z][a-z]+|[a-z]+)\b/gi,
     replace: 'My name is $1',
-    hi: 'अपना परिचय देते समय "Myself ..." की जगह "My name is ..." या "I am ..." बोलें।',
+    hi: 'परिचय देते समय "Myself" की जगह "My name is ..." या "I am ..." बोलें।',
   },
   {
-    regex: /\bi\s+didn't\s+(went|ate|saw|came|did|made|took|gave|got|had|bought|spoke|wrote|readed)\b/gi,
+    regex: /\bi\s+didn'?t\s+(went|ate|saw|came|did|made|took|gave|got|had|bought|spoke|wrote|readed)\b/gi,
     replace: (_, v) => {
       const map = {
         went: 'go',
@@ -51,31 +42,31 @@ const GRAMMAR_RULES = [
       };
       return `I didn't ${map[v.toLowerCase()] || v}`;
     },
-    hi: '"didn\'t" के बाद हमेशा Verb की 1st form (go, eat, see) आती है, 2nd form नहीं।',
+    hi: '"didn\'t" के बाद हमेशा verb की 1st form (go, eat, see) आती है।',
   },
   {
-    regex: /\b(he|she|it)\s+(don't)\b/gi,
-    replace: '$1 doesn\'t',
-    hi: 'He/She/It के साथ "don\'t" नहीं बल्कि "doesn\'t" लगता है।',
+    regex: /\b(he|she|it)\s+don'?t\b/gi,
+    replace: "$1 doesn't",
+    hi: 'He/She/It के साथ "don\'t" की जगह "doesn\'t" लगता है।',
   },
   {
-    regex: /\b(he|she|it)\s+(go|like|want|need|work|live|play|eat|study|speak)\b/gi,
-    replace: (_, sub, verb) => `${sub} ${verb}s`,
-    hi: 'Present Simple में He/She/It के साथ verb में -s/-es जुड़ता है।',
+    regex: /\b(he|she|it)\s+(go|like|want|need|work|live|play|eat|study|speak|wake)\b/gi,
+    replace: (_, sub, verb) => `${sub} ${verb === 'go' ? 'goes' : `${verb}s`}`,
+    hi: 'Present Simple में He/She/It के साथ verb में -s/-es लगता है।',
   },
   {
     regex: /\b(i|you|we|they)\s+is\b/gi,
     replace: (_, sub) => (sub.toLowerCase() === 'i' ? 'I am' : `${sub} are`),
-    hi: '"I" के साथ "am" और "You/We/They" के साथ "are" का उपयोग करें।',
+    hi: '"I" के साथ "am" और "You/We/They" के साथ "are" का उपयोग होता है।',
   },
   {
     regex: /\b(he|she|it)\s+are\b/gi,
     replace: '$1 is',
-    hi: 'एकवचन (He/She/It) के साथ "is" लगता है, "are" नहीं।',
+    hi: 'He/She/It के साथ "is" लगता है, "are" नहीं।',
   },
   {
-    regex: /\byesterday\s+i\s+(go|come|see|eat|meet|buy|work|study|talk|watch|play)\b/gi,
-    replace: (_, v) => {
+    regex: /\byesterday\s*,?\s*(i|we|they|he|she)\s+(go|come|see|eat|meet|buy|work|study|talk|watch|play|wake)\b/gi,
+    replace: (_, sub, v) => {
       const past = {
         go: 'went',
         come: 'came',
@@ -88,138 +79,148 @@ const GRAMMAR_RULES = [
         talk: 'talked',
         watch: 'watched',
         play: 'played',
+        wake: 'woke',
       };
-      return `yesterday I ${past[v.toLowerCase()] || v}`;
+      const fixedSub = sub.toLowerCase() === 'i' ? 'I' : sub;
+      return `Yesterday, ${fixedSub} ${past[v.toLowerCase()] || v}`;
     },
-    hi: 'कल (yesterday) की बात बताने के लिए Past form (went, saw, worked) का प्रयोग करें।',
+    hi: '"Yesterday" past time है, इसलिए verb की 2nd form (went, saw, woke) लगेगी।',
   },
   {
     regex: /\bi\s+very\s+(like|love|enjoy|want)\b/gi,
     replace: (_, v) => `I really ${v}`,
-    hi: 'Verb से पहले "very" की जगह "really" बोलना अधिक natural होता है।',
+    hi: 'Verb से पहले "very" की जगह "really" बोलें।',
   },
   {
     regex: /\bdiscuss\s+about\b/gi,
     replace: 'discuss',
-    hi: '"Discuss" के बाद "about" नहीं लगता — सीधे "discuss the topic" बोलें।',
+    hi: '"Discuss" के बाद "about" नहीं लगता।',
   },
   {
     regex: /\breturn\s+back\b/gi,
     replace: 'return',
-    hi: '"Return" का अर्थ ही वापस आना है, इसलिए साथ में "back" की जरूरत नहीं।',
+    hi: '"Return" के साथ "back" की जरूरत नहीं होती।',
   },
   {
     regex: /\bmore\s+(better|faster|easier|bigger|nicer)\b/gi,
     replace: '$1',
-    hi: '"better/faster/easier" पहले से comparative हैं, इनके साथ "more" नहीं लगाते।',
+    hi: '"better/faster/easier" के साथ "more" नहीं लगाते।',
   },
   {
     regex: /\bpeoples\b/gi,
     replace: 'people',
-    hi: '"People" पहले से बहुवचन (plural) है, "peoples" नहीं बोलें।',
+    hi: '"People" पहले से plural है, "peoples" नहीं बोलते।',
   },
   {
     regex: /\binformations\b/gi,
     replace: 'information',
-    hi: '"Information" uncountable noun है, इसका plural "informations" नहीं होता।',
+    hi: '"Information" का plural "informations" नहीं होता।',
   },
   {
     regex: /\badvices\b/gi,
     replace: 'advice',
-    hi: '"Advice" uncountable है — बहुवचन के लिए "pieces of advice" कहें।',
+    hi: '"Advice" uncountable है, "advices" नहीं बोलते।',
   },
   {
     regex: /\b(a)\s+([aeiou][a-z]+)\b/gi,
     replace: 'an $2',
-    hi: 'Vowel sound से शुरू होने वाले शब्द से पहले "a" की जगह "an" लगाएं।',
+    hi: 'Vowel sound वाले शब्द से पहले "a" की जगह "an" लगता है।',
   },
 ];
 
-// Topic detection & context-aware follow-up pool
+// Context-aware single follow-up questions
 const TOPIC_HANDLERS = [
   {
-    id: 'work',
-    keywords: ['work', 'job', 'office', 'interview', 'career', 'boss', 'manager', 'company', 'project', 'salary', 'business', 'meeting'],
+    id: 'college',
+    keywords: ['college', 'school', 'university', 'class', 'study', 'exam', 'teacher', 'student', 'homework', 'degree'],
     followUps: [
-      'What part of your work or career goals excites you the most right now?',
-      'What is one skill you want to improve for your future job or interviews?',
-      'How do you usually handle stressful days or tight deadlines?',
-      'Would you prefer working in a large team or independently? Why?',
+      'What did you study there?',
+      'What do you usually do after reaching college?',
+      'Which subject do you enjoy the most?',
+      'How do you prepare for your classes or exams?',
     ],
   },
   {
-    id: 'study',
-    keywords: ['study', 'college', 'school', 'exam', 'class', 'teacher', 'student', 'learn', 'english', 'book', 'university', 'homework', 'degree'],
+    id: 'work',
+    keywords: ['work', 'job', 'office', 'interview', 'career', 'boss', 'manager', 'company', 'project', 'meeting', 'business'],
     followUps: [
-      'Which subject or skill are you focusing on the most these days?',
-      'What time of day do you focus best when you study or practice?',
-      'How has learning English helped you or what do you hope it unlocks for you?',
-      'Do you prefer learning by watching videos, reading, or practicing with someone?',
+      'How did your workday go?',
+      'What kind of project are you working on right now?',
+      'What do you enjoy most about your work?',
+      'What skill do you want to improve next for your career?',
+    ],
+  },
+  {
+    id: 'routine',
+    keywords: ['wake', 'morning', 'night', 'sleep', 'routine', 'exercise', 'gym', 'breakfast', 'daily', 'everyday'],
+    followUps: [
+      'What do you usually do next?',
+      'Do you follow the same routine on weekends too?',
+      'What helps you stay energetic during the day?',
+      'What is your favorite part of the day?',
     ],
   },
   {
     id: 'travel',
-    keywords: ['travel', 'trip', 'city', 'place', 'visit', 'vacation', 'holiday', 'flight', 'train', 'hotel', 'country', 'mountain', 'beach'],
+    keywords: ['travel', 'trip', 'city', 'place', 'visit', 'vacation', 'holiday', 'flight', 'train', 'hotel', 'beach', 'mountain'],
     followUps: [
-      'What made that place special, or what kind of destination do you love most?',
-      'If you could take a two-week trip anywhere next month, where would you go?',
-      'Do you enjoy planning every detail of a trip or going with the flow?',
-      'What local food or experience do you always look for when you travel?',
+      'What did you like most about that place?',
+      'Where would you love to travel next?',
+      'Who did you go with, or do you prefer solo trips?',
+      'Did you try any great local food there?',
     ],
   },
   {
     id: 'food',
-    keywords: ['food', 'eat', 'eating', 'cook', 'cooking', 'dinner', 'lunch', 'breakfast', 'coffee', 'tea', 'restaurant', 'spicy', 'sweet', 'meal'],
+    keywords: ['food', 'eat', 'eating', 'cook', 'cooking', 'dinner', 'lunch', 'coffee', 'tea', 'restaurant', 'spicy', 'meal'],
     followUps: [
-      'Do you enjoy cooking at home, or do you prefer trying new restaurants?',
-      'What is your all-time comfort food after a long day?',
-      'Have you tried making any new dish recently?',
-      'Are you more of a tea person or a coffee person, and why?',
+      'Do you enjoy cooking at home or eating out more?',
+      'What is your favorite dish to have on weekends?',
+      'Have you tried making anything new lately?',
+      'Are you more of a tea or coffee person?',
     ],
   },
   {
     id: 'tech',
-    keywords: ['tech', 'technology', 'phone', 'laptop', 'computer', 'app', 'code', 'coding', 'software', 'internet', 'ai', 'game', 'gaming'],
+    keywords: ['tech', 'technology', 'phone', 'laptop', 'computer', 'app', 'code', 'coding', 'software', 'internet', 'ai', 'game'],
     followUps: [
-      'Which app or tool do you rely on the most in your daily routine?',
-      'How do you think technology is changing the way people learn or work?',
-      'Do you ever take a break from screens on weekends?',
-      'What kind of project or app would you love to build or use?',
+      'Which app or tool do you use the most every day?',
+      'What are you building or learning in tech right now?',
+      'Do you take breaks from screens on weekends?',
+      'What got you interested in technology?',
     ],
   },
   {
     id: 'hobbies',
-    keywords: ['movie', 'music', 'song', 'cricket', 'football', 'sport', 'gym', 'run', 'hobby', 'weekend', 'friend', 'friends', 'family', 'fun'],
+    keywords: ['movie', 'music', 'song', 'cricket', 'football', 'sport', 'run', 'hobby', 'weekend', 'friend', 'friends', 'family', 'book'],
     followUps: [
-      'How often do you get time to enjoy that during a busy week?',
-      'Who do you usually spend time with when you want to relax?',
-      'What is a favorite memory you have from doing that?',
-      'Is there a new hobby you have been wanting to try this year?',
+      'How often do you get time for that?',
+      'What is a recent favorite you would recommend?',
+      'Who do you usually spend your weekends with?',
+      'What do you enjoy most about doing that?',
     ],
   },
   {
     id: 'feelings',
-    keywords: ['happy', 'tired', 'stressed', 'nervous', 'excited', 'bored', 'busy', 'good', 'great', 'bad', 'sad', 'confident', 'scared'],
+    keywords: ['happy', 'tired', 'stressed', 'nervous', 'excited', 'bored', 'busy', 'good', 'great', 'bad', 'sad', 'confident'],
     followUps: [
-      'What happened today that made you feel that way?',
-      'What usually helps you recharge when you have a long or busy day?',
-      'What is one small win you had this week?',
-      'What are you looking forward to over the next few days?',
+      'What made you feel that way today?',
+      'What usually helps you relax after a busy day?',
+      'What are you looking forward to this week?',
+      'Did anything fun happen today?',
     ],
   },
 ];
 
 const GENERAL_FOLLOWUPS = [
-  'Tell me a little more about that — what happened next?',
-  'Why is that important to you right now?',
-  'How would you explain that to a close friend in two more sentences?',
-  'What is one thing you learned from that experience?',
-  'What do you plan to do next about it?',
-  'If you could change one thing about that situation, what would it be?',
+  'Tell me a little more — what happened next?',
+  'What do you enjoy most about that?',
+  'How often do you do that?',
+  'What are your plans for the rest of the day?',
+  'Why is that important to you?',
 ];
 
-function capitalizeFirst(str) {
-  if (!str) return '';
+function formatSentence(str) {
   let out = str.trim();
   out = out.charAt(0).toUpperCase() + out.slice(1);
   out = out.replace(/\bi\b/g, 'I');
@@ -229,31 +230,14 @@ function capitalizeFirst(str) {
   return out;
 }
 
-function makeNaturalAmericanVersion(corrected) {
-  let natural = corrected;
-  natural = natural
-    .replace(/\bI want to tell that\b/gi, 'I want to mention that')
-    .replace(/\bvery much good\b/gi, 'really great')
-    .replace(/\bvery good\b/gi, 'really great')
-    .replace(/\bI am going to tell you about\b/gi, "I'd love to talk about")
-    .replace(/\bI like to\b/gi, 'I really enjoy')
-    .replace(/\bIt is good\b/gi, 'That sounds great')
-    .replace(/\bI did not\b/gi, "I didn't")
-    .replace(/\bI do not\b/gi, "I don't")
-    .replace(/\bI cannot\b/gi, "I can't")
-    .replace(/\bI am\b/g, "I'm")
-    .replace(/\bdo not\b/gi, "don't");
-  return natural;
-}
-
-function detectTopicAndFollowUp(text, usedFollowUps = []) {
+function pickFollowUp(text, usedFollowUps = []) {
   const lower = text.toLowerCase();
   const usedSet = new Set(usedFollowUps);
 
   if (/\b(change topic|new topic|something else|talk about something)\b/i.test(lower)) {
     return {
       topicId: 'switch',
-      followUp: 'Sure! What new topic is on your mind right now?',
+      followUp: 'Sure! What would you like to talk about next?',
     };
   }
 
@@ -275,13 +259,13 @@ function detectTopicAndFollowUp(text, usedFollowUps = []) {
 }
 
 /**
- * Evaluates a learner's free-form English input locally (rule-based)
- * and builds Alex's contextual reply + structured feedback.
- * Never invents pronunciation accuracy when SpeechRecognition confidence is unavailable.
+ * Generates a short, natural conversation turn for Free Speaking Studio.
+ * - If user's English has no mistakes: only 1 short appreciation + 1 relevant follow-up question.
+ * - If user's English has mistakes: only Corrected sentence + 1 short Hindi tip + 1 follow-up question.
+ * - Never invents grammar or pronunciation scores.
  */
 export function generateFreeSpeakingTurn({
   userText,
-  speechConfidence = null,
   usedFollowUps = [],
   turnIndex = 0,
 }) {
@@ -301,62 +285,29 @@ export function generateFreeSpeakingTurn({
     rule.regex.lastIndex = 0;
   }
 
-  const hadLowerStart = /^[a-z]/.test(raw);
-  const hadLowerI = /\bi\b/.test(raw) && !/\bI\b/.test(raw);
-  corrected = capitalizeFirst(corrected);
+  const hasMistake = explanations.length > 0;
+  const { topicId, followUp } = pickFollowUp(raw, usedFollowUps);
 
-  if (explanations.length === 0 && (hadLowerStart || hadLowerI)) {
-    explanations.push('वाक्य की शुरुआत बड़े अक्षर (Capital letter) और "I" को हमेशा बड़ा लिखकर करें।');
+  if (!hasMistake) {
+    const appreciation = APPRECIATIONS[turnIndex % APPRECIATIONS.length];
+    return {
+      id: `fs-turn-${Date.now()}-${turnIndex}`,
+      hasMistake: false,
+      topicId,
+      followUp,
+      alexReplyText: `${appreciation} ${followUp}`,
+      correctedSentence: '',
+      hindiTip: '',
+    };
   }
-
-  const words = raw.split(/\s+/).filter(Boolean);
-  const uniqueWords = new Set(words.map((w) => w.toLowerCase().replace(/[^a-z']/g, '')));
-
-  // Grammar score computed from detected rule hits & basic structure
-  let grammarScore = 96 - explanations.length * 14;
-  if (words.length < 3) grammarScore -= 8;
-  grammarScore = Math.max(48, Math.min(99, grammarScore));
-
-  // Fluency feedback computed from length & vocabulary variety
-  let fluencyFeedback = 'Clear and easy to follow.';
-  if (words.length <= 4) {
-    fluencyFeedback = 'Good start! Try adding a reason ("because...") to speak a little longer.';
-  } else if (words.length >= 12 && uniqueWords.size >= 10) {
-    fluencyFeedback = 'Smooth flow and strong vocabulary variety!';
-  } else if (/\b(because|so|although|actually|however|usually|recently)\b/i.test(raw)) {
-    fluencyFeedback = 'Great use of connecting words to link your ideas naturally.';
-  }
-
-  const naturalAlternative = makeNaturalAmericanVersion(corrected);
-  const hindiExplanation =
-    explanations.length > 0
-      ? explanations[0]
-      : 'आपका वाक्य व्याकरण के अनुसार सही है! अधिक स्वाभाविक बोलने के लिए नीचे दिया गया American English तरीका आज़माएं।';
-
-  const { topicId, followUp } = detectTopicAndFollowUp(raw, usedFollowUps);
-  const encouragement = ENCOURAGEMENTS[turnIndex % ENCOURAGEMENTS.length];
-
-  // Pronunciation score ONLY if browser SpeechRecognition actually returned confidence > 0
-  const hasRealConfidence =
-    typeof speechConfidence === 'number' &&
-    Number.isFinite(speechConfidence) &&
-    speechConfidence > 0 &&
-    speechConfidence <= 1;
-  const pronunciationScore = hasRealConfidence
-    ? Math.round(speechConfidence * 100)
-    : null;
 
   return {
     id: `fs-turn-${Date.now()}-${turnIndex}`,
-    encouragement,
-    followUp,
+    hasMistake: true,
     topicId,
-    alexReplyText: `${encouragement} ${followUp}`,
-    pronunciationScore,
-    grammarScore,
-    fluencyFeedback,
-    correctedSentence: corrected,
-    naturalAlternative,
-    hindiExplanation,
+    followUp,
+    alexReplyText: followUp,
+    correctedSentence: formatSentence(corrected),
+    hindiTip: explanations[0],
   };
 }
