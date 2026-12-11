@@ -70,10 +70,10 @@ export default function SpeakingAcademyPage() {
   const [lessonIdx, setLessonIdx] = useState(0);
   const [activeLesson, setActiveLesson] = useState(() => {
     try {
-      const saved = window.sessionStorage.getItem('shabdsetu_active_speaking_ex_v1');
+      const saved = window.sessionStorage.getItem('shabdsetu_active_speaking_ex_v2');
       if (saved) {
         const parsed = JSON.parse(saved);
-        if (isValidSpeakingExercise(parsed)) return parsed;
+        if (isValidSpeakingExercise(parsed) && !parsed.hindi.includes('/')) return parsed;
       }
     } catch {
       // ignore
@@ -191,7 +191,7 @@ export default function SpeakingAcademyPage() {
     try {
       if (isValidSpeakingExercise(activeLesson)) {
         window.sessionStorage.setItem(
-          'shabdsetu_active_speaking_ex_v1',
+          'shabdsetu_active_speaking_ex_v2',
           JSON.stringify(activeLesson)
         );
       }
