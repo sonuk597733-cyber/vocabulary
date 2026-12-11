@@ -1,5 +1,9 @@
 import { TEACHER_GUIDED_LESSONS } from '../../data/fluency/teacherLessonsData.js';
 import { selectUniqueWithFallback } from '../unlimitedEngine.js';
+import {
+  isValidSpeakingExercise,
+  normalizeSpeakingExercise,
+} from '../exerciseContract.js';
 
 const SUBJECTS = [
   { hi: 'मैं', en: 'I', bePres: 'am', bePast: 'was', have: 'have', does: 'do', s3: false },
@@ -52,11 +56,12 @@ function curatedSpeakingGenerator({ difficulty, seed }) {
   };
 }
 
-function templateSpeakingGenerator({ difficulty, seed }) {
-  const sub = SUBJECTS[Math.abs(seed) % SUBJECTS.length];
-  const act = ACTIONS[Math.abs(seed * 3 + 1) % ACTIONS.length];
+function templateSpeakingGenerator({ difficulty, seed, attempt = 0 }) {
+  const combo = Math.abs(seed + attempt * 13);
+  const sub = SUBJECTS[combo % SUBJECTS.length];
+  const act = ACTIONS[Math.floor(combo / SUBJECTS.length + attempt) % ACTIONS.length];
   const pastTime = TIMES[3];
-  const dailyTime = TIMES[Math.abs(seed) % 3];
+  const dailyTime = TIMES[(combo + attempt) % 3];
   const futureTime = TIMES[4];
 
   const structuresByTier = {
@@ -182,10 +187,10 @@ function templateSpeakingGenerator({ difficulty, seed }) {
     ],
     Expert: [
       () => {
-        const en = `Before making a tough decision, ${sub.en} should ${act.v1} carefully.`;
+        const en = `Before making a tough decision, ${sub.en} should ${act.v1} ${dailyTime.en}.`;
         return {
           topic: 'Reasoning & Decision Making',
-          hi: `कठिन निर्णय लेने से पहले ${sub.hi} को ध्यान से ${act.hiInf}ना चाहिए।`,
+          hi: `कठिन निर्णय लेने से पहले ${sub.hi} को ${dailyTime.hi} ध्यान से ${act.hiInf}ना चाहिए।`,
           en,
           variants: [en.toLowerCase()],
           exp: 'Preposition "before" के बाद Verb हमेशा -ing रूप ("before making") में आता है।',
@@ -193,13 +198,24 @@ function templateSpeakingGenerator({ difficulty, seed }) {
         };
       },
       () => {
-        const en = `Had ${sub.en} ${act.v3} earlier, the outcome would have been stronger.`;
+        const en = `Had ${sub.en} ${act.v3} ${pastTime.en}, the outcome would have been stronger.`;
         return {
           topic: 'Third Conditional (Inverted)',
-          hi: `अगर ${sub.hi} ने पहले ${act.hiInf}ा होता, तो परिणाम और मजबूत होता।`,
+          hi: `अगर ${sub.hi} ने ${pastTime.hi} ${act.hiInf}ा होता, तो परिणाम और मजबूत होता।`,
           en,
-          variants: [en.toLowerCase(), `if ${sub.en} had ${act.v3} earlier, the outcome would have been stronger.`],
+          variants: [en.toLowerCase(), `if ${sub.en} had ${act.v3} ${pastTime.en}, the outcome would have been stronger.`],
           exp: 'Third Conditional में "Had + subject + V3 ... would have + V3" उन्नत संरचना है।',
+          context: 'Expert Speaking',
+        };
+      },
+      () => {
+        const en = `Not only did ${sub.en} ${act.v1} ${pastTime.en}, but everyone also improved.`;
+        return {
+          topic: 'Inversion & Emphasis',
+          hi: `न केवल ${sub.hi} ने ${pastTime.hi} ${act.obj} किया, बल्कि सभी में सुधार भी हुआ।`,
+          en,
+          variants: [en.toLowerCase()],
+          exp: '"Not only + did + subject + V1" एक उन्नत औपचारिक संरचना है।',
           context: 'Expert Speaking',
         };
       },
@@ -207,7 +223,7 @@ function templateSpeakingGenerator({ difficulty, seed }) {
   };
 
   const builders = structuresByTier[difficulty] || structuresByTier.Beginner;
-  const built = builders[Math.abs(seed * 5) % builders.length]();
+  const built = builders[(combo + attempt) % builders.length]();
   return {
     id: `sp-dyn-${difficulty.toLowerCase().replace(/\s+/g, '-')}-${Math.abs(seed)}`,
     generatorType: 'template',
@@ -224,8 +240,13 @@ function templateSpeakingGenerator({ difficulty, seed }) {
 }
 
 export function generateNextSpeakingExercise(skillState) {
-  return selectUniqueWithFallback({
+  const picked = selectUniqueWithFallback({
     skillState,
     generators: [templateSpeakingGenerator, curatedSpeakingGenerator],
   });
+  const normalized = normalizeSpeakingExercise(picked);
+  if (isValidSpeakingExercise(normalized)) {
+    return normalized;
+  }
+  return normalizeSpeakingExercise(curatedSpeakingGenerator({ difficulty: 'Beginner', seed: 0 }));
 }

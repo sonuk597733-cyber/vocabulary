@@ -12,7 +12,7 @@ const HISTORY_STORAGE_KEY = 'shabdsetu_unlimited_history_v1';
 export function normalizeQuestionText(text) {
   return String(text || '')
     .toLowerCase()
-    .replace(/[^\p{L}\p{N}\s]/gu, ' ')
+    .replace(/[^\p{L}\p{M}\p{N}\s]/gu, ' ')
     .replace(/\s+/g, ' ')
     .trim();
 }
@@ -144,7 +144,7 @@ export function getWeakestTopic(skillState) {
 export function selectUniqueWithFallback({
   skillState,
   generators = [],
-  maxAttemptsPerGenerator = 24,
+  maxAttemptsPerGenerator = 64,
 }) {
   const seenSet = new Set(
     (skillState?.recentHistory || []).map((h) => h.normalizedText)

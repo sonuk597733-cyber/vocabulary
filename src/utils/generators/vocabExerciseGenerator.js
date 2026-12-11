@@ -1,4 +1,5 @@
 import { selectUniqueWithFallback } from '../unlimitedEngine.js';
+import { isValidVocabExercise } from '../exerciseContract.js';
 
 function maskWordInSentence(sentence, word) {
   if (!sentence || !word) return sentence || '';
@@ -116,8 +117,10 @@ export function generateNextVocabExercise(words = [], skillState) {
     };
   };
 
-  return selectUniqueWithFallback({
+  const picked = selectUniqueWithFallback({
     skillState,
     generators: [generator],
   });
+  if (isValidVocabExercise(picked)) return picked;
+  return generator({ difficulty: 'Beginner', seed: 0 });
 }

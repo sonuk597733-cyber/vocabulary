@@ -24,6 +24,7 @@ import { useTeacherSpeech } from '../hooks/useTeacherSpeech';
 import { computeSpeechMatchScore } from '../utils/speechMatch';
 import { generateNextSpeakingExercise } from '../utils/generators/speakingGenerator';
 import { DIFFICULTY_TIERS } from '../utils/unlimitedEngine';
+import { isValidSpeakingExercise, safeText } from '../utils/exerciseContract';
 import AlexTeacher from '../components/speaking/AlexTeacher';
 
 const TEACHER_SETTINGS_KEY = 'shabdsetu_teacher_settings_v1';
@@ -64,9 +65,18 @@ export default function SpeakingAcademyPage() {
 
   // Teacher Alex unlimited guided state
   const [lessonIdx, setLessonIdx] = useState(0);
-  const [activeLesson, setActiveLesson] = useState(() =>
-    generateNextSpeakingExercise(getSkillState('speaking'))
-  );
+  const [activeLesson, setActiveLesson] = useState(() => {
+    try {
+      const saved = window.sessionStorage.getItem('shabdsetu_active_speaking_ex_v1');
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        if (isValidSpeakingExercise(parsed)) return parsed;
+      }
+    } catch {
+      // ignore
+    }
+    return generateNextSpeakingExercise(getSkillState('speaking'));
+  });
   const [alexState, setAlexState] = useState('idle'); // idle | talking | listening | thinking | happy | correcting | celebrating
   const [alexSpeechText, setAlexSpeechText] = useState('');
   const [learnerInput, setLearnerInput] = useState('');
@@ -129,23 +139,40 @@ export default function SpeakingAcademyPage() {
 
   // Speak lesson prompt when requested or autoSpeak enabled
   const playLessonPrompt = async () => {
-    if (!ttsSupported || !teacherSettings.soundEnabled) return;
-    setAlexSpeechText(`${activeLesson.introHindi} "${activeLesson.questionHindi}"`);
+    if (!ttsSupported || !teacherSettings.soundEnabled || !isValidSpeakingExercise(activeLesson)) {
+      return;
+    }
+    const intro = safeText(activeLesson.introHindi);
+    const hindiPrompt = safeText(activeLesson.hindi);
+    setAlexSpeechText(`${intro} "${hindiPrompt}"`.trim());
     setAlexState('talking');
     await speakSequence([
-      { text: activeLesson.introHindi, lang: 'hi-IN' },
-      { text: activeLesson.questionHindi, lang: 'hi-IN' },
+      { text: intro, lang: 'hi-IN' },
+      { text: hindiPrompt, lang: 'hi-IN' },
     ]);
     setAlexState((prev) => (prev === 'talking' ? 'idle' : prev));
   };
 
   useEffect(() => {
+    try {
+      if (isValidSpeakingExercise(activeLesson)) {
+        window.sessionStorage.setItem(
+          'shabdsetu_active_speaking_ex_v1',
+          JSON.stringify(activeLesson)
+        );
+      }
+    } catch {
+      // ignore
+    }
+  }, [activeLesson]);
+
+  useEffect(() => {
     setFeedback(null);
     setLearnerInput('');
     setAlexMicError('');
-    setAlexSpeechText(
-      `${TEACHER_GREETINGS[lessonIdx % TEACHER_GREETINGS.length]} "${activeLesson.questionHindi}"`
-    );
+    const hindiPrompt = safeText(activeLesson?.hindi);
+    const greeting = TEACHER_GREETINGS[lessonIdx % TEACHER_GREETINGS.length];
+    setAlexSpeechText(hindiPrompt ? `${greeting} "${hindiPrompt}"` : greeting);
     if (teacherSettings.autoSpeak && teacherSettings.soundEnabled && tab === 'alex') {
       playLessonPrompt();
     } else {
@@ -155,7 +182,7 @@ export default function SpeakingAcademyPage() {
     return () => {
       stopTeacherSpeech();
     };
-  }, [lessonIdx, tab]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [activeLesson?.id, lessonIdx, tab]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const handleAlexMic = () => {
     if (!SpeechRecognition) {
@@ -608,10 +635,10 @@ export default function SpeakingAcademyPage() {
                   Alex says:
                 </p>
                 <p className="mt-1 text-sm font-semibold text-slate-700 dark:text-slate-200">
-                  {alexSpeechText || activeLesson.introHindi}
+                  {safeText(alexSpeechText, safeText(activeLesson?.introHindi))}
                 </p>
                 <p className="mt-2.5 text-lg font-extrabold text-slate-900 dark:text-white">
-                  &ldquo;{activeLesson.questionHindi}&rdquo;
+                  &ldquo;{safeText(activeLesson?.hindi, 'कृपया नया प्रश्न लोड करें।')}&rdquo;
                 </p>
               </div>
 
@@ -752,8 +779,12 @@ export default function SpeakingAcademyPage() {
                 <button
                   type="button"
                   onClick={() => {
-                    setActiveLesson(generateNextSpeakingExercise(getSkillState('speaking')));
-                    setLessonIdx((prev) => prev + 1);
+                    stopTeacherSpeech();
+                    const nextEx = generateNextSpeakingExercise(getSkillState('speaking'));
+                    if (isValidSpeakingExercise(nextEx)) {
+                      setActiveLesson(nextEx);
+                      setLessonIdx((prev) => prev + 1);
+                    }
                   }}
                   className="rounded-xl bg-[#0B1324] px-4 py-1.5 text-xs font-extrabold text-white dark:bg-emerald-500 dark:text-slate-950"
                 >

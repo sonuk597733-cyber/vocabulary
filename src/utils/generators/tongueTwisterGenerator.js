@@ -1,5 +1,6 @@
 import { TONGUE_TWISTERS } from '../../data/fluency/tongueTwistersData.js';
 import { selectUniqueWithFallback } from '../unlimitedEngine.js';
+import { isValidTongueTwister } from '../exerciseContract.js';
 
 const PHONETIC_PATTERNS = [
   {
@@ -136,8 +137,10 @@ function curatedTongueTwisterGenerator({ seed }) {
 }
 
 export function generateNextTongueTwister(skillState) {
-  return selectUniqueWithFallback({
+  const picked = selectUniqueWithFallback({
     skillState,
     generators: [curatedTongueTwisterGenerator, dynamicTongueTwisterGenerator],
   });
+  if (isValidTongueTwister(picked)) return picked;
+  return curatedTongueTwisterGenerator({ seed: 0 });
 }

@@ -3,6 +3,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
+  isValidGrammarExercise,
+  isValidSpeakingExercise,
+  isValidTongueTwister,
+  isValidVocabExercise,
+} from '../src/utils/exerciseContract.js';
+import {
   createInitialSkillState,
   recordUnlimitedAttempt,
   selectUniqueWithFallback,
@@ -31,7 +37,11 @@ const spSeen = new Set();
 const spTopics = new Set();
 for (let i = 0; i < 60; i += 1) {
   const q = generateNextSpeakingExercise(spState);
-  assert.ok(q && q.questionText && q.expectedEnglish, 'Speaking question must be valid');
+  assert.ok(isValidSpeakingExercise(q), 'Speaking exercise must pass contract validation');
+  assert.ok(q.hindi && q.questionHindi && q.questionText, 'Hindi fields must all be populated');
+  assert.ok(!String(q.hindi).includes('undefined'), 'Hindi must never contain undefined');
+  assert.ok(!String(q.english).includes('undefined'), 'English must never contain undefined');
+  assert.ok(q.english && q.expectedEnglish && q.explanation, 'English & explanation must exist');
   if (!q.isFallback) {
     assert.ok(!spSeen.has(q.normalizedText), `Duplicate speaking question: ${q.questionText}`);
   }

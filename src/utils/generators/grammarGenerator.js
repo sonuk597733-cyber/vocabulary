@@ -1,5 +1,6 @@
 import { GRAMMAR_TOPICS } from '../../data/fluency/grammarData.js';
 import { selectUniqueWithFallback } from '../unlimitedEngine.js';
+import { isValidGrammarExercise } from '../exerciseContract.js';
 
 const DYNAMIC_GRAMMAR_TEMPLATES = [
   ({ seed }) => {
@@ -153,8 +154,10 @@ function curatedGrammarGenerator({ seed }) {
 }
 
 export function generateNextGrammarQuestion(skillState) {
-  return selectUniqueWithFallback({
+  const picked = selectUniqueWithFallback({
     skillState,
     generators: [dynamicGrammarGenerator, curatedGrammarGenerator],
   });
+  if (isValidGrammarExercise(picked)) return picked;
+  return curatedGrammarGenerator({ seed: 0 });
 }
